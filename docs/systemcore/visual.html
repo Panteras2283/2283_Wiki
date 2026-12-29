@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Systemcore setup cheat sheet</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&family=Michroma&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#101010);--ink:light-dark(#000,#f4f4f4);--mut:light-dark(#555,#b5b5b5);--soft:light-dark(#f2f2f2,#1c1c1c);--line:light-dark(#cfcfcf,#3d3d3d);--hero:light-dark(#000,#fff);--heroink:light-dark(#fff,#000);--red:light-dark(#cf2e22,#ff7466);--blue:light-dark(#1f62c9,#7fb0ff);--can:light-dark(#957000,#f0c63c);--grn:light-dark(#1b7a3c,#62c983);--blk:light-dark(#000,#dcdcdc);--dev:#141414}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Jost,"Century Gothic",Futura,system-ui,sans-serif;overflow-x:clip}
+section,header,footer{padding:clamp(28px,4vw,56px) max(16px,calc((100vw - 1200px)/2),4vw)}
+section:nth-of-type(even){background:var(--soft)}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.05;font-weight:600;margin:0 0 10px}
+h2{font-size:clamp(27px,3.4vw,38px);line-height:1.1;font-weight:600;margin:0 0 8px;text-wrap:balance}
+h3{font-size:20px;line-height:1.25;font-weight:600;margin:0 0 4px}
+p{margin:0 0 12px;max-width:68ch}ul{margin:0;padding-left:20px}li{margin:5px 0}
+a{color:inherit;text-underline-offset:3px}a:focus-visible,input:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+code{font:500 .93em ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.scroll{overflow-x:auto}figure{margin:18px 0}figcaption,.mut{color:var(--mut);font-size:15px}
+svg{display:block;width:100%;height:auto;font-family:Jost,"Century Gothic",sans-serif}
+header{background:var(--bg)}
+header p{font-size:19px}
+.team{--brand:#000;--brandink:#fff;background:var(--brand);color:var(--brandink);display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;padding:12px max(16px,calc((100vw - 1200px)/2),4vw)}
+.wm{-webkit-text-stroke:.035em currentColor;font-family:"BankGothic Md BT","Bank Gothic Md BT","BankGothic Md","Bank Gothic Medium","Bank Gothic",BankGothic,Michroma,"Copperplate Gothic Bold",sans-serif;font-weight:700;font-synthesis:weight;font-size:clamp(20px,3.6vw,34px);line-height:1.2;text-transform:uppercase;white-space:nowrap}
+.lang{display:flex;gap:6px}.lang button{font:600 16px Jost,system-ui,sans-serif;min-height:44px;padding:0 16px;border:2px solid currentColor;border-radius:6px;background:none;color:inherit;cursor:pointer}.lang button[aria-pressed=true]{background:var(--brandink);color:var(--brand)}.lang button:focus-visible{outline:3px solid #7fb0ff;outline-offset:2px}
+nav{display:flex;gap:4px;background:var(--dev);color:#fff;padding:0 max(16px,calc((100vw - 1200px)/2),4vw)}
+nav a{flex:none;padding:11px 14px 11px 0;text-decoration:none;font-weight:500;min-height:44px}
+nav a:hover{text-decoration:underline}
+.g{display:grid;gap:22px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr))}
+.g2{display:grid;gap:22px 36px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.big{font-size:40px;line-height:1;font-weight:600;margin:0 0 6px}
+.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:26px 28px;grid-template-columns:repeat(auto-fill,minmax(min(100%,265px),1fr))}
+.steps li{margin:0}.steps svg{border-radius:8px;background:var(--dev);margin-bottom:10px}
+.n{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--hero);color:var(--heroink);font-size:17px;margin-right:8px}
+.wide svg{min-width:880px}#basics .g{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}#plugs{grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+.warn{background:var(--hero);color:var(--heroink);padding:14px 18px;border-radius:8px;margin:18px 0 0;max-width:none}
+.path{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px 30px;align-items:center;padding:20px 0;border-top:1px solid var(--line)}
+.ip{font:600 clamp(17px,2.4vw,23px)/1.3 ui-monospace,Consolas,monospace}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px 26px;align-items:end;border:2px solid var(--ink);border-radius:10px;padding:18px;margin-top:10px}
+label{font-weight:500;display:block}input{font:600 24px ui-monospace,Consolas,monospace;width:100%;height:50px;padding:0 12px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink)}
+.led{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 14px;align-items:center;padding:9px 0;border-top:1px solid var(--line)}
+.led i{width:38px;height:22px;border-radius:5px;background:var(--c);border:2px solid var(--dev)}
+.led span{color:var(--mut);display:block;font-size:15px}
+@keyframes b{50%{opacity:.12}}.slow{animation:b 1.2s steps(1) infinite}.fast{animation:b .5s steps(1) infinite}
+.v{display:flex;height:64px;border-radius:8px;overflow:hidden;margin:16px 0 6px;color:#000;font-weight:600}
+.v div{display:grid;place-items:center;text-align:center;line-height:1.1;font-size:15px;padding:2px}
+.vt{position:relative;height:28px;font-weight:600}.vt span{position:absolute;transform:translateX(-50%)}
+.do li::marker{content:"✓  ";color:var(--grn);font-weight:700}.no li::marker{content:"✕  ";color:var(--red);font-weight:700}
+.ln{list-style:none;padding:0}.ln li{margin:0;padding:8px 0;border-top:1px solid var(--line)}.ln li>a{font-weight:600;display:block}.ln span{display:block}table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:9px 14px 9px 0;border-top:1px solid var(--line);vertical-align:top}th{font-weight:600}
+@media(max-width:640px){#dev{min-width:620px}#plugs{grid-template-columns:repeat(2,minmax(0,1fr))}.path{grid-template-columns:minmax(0,1fr)}table{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.slow,.fast{animation:none}}
+@media print{:root{color-scheme:light}nav,.lang{display:none}.team,header{print-color-adjust:exact;-webkit-print-color-adjust:exact}.team{padding:10px 14px}body{font-size:12px}section,header,footer{padding:14px 0;print-color-adjust:exact;-webkit-print-color-adjust:exact}.steps li,figure,.path,.calc,.g>div{break-inside:avoid}.wide svg,#dev{min-width:0}#dev{max-width:560px}h1{font-size:28px}h2{font-size:21px;break-after:avoid}h3{font-size:14px}header p{font-size:14px}.big{font-size:24px}.mut,figcaption,.led span,.v div{font-size:11px}.g{grid-template-columns:repeat(4,1fr);gap:10px 16px}#basics .g{grid-template-columns:repeat(3,1fr)}#plugs{grid-template-columns:repeat(5,1fr)}.g2{grid-template-columns:1fr 1fr}.path{padding:4px 0}.path svg{max-width:300px}.led{padding:3px 0;break-inside:avoid}tr{break-inside:avoid}td,th{padding:4px 10px 4px 0}figure{margin:8px 0}.steps{grid-template-columns:repeat(4,1fr)}}
+</style></head><body>
+<div class="team"><a href="../" class="wm" translate="no" style="text-decoration:none">Panteras 2283</a><div class="lang" role="group" aria-label="Language / Idioma"><button id="lang-en" type="button" data-l="en" lang="en" aria-pressed="true">English</button><button id="lang-es" type="button" data-l="es" lang="es" aria-pressed="false">Español</button></div></div>
+<header>
+<h1>Systemcore setup cheat sheet</h1>
+<p>Feed it battery voltage, plug a laptop into LINK or join its own Wi-Fi, open <b>robot.local</b>, update, set your team number. You don't need a robot radio until you're on a field.</p>
+<div class="scroll"><svg id="dev" viewBox="-6 -6 862 462" role="img" aria-label="Front of the Systemcore with every port labelled in its real position"></svg></div>
+</header>
+<nav class="scroll" aria-label="Sections"><a href="#basics">Basics</a><a href="#boot">First boot</a><a href="#wiring">Wiring</a><a href="#pins">Pinouts</a><a href="#can">CAN</a><a href="#connect">Connect</a><a href="#apps">Apps</a><a href="#lights">Lights</a><a href="#fix">Fix it</a><a href="#habits">Best practices</a><a href="#links">Links</a><a href="#pending">Rules</a></nav>
+
+<section id="basics"><h2>Six things to know before you touch a wire</h2>
+<div class="g" style="margin-top:20px">
+<div><p class="big">7–26 V</p><h3>Straight from the battery circuit</h3><p>Don't put a regulator or VRM in front of it. Some can't supply enough at full load. It draws up to 40 W.</p></div>
+<div><p class="big">120 Ω</p><h3>Already inside every CAN port</h3><p>You can't switch it off, so Systemcore is always one end of the bus. You add the terminator at the other end.</p></div>
+<div><p class="big">3.3 V</p><h3>Not 5 V</h3><p>Smart I/O and I2C supply 3.3 V and share about 1 A in total. Analog reads 0 to 3.3 V only.</p></div>
+<div><p class="big">Data only</p><h3>The USB-C LINK port</h3><p>A laptop on LINK will not power Systemcore. You always need a battery or supply on PWR/BRIDGE.</p></div>
+<div><p class="big">Gold</p><h3>Contacts must match</h3><p>Every port uses gold contacts. Tin crimps in a gold socket can corrode, so buy or crimp gold.</p></div>
+<div><p class="big">2027.1</p><h3>Three versions, one family</h3><p>The OS image, WPILib and the FIRST Driver Station must all be 2027.1. The old NI Driver Station won't work.</p></div>
+</div></section>
+
+<section id="boot"><h2>First boot, from box to enabled</h2><p>Install the software while you still have internet. Joining Systemcore's Wi-Fi takes your laptop offline.</p>
+<ol class="steps" id="steps"></ol>
+<p class="warn"><b>Which image do I download?</b> If the ports have printed labels, use the <b><a href="https://github.com/LimelightVision/systemcore-os-public/releases">beta</a></b> file, including on production units from the kit. If there are no labels, it's an alpha unit and needs the <b><a href="https://github.com/LimelightVision/systemcore-os-public/releases">alpha</a></b> file.</p></section>
+
+<section id="wiring"><h2>The whole robot on one page</h2><p>Power on the left, Systemcore in the middle, network below. Two CAN buses are shown, and you have five.</p>
+<figure><div class="scroll wide"><svg id="wire" viewBox="0 0 1240 620" role="img" aria-label="Wiring diagram: battery to main breaker to power distribution, which feeds Systemcore and the radio; CAN runs from Systemcore through motor controllers to a terminator; Ethernet runs from Systemcore to the radio"></svg></div>
+<figcaption>Motor and motor controller power is left out for clarity. The bus split is an example. Pick your own by subsystem.</figcaption></figure>
+<div class="g"><div><h3>Systemcore power</h3><p>18 AWG into PWR/BRIDGE, red to + and black to −. The input is reverse-polarity protected, and PWR stays dark if you swap them.</p></div>
+<div><h3>Radio power</h3><p>On a <a href="https://frc-radio.vivid-hosting.net/overview/wiring-your-radio">VH-109</a>, use 12 V into the green connector, passive PoE into the RIO port, or both from the same source and voltage. A <a href="https://www.revrobotics.com/rev-11-1856/">REV Radio Power Module</a> puts out 18 V, so <b>never combine it with the 12 V input</b>.</p></div>
+<div><h3>Robot signal light</h3><p>It has its own RSL port: 10 V, about 100 mA. A short shuts the output off and it retries within a second.</p></div>
+<div><h3>Servos</h3><p>Smart I/O can't power them. Use a powered hub or injector, such as the <a href="https://www.revrobotics.com/rev-11-1855/">REV Servo Hub</a> or <a href="https://www.revrobotics.com/rev-11-1144/">Servo Power Module</a>.</p></div></div></section>
+
+<section id="pins"><h2>What goes in each plug</h2><p>Cable ends, wire side up. Check the pin letters printed beside each port before you push anything in. Part numbers are in the <a href="https://downloads.limelightvision.io/documents/systemcore_motioncore_cable_specifications.pdf">cable specifications</a>.</p>
+<div class="g" id="plugs" style="margin-top:20px"></div>
+<p class="warn"><b>Reusing roboRIO I2C cables?</b> SDA and SCL are reversed. Systemcore follows the Qwiic pinout, so swap those two wires first.</p></section>
+
+<section id="can"><h2>CAN: one line, two ends, 60 ohms</h2>
+<div class="g2"><figure><div class="scroll mid"><svg id="good" viewBox="0 0 560 210" role="img" aria-label="Correct: Systemcore, three devices in a line, 120 ohm terminator at the far end"></svg></div><figcaption><b>Right.</b> A single daisy chain with a 120 Ω terminator after the last device.</figcaption></figure>
+<figure><div class="scroll mid"><svg id="bad" viewBox="0 0 560 210" role="img" aria-label="Wrong: devices branching out in a star with no terminator"></svg></div><figcaption><b>Wrong.</b> A star with long branches and no terminator. It may work on the bench, then drop out in a match.</figcaption></figure></div>
+<div class="g"><div><p class="big">60 Ω</p><h3>Check with a meter</h3><p>With power off, measure between yellow and green. About 60 is right, 120 means a missing end or a broken wire, and 40 means one terminator too many.</p></div>
+<div><h3>Split by subsystem</h3><p>S0 to S4 are separate buses, so a cut wire on the arm doesn't take out the drivetrain. In code, every CAN device now needs its port as well as its ID.</p></div>
+<div><h3>S0 is shared</h3><p>The CAN pins in PWR/BRIDGE are the same bus as S0. Don't plan them as two buses.</p></div>
+<div><h3>Keep FD and classic apart</h3><p>All five ports can run CAN FD. A classic-only device will throw errors on an FD bus, so group devices by what they support.</p></div></div></section>
+
+<section id="connect"><h2>You can test without a robot radio</h2><p>Any of the first three links is enough to open the dashboard, deploy code and drive from the Driver Station.</p>
+<div id="paths"></div>
+<h3 style="margin-top:22px">Your robot's addresses</h3>
+<div class="calc"><div><label for="team">Team number</label><input id="team" inputmode="numeric" maxlength="5" value="2283"></div><div>Radio<div class="ip" id="i1"></div></div><div>Systemcore<div class="ip" id="i2"></div></div><div>Other devices, static<div class="ip" id="i3"></div></div></div>
+<p class="mut" id="msg" role="status" style="margin-top:8px">Only applies through the radio. Leave everything on DHCP unless you have a reason not to.</p>
+<div class="g" style="margin-top:22px"><div><h3>Which one for the shop?</h3><p>Use USB-C or Ethernet for repeated deploys, and Wi-Fi for untethered driving at short range. Wi-Fi also takes a little longer to appear after power-up.</p></div>
+<div><h3>Wi-Fi limits</h3><p>It only broadcasts its own network, and can't join your shop's. The 5 GHz band is rated for indoor use. <a href="https://www.chiefdelphi.com/t/systemcore-motioncore-rollout-questions-frc-ftc/508694">Posters on Chief Delphi</a> say it's tuned for FTC field sizes, not FRC.</p></div>
+<div><h3>Untethered means it can drive away</h3><p>Put the robot on blocks for the first enable. Keep someone's hand by the spacebar, which is E-Stop, and expect range to run out sooner than with a radio.</p></div>
+<div><h3>Setting up the radio</h3><p>Plug Systemcore into the port marked RIO. In the <a href="https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home">VH-109 setup page</a>, turn on <b>Enable SystemCore Mode</b> so <code>robot.local</code> gets the right address.</p></div></div></section>
+
+<section id="apps"><h2>Run your tools from the robot</h2><p>Systemcore can host apps itself. Open <b>robot.local</b>, click a tile, and the app opens in your browser with nothing to install on the laptop.</p>
+<div class="g2"><figure><svg id="appmap" viewBox="0 0 560 300" role="img" aria-label="Elastic, AdvantageScope Lite and REV Hardware Client 2 run on Systemcore and open in a browser on any laptop or tablet; REV Hardware Client 2 also reaches motor controllers over CAN"></svg><figcaption>Systemcore hosts the apps and your browser opens them. REV Hardware Client 2 reaches devices through the robot's CAN buses.</figcaption></figure>
+<div><h3>Why bother</h3><ul class="do"><li>Any laptop, tablet or Chromebook can help in the pit.</li><li>Update and test REV devices over CAN, without plugging USB into each one.</li><li>Look at live data and logs with no internet and no robot radio.</li></ul>
+<h3 style="margin-top:18px">When to use the desktop version</h3><ul><li>In matches. Run your dashboard on the Driver Station laptop, so it doesn't have to load from the robot.</li><li>For deep log review. AdvantageScope Lite leaves out some tabs and log formats.</li></ul></div></div>
+<div class="g" style="margin-top:22px"><div><h3><a href="https://github.com/wpilibsuite/SystemcoreTesting/blob/main/Elastic.md">Elastic</a></h3><p>Driver dashboard, nearly the same as on desktop. Look for its tile on the Home page.</p></div>
+<div><h3><a href="https://docs.advantagescope.org/more-features/advantagescope-lite">AdvantageScope Lite</a></h3><p>Live graphs, field views and logs. Comes with recent OS images. Upload field and robot models separately.</p></div>
+<div><h3><a href="https://github.com/wpilibsuite/SystemcoreTesting/blob/main/REV.md">REV Hardware Client 2</a></h3><p>You install this one. In the desktop client, open Local Devices and click Install next to your Systemcore.</p></div>
+<div><h3>Anything else</h3><p>Click Add Package on the Home page and choose the vendor's <b>.ipk</b> file. This stops robot code while it installs, so do it in the pit.</p></div></div></section>
+
+<section id="lights"><h2>Read the lights first</h2><div class="g2" style="margin-top:16px"><div id="leds"></div>
+<div><h3>Brownout: what happens as voltage drops</h3>
+<div class="v"><div style="width:25%;background:#e8705f">May shut off</div><div style="width:18.75%;background:#f3b07c">Outputs off</div><div style="width:6.25%;background:#f7e08a"></div><div style="width:50%;background:#7fcf94">Normal</div></div>
+<div class="vt"><span style="left:25%">4.5</span><span style="left:41%">6.75</span><span style="left:53%">7.5 V</span></div>
+<p>Below 6.75 V Systemcore disables motors and pneumatics to save itself. They come back once you're above 7.5 V. Both limits can be <a href="https://docs.wpilib.org/en/latest/docs/software/systemcore-info/systemcore-brownouts.html">changed in code</a>.</p>
+<p>Seeing it often? Check the battery and main connections, then add current limits to your motors.</p>
+<h3 style="margin-top:18px">On the screen</h3><p>The screen shows voltage, team number, each network's address, and CAN and I/O faults. Until you set a Wi-Fi password, it shows the generated one after <b>P:</b>.</p></div></div></section>
+
+<section id="fix"><h2>Can't connect? Work down this list</h2>
+<table><tbody>
+<tr><th>PWR light is off</th><td>No power or reversed wires. USB-C alone won't light it.</td></tr>
+<tr><th>robot.local won't load</th><td>Type the address for your link: <code>172.26.0.1</code> USB on Windows, <code>172.27.0.1</code> USB on Mac or Linux, <code>172.30.0.1</code> Wi-Fi.</td></tr>
+<tr><th>The address works, the name doesn't</th><td>Another network is answering for .local names. <a href="https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html">Turn off other adapters</a>, VPNs and proxies.</td></tr>
+<tr><th>Neither works</th><td>Set the laptop adapter to Automatic (DHCP). For Ethernet, the screen should show an address after <b>Eth:</b>, not dots.</td></tr>
+<tr><th>Dashboard loads, Driver Station doesn't connect</th><td>Match team numbers in both places, check all versions are 2027.1, then check the <a href="https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/windows-firewall-configuration.html">Windows firewall</a>.</td></tr>
+<tr><th>Connected, "No Robot Code"</th><td>Open System, then Robot Program Log in the dashboard. It shows why code failed to start.</td></tr>
+<tr><th>Won't boot or a failed update</th><td><b>Recovery:</b> remove power, connect LINK to a laptop running <a href="https://docs.limelightvision.io/docs/resources/downloads">Limelight Hardware Manager</a>, hold CONF, apply power, release, then flash the full .zip image. Alpha units enter this mode when USB-C is connected before power.</td></tr>
+<tr><th>Still stuck</th><td>Generate a Support Bundle from the dashboard and upload it to <a href="https://tools.limelightvision.io">Limelight Tools</a>. It includes your robot program unless you tick the box to leave it out.</td></tr>
+</tbody></table></section>
+
+<section id="habits"><h2>Best practices</h2><div class="g2" style="margin-top:14px">
+<div><h3>Do</h3><ul class="do"><li>Set your own Wi-Fi password on day one, and keep it off the robot and out of your code.</li><li>Twist CAN pairs, yellow for high and green for low, and tag each bus with its own color.</li><li>Leave about 13 mm of loose wire behind each plug so crimps don't carry the strain.</li><li>Tug-test every connector and tie cables down close to the port.</li><li>Mount with M4, M3 or #8 screws where you can see the screen and reach LINK.</li><li>Update vendor libraries and device firmware along with the OS.</li><li>Freeze versions before an event, and carry the image and installers on a USB drive.</li></ul></div>
+<div><h3>Don't</h3><ul class="no"><li>Drive relays, or plug in SPI sensors or 5 V analog sensors. They <a href="https://docs.wpilib.org/en/latest/docs/yearly-overview/removed-features.html">aren't supported</a>.</li><li>Use both power inputs on an alpha unit.</li><li>Assume old limit switch wiring works on alpha units. They pull down, while production units pull up like a roboRIO.</li><li>Put Systemcore in the middle of a CAN bus.</li><li>Use Edit I/O Types while driving. It pauses robot code.</li><li>Cut power during an update.</li></ul>
+<h3 style="margin-top:22px">Before every match</h3><ul class="do"><li>Fresh battery, PWR green, STATUS off</li><li>Ethernet clicked in at both ends</li><li>Screen shows your 10.TE.AM.2 address</li><li>No CAN or I/O faults on screen</li><li>USB-C laptop cable removed</li></ul></div></div></section>
+
+<section id="links"><h2>Downloads and links</h2><div class="g" style="margin-top:16px"><div><h3>Download</h3><ul class="ln"><li><a href="https://github.com/wpilibsuite/allwpilib/releases">WPILib</a><span class="mut">Pick the newest 2027.1 installer</span></li><li><a href="https://github.com/wpilibsuite/FirstDriverStation-Public/releases">FIRST Driver Station</a><span class="mut">Replaces the NI Driver Station</span></li><li><a href="https://github.com/LimelightVision/systemcore-os-public/releases/latest">Systemcore OS, latest beta image</a><span class="mut">For labeled and production units</span></li><li><a href="https://github.com/LimelightVision/systemcore-os-public/releases">All Systemcore OS images</a><span class="mut">Alpha images are here</span></li><li><a href="https://docs.limelightvision.io/docs/resources/downloads">Limelight Hardware Manager and CAD</a><span class="mut">For recovery flashing</span></li><li><a href="https://rhc2.revrobotics.com/download/download.html">REV Hardware Client 2</a><span class="mut">Can also run on Systemcore</span></li><li><a href="https://github.com/wpilibsuite/SystemcoreTesting/blob/main/REV.md">REVLib and SPARK firmware</a><span class="mut">2027 versions and notes</span></li><li><a href="https://github.com/wpilibsuite/SystemcoreTesting/blob/main/CTR-Phoenix.md">CTRE Phoenix 6</a><span class="mut">2027 versions and CANivore package</span></li></ul></div><div><h3>Set up</h3><ul class="ln"><li><a href="https://downloads.limelightvision.io/documents/systemcore_datasheet.pdf">Systemcore datasheet</a><span class="mut">Pinouts, limits, light codes</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/zero-to-motion/index.html">WPILib setup guide</a><span class="mut">Install to first deploy</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/zero-to-motion/imaging-your-systemcore.html">Updating the OS</a><span class="mut">With screenshots</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/software/systemcore-info/systemcore-web-dashboard.html">Web dashboard</a><span class="mut">What each page does</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/software/firstdriverstation/first-driver-station-introduction.html">Driver Station guide</a><span class="mut">Tabs, keys, settings</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/software/firstdriverstation/first-driver-station-best-practices.html">Driver Station laptop tips</a><span class="mut">Hardware and Windows setup</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/yearly-overview/yearly-changelog.html">New for 2027</a><span class="mut">What changed from the roboRIO</span></li></ul></div><div><h3>Wire and connect</h3><ul class="ln"><li><a href="https://downloads.limelightvision.io/documents/systemcore_motioncore_cable_specifications.pdf">Cable specifications</a><span class="mut">Connectors, crimps, tools</span></li><li><a href="https://www.molex.com/en-us/experience/first-robotics">Molex FIRST portal</a><span class="mut">Official connector parts</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/software/can-devices/using-can-devices.html">CAN devices</a><span class="mut">WPILib overview</span></li><li><a href="https://frc-radio.vivid-hosting.net/overview/wiring-your-radio">Radio wiring</a><span class="mut">VH-109 power and ports</span></li><li><a href="https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home">Radio programming</a><span class="mut">Includes SystemCore Mode</span></li><li><a href="https://frc-radio.vivid-hosting.net/overview/practicing-at-home">Practicing at home</a><span class="mut">Access point options</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/ip-configurations.html">IP addresses</a><span class="mut">Field, pit and home</span></li><li><a href="https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html">Network troubleshooting</a><span class="mut">Step by step</span></li></ul></div><div><h3>Hardware and help</h3><ul class="ln"><li><a href="https://andymark.com/products/limelight-systemcore">Systemcore at AndyMark</a><span class="mut">Product page</span></li><li><a href="https://www.revrobotics.com/rev-11-1850/">REV Power Distribution Hub</a><span class="mut"><a href="https://docs.revrobotics.com/ion-control/pdh/overview">PDH documentation</a></span></li><li><a href="https://www.revrobotics.com/rev-11-1856/">REV Radio Power Module</a><span class="mut">18 V PoE for the VH-109</span></li><li><a href="https://www.revrobotics.com/rev-11-1855/">REV Servo Hub</a><span class="mut">Powered servo control</span></li><li><a href="https://wcproducts.com/products/frc-radio-v2">Robot Radio V2</a><span class="mut">Product page</span></li><li><a href="https://github.com/wpilibsuite/SystemcoreTesting">Systemcore testing notes</a><span class="mut">Version matching, known issues</span></li><li><a href="https://tools.limelightvision.io">Limelight Tools</a><span class="mut">Log and support bundle analysis</span></li><li><a href="https://www.firstinspires.org/resources/library/frc/season-materials">FIRST season materials</a><span class="mut">2027 manual, from January 9</span></li></ul></div></div></section>
+
+<footer id="pending" style="background:var(--hero);color:var(--heroink)"><h2>Check these after kickoff on January 9, 2027</h2>
+<p>The <a href="https://www.firstinspires.org/resources/library/frc/season-materials">2027 game manual</a> isn't out yet. As of December 29, 2026, these are still open: the breaker size and channel for Systemcore, whether its Wi-Fi must be off at events, and final radio wiring rules. Follow the manual if it disagrees with this page.</p>
+<p>FIRST has already previewed an <a href="https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rule-preview-part-1/523740">18-motor limit</a>, <a href="https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rules-preview-part-2/525524">relays leaving the legal parts list</a>, and CANivore staying legal as an extra bus for 2027 only. At events, the Driver Station laptop must run Windows.</p>
+<p class="wm" translate="no" style="margin:26px 0 0">Panteras 2283</p></footer>
+<script>
+{
+const $=i=>document.getElementById(i);
+const R=(x,y,w,h,f,s='none',r=6,k=2)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${k}"/>`;
+const T=(x,y,t,z=16,f='currentColor',a='middle',w=500)=>`<text x="${x}" y="${y}" font-size="${z}" fill="${f}" text-anchor="${a}" font-weight="${w}">${t}</text>`;
+const L=(d,c,w=4,e='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${e}/>`;
+// device front, 1 mm = 6.27 units, positions from the datasheet drawing
+{const w='#fff',p='#333',m='#8c8c8c',lm='#fff';let s=R(0,10,850,448,'#0008','none',16)+R(0,0,850,448,'#141414','#55594b',16);
+for(const[x,y]of[[24,24],[826,24],[24,424],[826,424]])s+=`<circle cx="${x}" cy="${y}" r="13" fill="var(--bg)" stroke="${m}" stroke-width="2"/>`;
+s+=`<circle cx="100" cy="46" r="17" fill="#3f7fe0" stroke="${m}" stroke-width="3"/>`+T(100,90,'CONF',17,w);
+s+=R(152,14,68,84,p,m);for(const[x,y,c]of[[166,26,'#4caf6a'],[190,26,'#f0c63c'],[166,50,'#e2483b'],[190,50,'#000']])s+=R(x,y,17,17,c,'#777',3,1);s+=R(177,78,18,14,'#000');s+=T(142,42,'L',15,w)+T(142,66,'+',17,w)+T(231,42,'H',15,w)+T(231,66,'−',17,w)+T(186,122,'PWR/BRIDGE',17,lm);
+s+=R(248,18,90,58,p,m,12)+R(266,36,54,20,'#0a0a0a',m,10)+T(293,100,'LINK',17,lm);
+for(let i=0;i<5;i++){const x=394+86*i;s+=R(x-27,18,54,56,p,m)+R(x-8,29,15,14,'#4caf6a')+R(x-8,48,15,14,'#f0c63c')+T(x,97,'S'+i,17,lm)}s+=T(566,122,'CAN bus',17,w)+T(774,42,'L/G',14,w,'start')+T(774,64,'H/Y',14,w,'start');
+s+=R(686,124,152,130,p,m,8)+R(708,142,108,94,'#0a0a0a',m,3)+L('M724 142v26M738 142v26M752 142v26M766 142v26M780 142v26M794 142v26','#d8b24a',5)+T(676,248,'Ethernet',17,lm,'end');
+s+=R(218,140,222,112,'#0a0a0a',m,8);[['PWR','#39c463'],['MODE','#f3cb2e'],['STATUS','#7a2a22']].forEach(([t,c],i)=>s+=R(230,154+32*i,34,20,c,m,4)+T(210,170+32*i,t,16,w,'end'));
+s+=R(276,150,154,92,'#000','#444',2);['12.4V  02283','WiFi:172.30.0.1','Eth :10.22.83.2','CAN :OK'].forEach((t,i)=>s+=`<text x="283" y="${170+21*i}" font-size="14" fill="#fff" font-family="ui-monospace,Consolas,monospace" xml:space="preserve" textLength="${t.length*9.3}">${t}</text>`);
+s+=T(456,184,'LIMELIGHT',24,w,'start',400)+T(456,214,'SYSTEMCORE',24,w,'start',400);
+s+=T(52,318,'RSL',17,lm)+R(24,330,54,62,p,m)+R(43,343,15,14,'#e2483b')+R(43,366,15,14,'#000','#777',3,1)+T(90,356,'+',17,w)+T(90,379,'−',17,w);
+s+=T(244,326,'Smart I/O',17,lm)+R(104,360,280,74,p,m);for(let i=0;i<6;i++){const x=128+46*i;s+=T(x,350,i,16,w)+R(x-16,366,32,62,'#0a0a0a',m,3,1)+R(x-6,371,12,12,'#fff',0,2)+R(x-6,391,12,12,'#e2483b',0,2)+R(x-6,411,12,12,'#000','#777',2,1)}
+s+=T(398,382,'S',15,w)+T(398,402,'+',16,w)+T(398,422,'−',16,w);
+s+=T(583,290,'USB 3.0',17,lm)+R(448,318,270,108,p,m);for(let i=0;i<4;i++){const x=478+70*i;s+=T(x,311,i,16,w)+R(x-17,328,34,88,'#0a0a0a',m,4)+R(x-7,336,10,72,'#2d64b8','none',2)}
+s+=T(774,274,'I2C',17,lm)+T(752,293,'0',15,w)+T(796,293,'1',15,w)+R(728,300,92,96,p,m);for(const x of[752,796])[['#f0c63c'],['#3f7fe0'],['#e2483b'],['#000']].forEach(([c],i)=>s+=R(x-6,307+22*i,12,14,c,c=='#000'?'#777':'none',2,1));['C','D','+','−'].forEach((t,i)=>s+=T(832,319+22*i,t,14,w));
+$('dev').innerHTML=s}
+// first boot steps, each with a small picture
+const lap=(x,y,scr='')=>R(x,y,86,56,'#0a0a0a','#9e9e9e',5)+scr+`<path d="M${x-10} ${y+66}h106l-7-8h-92z" fill="#9e9e9e"/>`,
+core=(x,y,on=1)=>R(x,y,92,50,'#333','#fff',5)+R(x+28,y+14,34,20,'#000','#777',2,1)+R(x+10,y+13,10,6,on?'#39c463':'#555','none',2)+R(x+10,y+22,10,6,on?'#f3cb2e':'#555','none',2)+R(x+10,y+31,10,6,'#555','none',2),
+wf=(x,y,c='#fff')=>L(`M${x-22} ${y-12}q22-20 44 0M${x-13} ${y-2}q13-12 26 0`,c,4)+`<circle cx="${x}" cy="${y+9}" r="4" fill="${c}"/>`,W='#fff',
+pic=b=>`<svg viewBox="0 0 280 130" aria-hidden="true">${b}</svg>`,scr=(t,z=12)=>T(143,62,t,z,W);
+const steps=[
+['Install software','<a href="https://github.com/wpilibsuite/allwpilib/releases">WPILib 2027.1</a>, the <a href="https://github.com/wpilibsuite/FirstDriverStation-Public/releases">FIRST Driver Station</a>, your vendor tools, and <a href="https://docs.limelightvision.io/docs/resources/downloads">Limelight Hardware Manager</a> for recovery.',lap(97,28,L('M140 40v22M130 54l10 10 10-10M124 72h32','#fff',4))],
+['Power it','Battery through your power distribution into PWR/BRIDGE. Wait for PWR to turn solid green.',R(24,42,66,46,'#333','#9e9e9e',4)+R(34,34,12,8,'#e2483b')+R(68,34,12,8,'#9e9e9e')+T(57,71,'12 V',17,W)+L('M90 58H172',"#e2483b",4)+L('M90 70H172','#9e9e9e',4)+core(172,39)],
+['Connect a laptop','Use a USB-C data cable to LINK, or join <b>SYSTEMCORE-…</b> Wi-Fi with the password on its screen.',lap(24,32)+L('M112 74H172','#7fb0ff',5)+wf(142,48)+core(174,39)],
+['Open the dashboard','Go to <a href="http://robot.local"><code>http://robot.local</code></a>. The top bar shows voltage and temperature.',lap(97,28,R(104,36,72,12,'#fff','none',3)+T(140,46,'robot.local',11,'#111')+R(104,54,20,22,'#fff')+R(130,54,20,22,'#bbb')+R(156,54,20,22,'#888'))],
+['Update the OS','In Configure & Update, select the <a href="https://github.com/LimelightVision/systemcore-os-public/releases/latest">.llupdate file</a> and click Flash Update. Keep all settings. It takes a few minutes, then reboots.',R(50,54,180,20,'#333','#9e9e9e',10)+R(53,57,122,14,'#fff','none',7)+T(140,98,'Keep power on',17,W)],
+['Set team number and Wi‑Fi','On the same page, click Change Team Number. Then set your own Wi-Fi name and password, and your country code.',R(36,24,208,34,'#fff','none',5)+T(48,47,'Team 2283',18,'#111','start')+R(36,70,208,34,'#fff','none',5)+T(48,93,'Wi-Fi  ••••••••',18,'#111','start')],
+['Match the Driver Station','Enter the same team number in its <a href="https://docs.wpilib.org/en/latest/docs/software/firstdriverstation/first-driver-station-introduction.html">Settings tab</a>. Robot Ping and Connection should light up. Without a radio, Radio Ping stays off.',['Robot','Connection','Radio'].map((t,i)=>R(56,22+32*i,24,20,i<2?'#39c463':'#555','none',4)+T(94,39+32*i,t,18,W,'start')).join('')],
+['Deploy, then enable','Create a 2027 project with your team number and deploy it. Wheels off the ground. MODE goes from solid to blinking yellow when enabled.',L('M40 104H240','#9e9e9e',4)+R(70,46,140,30,'#333','#fff',5)+`<circle cx="94" cy="80" r="14" fill="#0a0a0a" stroke="#9e9e9e" stroke-width="4"/><circle cx="186" cy="80" r="14" fill="#0a0a0a" stroke="#9e9e9e" stroke-width="4"/>`+R(118,77,44,27,'#777','none',2)+`<g class="slow">${R(130,28,20,16,'#f3cb2e','none',4)}</g>`]];
+$('steps').innerHTML=steps.map(([h,t,b],i)=>`<li>${pic(b)}<h3><span class="n">${i+1}</span>${h}</h3><p>${t}</p></li>`).join('');
+// wiring
+const C='currentColor',box=(x,y,w,h,t,u='')=>R(x,y,w,h,'var(--soft)',C,8)+T(x+w/2,y+h/2+(u?-3:6),t,19,C,'middle',600)+(u?T(x+w/2,y+h/2+20,u,16):'');
+const tw=(d,off=6)=>L(d,'var(--can)',4)+`<g transform="translate(${off} ${off})">${L(d,'var(--grn)',4)}</g>`;
+$('wire').innerHTML=
+ L('M150 290H210M320 290H380','var(--red)',9)+L('M150 326H380','var(--blk)',9)+
+ L('M590 272H690','var(--red)',5)+L('M590 288H690','var(--blk)',5)+T(640,258,'18 AWG',17)+
+ L('M590 372H640V500H690','var(--red)',5)+L('M590 356H656V516H690','var(--blk)',5)+T(628,478,'Radio power',17,C,'end')+
+ tw('M790 215V150M700 100H650M530 100H490')+tw('M370 100H350V150H430V215')+
+ L('M825 385V470','var(--blue)',7)+T(842,434,'Ethernet',17,C,'start')+T(842,455,'to RIO port',16,C,'start')+
+ tw('M930 240H1000V118H1040')+L('M930 290H1050','var(--red)',4)+L('M930 298H1050','var(--blk)',4)+L('M930 350H1050','var(--blue)',5)+
+ box(20,255,130,100,'Battery','12 V')+R(210,262,110,48,'var(--soft)',C,8)+T(265,292,'120 A main',17,C,'middle',600)+T(265,250,'Main breaker',16)+
+ box(380,215,210,190,'Power distribution','')+T(485,345,'120 Ω terminator on',16)+T(485,368,'end of bus S1',16)+
+ R(690,215,240,170,'#141414','#fff',10,3)+T(810,312,'Systemcore',24,'#fff','middle',600)+T(702,284,'PWR',15,'#fff','start')+T(790,238,'S1',15,'#fff')+T(920,248,'S2',15,'#fff','end')+T(920,298,'RSL',15,'#fff','end')+T(920,356,'USB',15,'#fff','end')+T(810,372,'ETH',15,'#fff')+
+ box(690,470,240,90,'Robot radio','VH-109')+
+ box(700,55,180,110,'Drive motor','controllers')+box(530,65,120,80,'Encoders')+box(370,65,120,80,'More drive')+
+ T(600,34,'CAN bus S1, one daisy chain',18,C,'middle',600)+
+ box(1040,70,180,70,'Arm devices','bus S2')+tw('M1127 136V170')+R(1050,166,160,32,'var(--hero)','none',6)+T(1130,188,'120 Ω at the end',16,'var(--heroink)')+
+ box(1050,262,170,56,'Signal light','10 V')+box(1050,336,170,50,'USB camera')+box(1050,430,170,60,'Driver laptop','field Wi-Fi link')+L('M1050 460H990M970 500H935','var(--blue)',4,'stroke-dasharray="3 9"')+L('M990 460L970 500','var(--blue)',4,'stroke-dasharray="3 9"')+
+ [['Battery +','var(--red)'],['Battery −','var(--blk)'],['CAN high','var(--can)'],['CAN low','var(--grn)'],['Network, USB','var(--blue)']].map(([t,c],i)=>L(`M${30+122*i} 600h22`,c,7)+T(60+122*i,606,t,16,C,'start')).join('');
+// plugs
+const Y='#e8bd2c',G='#3f9d5a',Rd='#d8392c',B='#2a2b27',Wh='#f4f4ee',Bl='#2f6fd6';
+const plugs=[['PWR/BRIDGE','Micro-Fit+. Power 18 AWG, CAN 20 AWG',[[1,'CAN L',G],[2,'CAN H',Y],[3,'+',Rd],[4,'−',B]]],['CAN bus','Molex SL, 22 AWG twisted pair',[[1,'High',Y],[2,'Low',G]]],['Smart I/O','Molex SL, 22 AWG. PWM, digital, analog, LED, encoder',[[1,'−',B],[2,'3.3 V',Rd],[3,'Signal',Wh]]],['I2C','Molex SL, 22 AWG. Qwiic order',[[1,'−',B],[2,'3.3 V',Rd],[3,'SDA',Bl],[4,'SCL',Y]]],['RSL','Molex SL, 22 AWG',[[1,'−',B],[2,'10 V',Rd]]]];
+$('plugs').innerHTML=plugs.map(([n,d,p])=>{const w=p.length*62,x0=140-w/2+31;return`<div><svg viewBox="0 0 280 190" role="img" aria-label="${n}: ${p.map(a=>'pin '+a[0]+' '+a[1]).join(', ')}">`+p.map(([k,t,c],i)=>{const x=x0+62*i,q=140+(i-(p.length-1)/2)*30;const d=`M${x} 42C${x} 90 ${q} 80 ${q} 122`;return L(d,'#8f8f8f',15)+L(d,c,12)+T(x,30,t,17,C,'middle',600)}).join('')+R(140-p.length*16-6,118,p.length*32+12,56,'#141414','#777',5)+R(126,130,28,34,'#333','#777',3)+p.map(([k],i)=>'').join('')+`</svg><h3>${n}</h3><p class="mut">Pins 1 to ${p.length}: ${p.map(a=>a[1]).join(', ')}. ${d}.</p></div>`}).join('');
+// CAN right and wrong
+const sc=(x,y)=>R(x,y,120,56,'#141414','#fff',6)+T(x+60,y+25,'Systemcore',17,'#fff','middle',600)+T(x+60,y+45,'120 Ω inside',15,'#fff'),dv=(x,y,t)=>R(x,y,70,46,'var(--bg)',C,6)+T(x+35,y+29,t,17);
+$('good').innerHTML=tw('M130 90H480',7)+sc(10,66)+dv(170,71,'ID 1')+dv(270,71,'ID 2')+dv(370,71,'ID 3')+R(474,66,76,56,'var(--hero)','none',6)+T(512,100,'120 Ω',18,'var(--heroink)','middle',600)+T(30,40,'End',18,C,'start',600)+T(512,40,'End',18,C,'middle',600);
+$('bad').innerHTML=tw('M130 90H270M270 90L390 30M270 90H390M270 90L390 160',7)+sc(10,66)+dv(390,8,'ID 1')+dv(390,72,'ID 2')+dv(390,140,'ID 2')+`<circle cx="273" cy="94" r="15" fill="var(--red)"/>`+T(262,140,'Star splice',17,'var(--red)','middle',600)+T(470,102,'Same ID',17,'var(--red)','start',600)+T(470,168,'twice',17,'var(--red)','start',600);
+// connection paths
+const P=(mid,rad)=>`<svg viewBox="0 0 520 120" aria-hidden="true" style="color:var(--ink)">`+R(10,24,96,60,'var(--bg)',C,6,3)+`<path d="M0 98h116l-8-10H8z" fill="currentColor"/>`+T(58,60,'Laptop',17)+mid+R(394,26,120,64,'#141414','#fff',6,3)+T(454,64,'Systemcore',18,'#fff','middle',600)+`</svg>`;
+const line=(t,c)=>L('M120 58H390',c,7)+T(255,42,t,18,C,'middle',600),air=(a,b)=>L(`M${a} 58H${b}`,'var(--blue)',5,'stroke-dasharray="2 12"');
+$('paths').innerHTML=[
+['USB-C to LINK','Best for first setup','<code>172.26.0.1</code> on Windows, <code>172.27.0.1</code> on Mac or Linux. Your laptop can stay on shop Wi-Fi for internet.',P(line('USB-C data cable','var(--blue)'))],
+['Systemcore Wi-Fi','Untethered, no radio','<code>172.30.0.1</code>. Your laptop loses internet unless it has another link.',P(air(124,386)+wf(255,30,'var(--blue)'))],
+['Ethernet, direct','Fastest cable, no radio','The address is self-assigned and starts with 169.254, so just use <code>robot.local</code>.',P(line('Ethernet cable','var(--blue)'))],
+['Robot radio','Fields, and full-range practice','<code>10.TE.AM.2</code>, handed out by the radio. For practice, the radio maker recommends <a href="https://frc-radio.vivid-hosting.net/access-points/setting-vh-109-to-access-point-mode">a second VH-109 as the access point</a>.',P(air(124,196)+R(200,30,94,56,'var(--bg)',C,6,3)+T(247,64,'Radio',18,C,'middle',600)+L('M297 58H390','var(--blue)',7)+T(343,42,'Ethernet',16))]
+].map(([h,s,t,g])=>`<div class="path">${g}<div><h3>${h}</h3><p style="margin:0"><b>${s}.</b> ${t}</p></div></div>`).join('');
+// apps on the robot
+$('appmap').innerHTML=R(10,20,240,180,'#141414','#fff',10,3)+T(130,48,'Systemcore',20,'#fff','middle',600)+['Elastic','AdvantageScope Lite','REV Hardware Client 2'].map((t,i)=>R(26,62+44*i,208,36,['#fff','#cfcfcf','#a3a3a3'][i],'none',5)+T(130,86+44*i,t,18,'#000','middle',600)).join('')+
+L('M254 108H352','var(--blue)',6)+T(303,82,'USB-C, Wi‑Fi',16)+T(303,100,'or Ethernet',16)+R(360,34,180,116,'var(--bg)',C,8,3)+R(374,48,152,24,'var(--soft)',C,4,1)+T(450,66,'robot.local',17)+['#fff','#cfcfcf','#a3a3a3'].map((c,i)=>R(378+50*i,84,42,42,c,C,5)).join('')+`<path d="M340 170h220l-14-16H354z" fill="currentColor"/>`+T(450,194,'Any browser',18,C,'middle',600)+
+tw('M126 203V240H300',6)+T(116,232,'CAN',17,C,'end',600)+R(306,220,234,46,'var(--bg)',C,6)+T(423,249,'SPARKs, hubs, encoders',18);
+// leds
+$('leds').innerHTML=[['PWR','#2fbf5b','','Solid green','Good power'],['PWR','#555','','Off','No power, or + and − swapped'],['MODE','#f3cb2e','','Solid yellow','On and disabled'],['MODE','#f3cb2e','slow','Blinking yellow','Enabled. Stand clear'],['MODE','#555','','Off','No power, or an internal fault'],['STATUS','#555','','Off','No faults'],['STATUS','#e2382b','','Solid red','Hardware fault not cleared'],['STATUS','#e2382b','fast','Fast blinking red','CAN fault, or very fast for brownout. The screen says which'],['STATUS','#e2382b','slow','Red blinks, then a pause','Screen hardware fault']].map(([n,c,k,a,b])=>`<div class="led"><i class="${k}" style="--c:${c}"></i><div><b>${n}: ${a}</b><span>${b}</span></div></div>`).join('');
+const t=$('team'),es=()=>document.documentElement.lang=='es';const ip=()=>{const n=+t.value,ok=/^\d+$/.test(t.value.trim())&&n>0&&n<=25599,b=`10.${Math.floor(n/100)}.${n%100}.`;$('i1').textContent=ok?b+1:'–';$('i2').textContent=ok?b+2:'–';$('i3').textContent=ok?b+(es()?'6 a .19':'6 to .19'):'–';$('msg').textContent=ok?(es()?'Solo aplica a través del radio. Deja todo en DHCP a menos que tengas una razón para no hacerlo.':'Only applies through the radio. Leave everything on DHCP unless you have a reason not to.'):(es()?'Escribe un número de equipo del 1 al 25599.':'Enter a team number from 1 to 25599.')};
+t.addEventListener('input',ip);ip();
+}
+// Languages. To add one: add a button with data-l, and a table here from English text to the new text.
+// {} stands for a link, address or bold part: leave it empty to keep it, or put the translated words inside.
+{
+const LANG={es:{
+"Systemcore setup cheat sheet": "Guía rápida para configurar Systemcore",
+"Feed it battery voltage, plug a laptop into LINK or join its own Wi-Fi, open {robot.local}, update, set your team number. You don't need a robot radio until you're on a field.": "Aliméntalo con voltaje de batería, conecta una laptop a LINK o únete a su propio Wi-Fi, abre {}, actualiza y pon el número de tu equipo. No necesitas el radio del robot hasta que estés en una cancha.",
+"CAN bus": "Bus CAN",
+"Basics": "Lo básico",
+"First boot": "Primer arranque",
+"Wiring": "Cableado",
+"Pinouts": "Pines",
+"Connect": "Conexión",
+"Lights": "Luces",
+"Fix it": "Solución de fallas",
+"Best practices": "Buenas prácticas",
+"Links": "Enlaces",
+"Rules": "Reglas",
+"Six things to know before you touch a wire": "Seis cosas que debes saber antes de tocar un cable",
+"Straight from the battery circuit": "Directo del circuito de la batería",
+"Don't put a regulator or VRM in front of it. Some can't supply enough at full load. It draws up to 40 W.": "No le pongas un regulador ni un VRM antes. Algunos no dan suficiente potencia a plena carga. Consume hasta 40 W.",
+"Already inside every CAN port": "Ya viene dentro de cada puerto CAN",
+"You can't switch it off, so Systemcore is always one end of the bus. You add the terminator at the other end.": "No se puede desactivar, así que Systemcore siempre es un extremo del bus. Tú agregas la resistencia terminal en el otro extremo.",
+"Not 5 V": "No 5 V",
+"Smart I/O and I2C supply 3.3 V and share about 1 A in total. Analog reads 0 to 3.3 V only.": "Smart I/O e I2C entregan 3.3 V y comparten cerca de 1 A en total. Las entradas analógicas solo leen de 0 a 3.3 V.",
+"Data only": "Solo datos",
+"The USB-C LINK port": "El puerto USB-C LINK",
+"A laptop on LINK will not power Systemcore. You always need a battery or supply on PWR/BRIDGE.": "Una laptop en LINK no alimenta a Systemcore. Siempre necesitas una batería o fuente en PWR/BRIDGE.",
+"Gold": "Oro",
+"Contacts must match": "Los contactos deben coincidir",
+"Every port uses gold contacts. Tin crimps in a gold socket can corrode, so buy or crimp gold.": "Todos los puertos usan contactos de oro. Una terminal de estaño en un conector de oro puede corroerse, así que compra o poncha terminales de oro.",
+"Three versions, one family": "Tres versiones, una familia",
+"The OS image, WPILib and the FIRST Driver Station must all be 2027.1. The old NI Driver Station won't work.": "La imagen del sistema, WPILib y la FIRST Driver Station deben ser todas 2027.1. La antigua Driver Station de NI no funciona.",
+"First boot, from box to enabled": "Primer arranque, de la caja a habilitado",
+"Install the software while you still have internet. Joining Systemcore's Wi-Fi takes your laptop offline.": "Instala el software mientras todavía tienes internet. Al unirte al Wi-Fi de Systemcore, tu laptop se queda sin conexión.",
+"{1}Install software": "{}Instala el software",
+"{WPILib 2027.1}, the {FIRST Driver Station}, your vendor tools, and {Limelight Hardware Manager} for recovery.": "{}, la {}, las herramientas de tus proveedores y {} para recuperación.",
+"{2}Power it": "{}Enciéndelo",
+"Battery through your power distribution into PWR/BRIDGE. Wait for PWR to turn solid green.": "De la batería, por la distribución de energía, a PWR/BRIDGE. Espera a que PWR quede en verde fijo.",
+"{3}Connect a laptop": "{}Conecta una laptop",
+"Use a USB-C data cable to LINK, or join {SYSTEMCORE-…} Wi-Fi with the password on its screen.": "Usa un cable USB-C de datos en LINK, o únete al Wi-Fi {} con la contraseña que aparece en su pantalla.",
+"{4}Open the dashboard": "{}Abre el panel web",
+"Go to {http://robot.local}. The top bar shows voltage and temperature.": "Entra a {}. La barra superior muestra voltaje y temperatura.",
+"Keep power on": "No quites la energía",
+"{5}Update the OS": "{}Actualiza el sistema",
+"In Configure & Update, select the {.llupdate file} and click Flash Update. Keep all settings. It takes a few minutes, then reboots.": "En Configure & Update, elige el {archivo .llupdate} y haz clic en Flash Update. Conserva toda la configuración. Tarda unos minutos y luego reinicia.",
+"Team 2283": "Equipo 2283",
+"{6}Set team number and Wi‑Fi": "{}Pon número de equipo y Wi‑Fi",
+"On the same page, click Change Team Number. Then set your own Wi-Fi name and password, and your country code.": "En la misma página, haz clic en Change Team Number. Luego pon tu propio nombre y contraseña de Wi-Fi, y el código de tu país.",
+"{7}Match the Driver Station": "{}Configura la Driver Station",
+"Enter the same team number in its {Settings tab}. Robot Ping and Connection should light up. Without a radio, Radio Ping stays off.": "Pon el mismo número de equipo en su {pestaña Settings}. Robot Ping y Connection deben encenderse. Sin radio, Radio Ping queda apagado.",
+"{8}Deploy, then enable": "{}Sube el código y habilita",
+"Create a 2027 project with your team number and deploy it. Wheels off the ground. MODE goes from solid to blinking yellow when enabled.": "Crea un proyecto 2027 con tu número de equipo y súbelo. Ruedas sin tocar el piso. MODE pasa de amarillo fijo a parpadeante al habilitar.",
+"{Which image do I download?} If the ports have printed labels, use the {beta} file, including on production units from the kit. If there are no labels, it's an alpha unit and needs the {alpha} file.": "{¿Qué imagen descargo?} Si los puertos tienen etiquetas impresas, usa el archivo {}, también en las unidades de producción del kit. Si no tienen etiquetas, es una unidad alpha y necesita el archivo {}.",
+"The whole robot on one page": "Todo el robot en una página",
+"Power on the left, Systemcore in the middle, network below. Two CAN buses are shown, and you have five.": "La energía a la izquierda, Systemcore al centro y la red abajo. Se muestran dos buses CAN, y tienes cinco.",
+"Radio power": "Energía del radio",
+"to RIO port": "al puerto RIO",
+"Battery": "Batería",
+"120 A main": "120 A",
+"Main breaker": "Interruptor principal",
+"Power distribution": "Distribución",
+"120 Ω terminator on": "Terminal de 120 Ω,",
+"end of bus S1": "extremo del bus S1",
+"Robot radio": "Radio del robot",
+"Drive motor": "Controladores",
+"controllers": "de tracción",
+"More drive": "Más tracción",
+"CAN bus S1, one daisy chain": "Bus CAN S1, una sola cadena",
+"Arm devices": "Brazo",
+"120 Ω at the end": "120 Ω al final",
+"Signal light": "Luz de señal",
+"USB camera": "Cámara USB",
+"Driver laptop": "Laptop de manejo",
+"field Wi-Fi link": "Wi-Fi de la cancha",
+"Battery +": "Batería +",
+"Battery −": "Batería −",
+"CAN high": "CAN alto",
+"CAN low": "CAN bajo",
+"Network, USB": "Red, USB",
+"Motor and motor controller power is left out for clarity. The bus split is an example. Pick your own by subsystem.": "No se muestra la energía de los motores ni de sus controladores para que sea más claro. La división de buses es un ejemplo. Elige la tuya por subsistema.",
+"Systemcore power": "Energía de Systemcore",
+"18 AWG into PWR/BRIDGE, red to + and black to −. The input is reverse-polarity protected, and PWR stays dark if you swap them.": "Cable 18 AWG a PWR/BRIDGE, rojo a + y negro a −. La entrada está protegida contra polaridad inversa, y PWR queda apagado si los inviertes.",
+"On a {VH-109}, use 12 V into the green connector, passive PoE into the RIO port, or both from the same source and voltage. A {REV Radio Power Module} puts out 18 V, so {never combine it with the 12 V input}.": "En un {}, usa 12 V en el conector verde, PoE pasivo en el puerto RIO, o ambos con la misma fuente y voltaje. Un {} entrega 18 V, así que {nunca lo combines con la entrada de 12 V}.",
+"Robot signal light": "Luz de señal del robot",
+"It has its own RSL port: 10 V, about 100 mA. A short shuts the output off and it retries within a second.": "Tiene su propio puerto RSL: 10 V, cerca de 100 mA. Un corto apaga la salida y vuelve a intentar en menos de un segundo.",
+"Smart I/O can't power them. Use a powered hub or injector, such as the {REV Servo Hub} or {Servo Power Module}.": "Smart I/O no puede alimentarlos. Usa un hub o inyector con alimentación, como el {} o el {}.",
+"What goes in each plug": "Qué va en cada conector",
+"Cable ends, wire side up. Check the pin letters printed beside each port before you push anything in. Part numbers are in the {cable specifications}.": "Extremos de los cables, con los hilos hacia arriba. Revisa las letras impresas junto a cada puerto antes de conectar. Los números de parte están en las {especificaciones de cables}.",
+"Pins 1 to 4: CAN L, CAN H, +, −. Micro-Fit+. Power 18 AWG, CAN 20 AWG.": "Pines 1 a 4: CAN L, CAN H, +, −. Micro-Fit+. Energía 18 AWG, CAN 20 AWG.",
+"High": "Alto",
+"Low": "Bajo",
+"Pins 1 to 2: High, Low. Molex SL, 22 AWG twisted pair.": "Pines 1 a 2: alto, bajo. Molex SL, par trenzado 22 AWG.",
+"Signal": "Señal",
+"Pins 1 to 3: −, 3.3 V, Signal. Molex SL, 22 AWG. PWM, digital, analog, LED, encoder.": "Pines 1 a 3: −, 3.3 V, señal. Molex SL, 22 AWG. PWM, digital, analógico, LED, encoder.",
+"Pins 1 to 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Qwiic order.": "Pines 1 a 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Orden Qwiic.",
+"Pins 1 to 2: −, 10 V. Molex SL, 22 AWG.": "Pines 1 a 2: −, 10 V. Molex SL, 22 AWG.",
+"{Reusing roboRIO I2C cables?} SDA and SCL are reversed. Systemcore follows the Qwiic pinout, so swap those two wires first.": "{¿Vas a reusar cables I2C de roboRIO?} SDA y SCL están invertidos. Systemcore usa el orden de pines Qwiic, así que primero intercambia esos dos cables.",
+"CAN: one line, two ends, 60 ohms": "CAN: una línea, dos extremos, 60 ohms",
+"120 Ω inside": "120 Ω interna",
+"End": "Extremo",
+"{Right.} A single daisy chain with a 120 Ω terminator after the last device.": "{Correcto.} Una sola cadena con una resistencia terminal de 120 Ω después del último dispositivo.",
+"Star splice": "Estrella",
+"Same ID": "Mismo ID",
+"twice": "repetido",
+"{Wrong.} A star with long branches and no terminator. It may work on the bench, then drop out in a match.": "{Incorrecto.} Una estrella con ramas largas y sin resistencia terminal. Puede funcionar en la mesa y luego fallar en un partido.",
+"Check with a meter": "Mídelo con multímetro",
+"With power off, measure between yellow and green. About 60 is right, 120 means a missing end or a broken wire, and 40 means one terminator too many.": "Sin energía, mide entre amarillo y verde. Cerca de 60 es correcto, 120 indica que falta un extremo o hay un cable roto, y 40 que sobra una resistencia terminal.",
+"Split by subsystem": "Divide por subsistema",
+"S0 to S4 are separate buses, so a cut wire on the arm doesn't take out the drivetrain. In code, every CAN device now needs its port as well as its ID.": "S0 a S4 son buses separados, así que un cable cortado en el brazo no deja sin control a la tracción. En el código, cada dispositivo CAN ahora necesita su puerto además de su ID.",
+"S0 is shared": "S0 es compartido",
+"The CAN pins in PWR/BRIDGE are the same bus as S0. Don't plan them as two buses.": "Los pines CAN de PWR/BRIDGE son el mismo bus que S0. No los cuentes como dos buses.",
+"Keep FD and classic apart": "Separa FD y CAN clásico",
+"All five ports can run CAN FD. A classic-only device will throw errors on an FD bus, so group devices by what they support.": "Los cinco puertos aceptan CAN FD. Un dispositivo solo clásico causa errores en un bus FD, así que agrupa los dispositivos según lo que soportan.",
+"You can test without a robot radio": "Puedes probar sin el radio del robot",
+"Any of the first three links is enough to open the dashboard, deploy code and drive from the Driver Station.": "Cualquiera de las tres primeras conexiones basta para abrir el panel web, subir código y manejar desde la Driver Station.",
+"USB-C data cable": "Cable USB-C de datos",
+"USB-C to LINK": "USB-C a LINK",
+"{Best for first setup.} {172.26.0.1} on Windows, {172.27.0.1} on Mac or Linux. Your laptop can stay on shop Wi-Fi for internet.": "{Lo mejor para la primera configuración.} {} en Windows, {} en Mac o Linux. Tu laptop puede seguir en el Wi-Fi del taller para tener internet.",
+"Systemcore Wi-Fi": "Wi-Fi de Systemcore",
+"{Untethered, no radio.} {172.30.0.1}. Your laptop loses internet unless it has another link.": "{Sin cable y sin radio.} {}. Tu laptop pierde internet a menos que tenga otra conexión.",
+"Ethernet cable": "Cable Ethernet",
+"Ethernet, direct": "Ethernet directo",
+"{Fastest cable, no radio.} The address is self-assigned and starts with 169.254, so just use {robot.local}.": "{El cable más rápido, sin radio.} La dirección se asigna sola y empieza con 169.254, así que usa {}.",
+"{Fields, and full-range practice.} {10.TE.AM.2}, handed out by the radio. For practice, the radio maker recommends {a second VH-109 as the access point}.": "{Canchas y práctica a distancia completa.} {}, asignada por el radio. Para practicar, el fabricante del radio recomienda {un segundo VH-109 como punto de acceso}.",
+"Your robot's addresses": "Las direcciones de tu robot",
+"Team number": "Número de equipo",
+"Other devices, static{10.22.83.6 to .19}": "Otros dispositivos, fijas{}",
+"Which one for the shop?": "¿Cuál uso en el taller?",
+"Use USB-C or Ethernet for repeated deploys, and Wi-Fi for untethered driving at short range. Wi-Fi also takes a little longer to appear after power-up.": "USB-C o Ethernet para subir código muchas veces, y Wi-Fi para manejar sin cable a corta distancia. El Wi-Fi también tarda un poco más en aparecer al encender.",
+"Wi-Fi limits": "Límites del Wi-Fi",
+"It only broadcasts its own network, and can't join your shop's. The 5 GHz band is rated for indoor use. {Posters on Chief Delphi} say it's tuned for FTC field sizes, not FRC.": "Solo emite su propia red y no puede unirse a la de tu taller. La banda de 5 GHz es para uso en interiores. {Usuarios de Chief Delphi} dicen que está ajustado para canchas de FTC, no de FRC.",
+"Untethered means it can drive away": "Sin cable, el robot se puede ir",
+"Put the robot on blocks for the first enable. Keep someone's hand by the spacebar, which is E-Stop, and expect range to run out sooner than with a radio.": "Sube el robot a bloques la primera vez que lo habilites. Que alguien tenga la mano en la barra espaciadora, que es el paro de emergencia, y espera menos alcance que con un radio.",
+"Setting up the radio": "Cómo configurar el radio",
+"Plug Systemcore into the port marked RIO. In the {VH-109 setup page}, turn on {Enable SystemCore Mode} so {robot.local} gets the right address.": "Conecta Systemcore al puerto marcado RIO. En la {página de configuración del VH-109}, activa {} para que {} tenga la dirección correcta.",
+"Run your tools from the robot": "Usa tus herramientas desde el robot",
+"Systemcore can host apps itself. Open {robot.local}, click a tile, and the app opens in your browser with nothing to install on the laptop.": "Systemcore puede alojar apps. Abre {}, haz clic en un ícono y la app se abre en tu navegador, sin instalar nada en la laptop.",
+"or Ethernet": "o Ethernet",
+"Any browser": "Cualquier navegador",
+"SPARKs, hubs, encoders": "SPARK, hubs, encoders",
+"Systemcore hosts the apps and your browser opens them. REV Hardware Client 2 reaches devices through the robot's CAN buses.": "Systemcore aloja las apps y tu navegador las abre. REV Hardware Client 2 llega a los dispositivos por los buses CAN del robot.",
+"Why bother": "Por qué vale la pena",
+"Any laptop, tablet or Chromebook can help in the pit.": "Cualquier laptop, tableta o Chromebook puede ayudar en los pits.",
+"Update and test REV devices over CAN, without plugging USB into each one.": "Actualiza y prueba dispositivos REV por CAN, sin conectar USB a cada uno.",
+"Look at live data and logs with no internet and no robot radio.": "Revisa datos en vivo y registros sin internet y sin radio.",
+"When to use the desktop version": "Cuándo usar la versión de escritorio",
+"In matches. Run your dashboard on the Driver Station laptop, so it doesn't have to load from the robot.": "En partidos. Abre tu dashboard en la laptop de la Driver Station, para que no tenga que cargarse desde el robot.",
+"For deep log review. AdvantageScope Lite leaves out some tabs and log formats.": "Para analizar registros a fondo. AdvantageScope Lite no incluye algunas pestañas ni formatos.",
+"Driver dashboard, nearly the same as on desktop. Look for its tile on the Home page.": "Dashboard para el driver, casi igual al de escritorio. Busca su ícono en la página Home.",
+"Live graphs, field views and logs. Comes with recent OS images. Upload field and robot models separately.": "Gráficas en vivo, vistas de la cancha y registros. Viene con las imágenes recientes del sistema. Los modelos de cancha y robot se suben aparte.",
+"You install this one. In the desktop client, open Local Devices and click Install next to your Systemcore.": "Esta la instalas tú. En el cliente de escritorio, abre Local Devices y haz clic en Install junto a tu Systemcore.",
+"Anything else": "Cualquier otra",
+"Click Add Package on the Home page and choose the vendor's {.ipk} file. This stops robot code while it installs, so do it in the pit.": "Haz clic en Add Package en la página Home y elige el archivo {} del proveedor. Esto detiene el código del robot mientras se instala, así que hazlo en los pits.",
+"Read the lights first": "Primero mira las luces",
+"PWR: Solid green": "PWR: verde fijo",
+"Good power": "Energía correcta",
+"PWR: Off": "PWR: apagado",
+"No power, or + and − swapped": "Sin energía, o + y − invertidos",
+"MODE: Solid yellow": "MODE: amarillo fijo",
+"On and disabled": "Encendido y deshabilitado",
+"MODE: Blinking yellow": "MODE: amarillo parpadeante",
+"Enabled. Stand clear": "Habilitado. Aléjate",
+"MODE: Off": "MODE: apagado",
+"No power, or an internal fault": "Sin energía, o falla interna",
+"STATUS: Off": "STATUS: apagado",
+"No faults": "Sin fallas",
+"STATUS: Solid red": "STATUS: rojo fijo",
+"Hardware fault not cleared": "Falla de hardware sin resolver",
+"STATUS: Fast blinking red": "STATUS: rojo con parpadeo rápido",
+"CAN fault, or very fast for brownout. The screen says which": "Falla de CAN, o brownout si es muy rápido. La pantalla dice cuál",
+"STATUS: Red blinks, then a pause": "STATUS: parpadeos rojos y pausa",
+"Screen hardware fault": "Falla de la pantalla",
+"Brownout: what happens as voltage drops": "Brownout: qué pasa cuando baja el voltaje",
+"May shut off": "Puede apagarse",
+"Outputs off": "Salidas apagadas",
+"Below 6.75 V Systemcore disables motors and pneumatics to save itself. They come back once you're above 7.5 V. Both limits can be {changed in code}.": "Debajo de 6.75 V, Systemcore deshabilita motores y neumática para protegerse. Regresan al subir de 7.5 V. Ambos límites se pueden {cambiar en el código}.",
+"Seeing it often? Check the battery and main connections, then add current limits to your motors.": "¿Pasa seguido? Revisa la batería y las conexiones principales, y luego limita la corriente de tus motores.",
+"On the screen": "En la pantalla",
+"The screen shows voltage, team number, each network's address, and CAN and I/O faults. Until you set a Wi-Fi password, it shows the generated one after {P:}.": "La pantalla muestra voltaje, número de equipo, la dirección de cada red y fallas de CAN y de I/O. Hasta que pongas una contraseña de Wi-Fi, muestra la generada después de {}.",
+"Can't connect? Work down this list": "¿No conecta? Sigue esta lista",
+"PWR light is off": "La luz PWR está apagada",
+"No power or reversed wires. USB-C alone won't light it.": "No hay energía o los cables están invertidos. USB-C por sí solo no la enciende.",
+"robot.local won't load": "robot.local no carga",
+"Type the address for your link: {172.26.0.1} USB on Windows, {172.27.0.1} USB on Mac or Linux, {172.30.0.1} Wi-Fi.": "Escribe la dirección de tu conexión: {} USB en Windows, {} USB en Mac o Linux, {} Wi-Fi.",
+"The address works, the name doesn't": "La dirección funciona, el nombre no",
+"Another network is answering for .local names. {Turn off other adapters}, VPNs and proxies.": "Otra red está respondiendo a los nombres .local. {Apaga otros adaptadores}, VPN y proxies.",
+"Neither works": "No funciona ninguno",
+"Set the laptop adapter to Automatic (DHCP). For Ethernet, the screen should show an address after {Eth:}, not dots.": "Pon el adaptador de la laptop en automático (DHCP). En Ethernet, la pantalla debe mostrar una dirección después de {}, no puntos.",
+"Dashboard loads, Driver Station doesn't connect": "El panel web carga, la Driver Station no conecta",
+"Match team numbers in both places, check all versions are 2027.1, then check the {Windows firewall}.": "Usa el mismo número de equipo en ambos lados, revisa que todas las versiones sean 2027.1 y luego revisa el {firewall de Windows}.",
+"Connected, \"No Robot Code\"": "Conectado, \"No Robot Code\"",
+"Open System, then Robot Program Log in the dashboard. It shows why code failed to start.": "Abre System y luego Robot Program Log en el panel web. Ahí se ve por qué no arrancó el código.",
+"Won't boot or a failed update": "No arranca o falló una actualización",
+"{Recovery:} remove power, connect LINK to a laptop running {Limelight Hardware Manager}, hold CONF, apply power, release, then flash the full .zip image. Alpha units enter this mode when USB-C is connected before power.": "{Recuperación:} quita la energía, conecta LINK a una laptop con {}, mantén presionado CONF, aplica energía, suelta y graba la imagen .zip completa. Las unidades alpha entran en este modo si conectas USB-C antes de la energía.",
+"Still stuck": "Sigue sin funcionar",
+"Generate a Support Bundle from the dashboard and upload it to {Limelight Tools}. It includes your robot program unless you tick the box to leave it out.": "Genera un Support Bundle desde el panel web y súbelo a {}. Incluye el programa de tu robot, a menos que marques la casilla para dejarlo fuera.",
+"Do": "Sí",
+"Set your own Wi-Fi password on day one, and keep it off the robot and out of your code.": "Pon tu propia contraseña de Wi-Fi desde el primer día, y no la escribas en el robot ni en tu código.",
+"Twist CAN pairs, yellow for high and green for low, and tag each bus with its own color.": "Trenza los pares CAN, amarillo para alto y verde para bajo, y marca cada bus con su propio color.",
+"Leave about 13 mm of loose wire behind each plug so crimps don't carry the strain.": "Deja unos 13 mm de cable libre detrás de cada conector para que las terminales no carguen la tensión.",
+"Tug-test every connector and tie cables down close to the port.": "Jala cada conector para probarlo y sujeta los cables cerca del puerto.",
+"Mount with M4, M3 or #8 screws where you can see the screen and reach LINK.": "Móntalo con tornillos M4, M3 o #8 donde puedas ver la pantalla y alcanzar LINK.",
+"Update vendor libraries and device firmware along with the OS.": "Actualiza las librerías de proveedores y el firmware de los dispositivos junto con el sistema.",
+"Freeze versions before an event, and carry the image and installers on a USB drive.": "Congela las versiones antes de un evento, y lleva la imagen y los instaladores en una memoria USB.",
+"Don't": "No",
+"Drive relays, or plug in SPI sensors or 5 V analog sensors. They {aren't supported}.": "No uses relevadores, sensores SPI ni sensores analógicos de 5 V. {No son compatibles}.",
+"Use both power inputs on an alpha unit.": "No uses las dos entradas de energía en una unidad alpha.",
+"Assume old limit switch wiring works on alpha units. They pull down, while production units pull up like a roboRIO.": "No supongas que el cableado viejo de los limit switches sirve en unidades alpha. Usan pull-down, mientras que las de producción usan pull-up como el roboRIO.",
+"Put Systemcore in the middle of a CAN bus.": "No pongas Systemcore en medio de un bus CAN.",
+"Use Edit I/O Types while driving. It pauses robot code.": "No uses Edit I/O Types mientras manejas. Pausa el código del robot.",
+"Cut power during an update.": "No cortes la energía durante una actualización.",
+"Before every match": "Antes de cada partido",
+"Fresh battery, PWR green, STATUS off": "Batería cargada, PWR en verde, STATUS apagado",
+"Ethernet clicked in at both ends": "Ethernet bien conectado en ambos extremos",
+"Screen shows your 10.TE.AM.2 address": "La pantalla muestra tu dirección 10.TE.AM.2",
+"No CAN or I/O faults on screen": "Sin fallas de CAN ni de I/O en pantalla",
+"USB-C laptop cable removed": "Cable USB-C de la laptop desconectado",
+"Downloads and links": "Descargas y enlaces",
+"Download": "Descargas",
+"Pick the newest 2027.1 installer": "Elige el instalador 2027.1 más nuevo",
+"Replaces the NI Driver Station": "Reemplaza la Driver Station de NI",
+"Systemcore OS, latest beta image": "Systemcore OS, última imagen beta",
+"For labeled and production units": "Para unidades con etiquetas y de producción",
+"All Systemcore OS images": "Todas las imágenes de Systemcore OS",
+"Alpha images are here": "Aquí están las imágenes alpha",
+"Limelight Hardware Manager and CAD": "Limelight Hardware Manager y CAD",
+"For recovery flashing": "Para grabar en modo de recuperación",
+"Can also run on Systemcore": "También funciona en Systemcore",
+"REVLib and SPARK firmware": "REVLib y firmware de SPARK",
+"2027 versions and notes": "Versiones 2027 y notas",
+"2027 versions and CANivore package": "Versiones 2027 y paquete para CANivore",
+"Set up": "Configuración",
+"Systemcore datasheet": "Hoja de datos de Systemcore",
+"Pinouts, limits, light codes": "Pines, límites, códigos de luces",
+"WPILib setup guide": "Guía de instalación de WPILib",
+"Install to first deploy": "De la instalación al primer código",
+"Updating the OS": "Actualizar el sistema",
+"With screenshots": "Con capturas de pantalla",
+"Web dashboard": "Panel web",
+"What each page does": "Qué hace cada página",
+"Driver Station guide": "Guía de la Driver Station",
+"Tabs, keys, settings": "Pestañas, teclas, ajustes",
+"Driver Station laptop tips": "Consejos para la laptop de manejo",
+"Hardware and Windows setup": "Hardware y ajustes de Windows",
+"New for 2027": "Novedades de 2027",
+"What changed from the roboRIO": "Qué cambió desde el roboRIO",
+"Wire and connect": "Cableado y conexión",
+"Cable specifications": "Especificaciones de cables",
+"Connectors, crimps, tools": "Conectores, terminales, herramientas",
+"Molex FIRST portal": "Portal FIRST de Molex",
+"Official connector parts": "Partes oficiales de conectores",
+"CAN devices": "Dispositivos CAN",
+"WPILib overview": "Resumen de WPILib",
+"Radio wiring": "Cableado del radio",
+"VH-109 power and ports": "Energía y puertos del VH-109",
+"Radio programming": "Programación del radio",
+"Includes SystemCore Mode": "Incluye SystemCore Mode",
+"Practicing at home": "Practicar en casa",
+"Access point options": "Opciones de punto de acceso",
+"IP addresses": "Direcciones IP",
+"Field, pit and home": "Cancha, pits y casa",
+"Network troubleshooting": "Fallas de red",
+"Step by step": "Paso a paso",
+"Hardware and help": "Hardware y ayuda",
+"Systemcore at AndyMark": "Systemcore en AndyMark",
+"Product page": "Página del producto",
+"PDH documentation": "Documentación del PDH",
+"18 V PoE for the VH-109": "PoE de 18 V para el VH-109",
+"Powered servo control": "Control de servos con alimentación",
+"Systemcore testing notes": "Notas de prueba de Systemcore",
+"Version matching, known issues": "Versiones compatibles, fallas conocidas",
+"Log and support bundle analysis": "Análisis de registros y support bundles",
+"FIRST season materials": "Materiales de temporada de FIRST",
+"2027 manual, from January 9": "Manual 2027, desde el 9 de enero",
+"Check these after kickoff on January 9, 2027": "Revisa esto después del kickoff del 9 de enero de 2027",
+"The {2027 game manual} isn't out yet. As of December 29, 2026, these are still open: the breaker size and channel for Systemcore, whether its Wi-Fi must be off at events, and final radio wiring rules. Follow the manual if it disagrees with this page.": "El {manual del juego 2027} aún no sale. Al 29 de diciembre de 2026 falta saber: el valor del breaker y el canal para Systemcore, si su Wi-Fi debe estar apagado en los eventos y las reglas finales de cableado del radio. Si el manual dice otra cosa, sigue el manual.",
+"FIRST has already previewed an {18-motor limit}, {relays leaving the legal parts list}, and CANivore staying legal as an extra bus for 2027 only. At events, the Driver Station laptop must run Windows.": "FIRST ya adelantó un {límite de 18 motores}, que {los relevadores salen de la lista de partes legales} y que CANivore sigue siendo legal como bus extra solo en 2027. En los eventos, la laptop de la Driver Station debe usar Windows."
+}};
+const ARIA={es:{"dev": "Frente de Systemcore con cada puerto marcado en su posición real", "wire": "Diagrama de cableado: la batería pasa por el interruptor principal a la distribución, que alimenta Systemcore y el radio; CAN va de Systemcore por los controladores hasta una resistencia terminal; Ethernet va de Systemcore al radio", "good": "Correcto: Systemcore, tres dispositivos en línea y una resistencia terminal de 120 ohms al final", "bad": "Incorrecto: dispositivos en estrella sin resistencia terminal", "appmap": "Elastic, AdvantageScope Lite y REV Hardware Client 2 están en Systemcore y se abren en el navegador de cualquier laptop o tableta"}};
+const units=[],ser=e=>[...e.childNodes].map(n=>n.nodeType==3?n.data:n.nodeType==1?'{'+n.textContent+'}':'').join('').replace(/\s+/g,' ').trim();
+const scan=e=>{if(e.matches('script,style,.team,.wm,#i1,#i2,#i3,#msg'))return;if([...e.childNodes].some(n=>n.nodeType==3&&n.data.trim())){if(e.closest('svg')&&e.hasAttribute('textLength'))return;units.push(e)}else[...e.children].forEach(scan)};
+document.querySelectorAll('header,nav,section,footer').forEach(scan);
+const leaf=e=>{while(e.children.length==1&&e.childNodes.length==1)e=e.firstElementChild;return e};
+for(const u of units){u._k=ser(u);u._e=[...u.children];u._t=u._e.map(c=>leaf(c).textContent);u._c=[...u.childNodes]}
+for(const id in ARIA.es)document.getElementById(id)._a=document.getElementById(id).getAttribute('aria-label');
+const setLang=l=>{const d=LANG[l];if(!d)l='en';document.documentElement.lang=l;
+for(const u of units){const v=d?.[u._k];u._e.forEach((c,i)=>{if(!c.id&&leaf(c).textContent!=u._t[i])leaf(c).textContent=u._t[i]});
+if(!v){u.replaceChildren(...u._c);continue}
+let i=0;u.replaceChildren(...v.split(/(\{[^}]*\})/).filter(Boolean).map(p=>{if(p[0]!='{')return p;const c=u._e[i++];if(p.length>2)leaf(c).textContent=p.slice(1,-1);return c}))}
+for(const id in ARIA.es){const e=document.getElementById(id);e.setAttribute('aria-label',ARIA[l]?.[id]||e._a)}
+document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l==l));
+document.getElementById('team').dispatchEvent(new Event('input'))};
+window.setLang=setLang;
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{setLang(b.dataset.l);try{localStorage.setItem('sc-lang',b.dataset.l)}catch{}}));
+let l=new URLSearchParams(location.search).get('lang');if(!l)try{l=localStorage.getItem('sc-lang')}catch{}
+setLang(l||(/^es/i.test(navigator.language)?'es':'en'));
+}
+</script>
+
+</body></html>

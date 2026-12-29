@@ -1,0 +1,45 @@
+site_name: Panteras 2283
+site_description: Wiki del equipo Panteras 2283 de FIRST Robotics Competition
+repo_url: https://github.com/Panteras2283/2283_Wiki
+repo_name: 2283_Wiki
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  font: {text: Jost, code: Roboto Mono}
+  icon: {logo: material/robot}
+  features: [navigation.tabs, navigation.top, toc.follow, search.highlight, content.action.edit]
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: black
+      toggle: {icon: material/weather-night, name: Modo oscuro}
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: black
+      toggle: {icon: material/weather-sunny, name: Modo claro}
+
+extra_css: [css/extra.css]
+
+nav:
+  - Inicio: index.md
+  - Systemcore: systemcore/index.md
+  - Contribuir: contribuir.md
+
+plugins:
+  - search
+  - i18n:
+      docs_structure: suffix
+      languages:
+        - {locale: es, name: Español, default: true, build: true}
+        - locale: en
+          name: English
+          build: true
+          nav_translations: {Inicio: Home, Contribuir: Contribute}
+
+markdown_extensions:
+  - tables
+  - toc: {permalink: true}
+
+validation:
+  links: {anchors: warn}

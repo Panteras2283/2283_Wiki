@@ -1,0 +1,8 @@
+@import url("https://fonts.googleapis.com/css2?family=Michroma&display=swap");
+.md-header__topic:first-child{font-family:"BankGothic Md BT","Bank Gothic","BankGothic",Michroma,sans-serif;font-weight:700;text-transform:uppercase}
+@media (max-width:30em){.md-header__topic:first-child{font-size:.7rem}}
+.md-typeset h1,.md-typeset h2,.md-typeset h3{color:var(--md-default-fg-color);font-weight:600}
+.md-typeset a{text-decoration:underline}
+[data-md-color-scheme=default][data-md-color-primary]{--md-typeset-a-color:#000;--md-accent-fg-color:#555}
+[data-md-color-scheme=slate][data-md-color-primary]{--md-default-bg-color:#101010;--md-default-fg-color:#f4f4f4;--md-default-fg-color--light:#b5b5b5;--md-typeset-color:#e6e6e6;--md-code-bg-color:#222;--md-code-fg-color:#eee;--md-footer-bg-color:#000;--md-footer-bg-color--dark:#000;--md-typeset-a-color:#fff;--md-accent-fg-color:#bbb}
+[data-md-color-scheme=slate] .md-typeset img{border-radius:.3rem}
