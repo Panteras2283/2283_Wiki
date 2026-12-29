@@ -17,6 +17,7 @@ hooks: [hooks.py]
 nav:
   - Inicio: index.md
   - Systemcore: systemcore/index.md
+  - Código: codigo/index.md
   - Contribuir: contribuir.md
 
 plugins:
@@ -28,7 +29,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables

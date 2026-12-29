@@ -11,6 +11,7 @@ This is where we keep what the team learns, so it isn't lost when someone gradua
 <!-- vista: articulos -->
 
 - [Set up Systemcore](systemcore/index.md): first boot, wiring, CAN, connecting without a radio, lights and troubleshooting.
+- [Competition robot code](codigo/index.md): the code for every robot since 2024, with controls, autos and links to each mechanism.
 
 ## Something missing?
 
