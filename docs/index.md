@@ -10,6 +10,7 @@ Aquí guardamos lo que el equipo aprende, para que no se pierda cuando alguien s
 
 <!-- vista: articulos -->
 
+- [Tu primer día en programación](primer-dia/index.md): instala todo, maneja a Hurakán en un simulador y manda tu primer cambio.
 - [Configurar Systemcore](systemcore/index.md): primer arranque, cableado, CAN, conexión sin radio, luces y solución de fallas.
 - [Código de competencia](codigo/index.md): el código de cada robot desde 2024, con controles, autónomos y enlaces a cada mecanismo.
 

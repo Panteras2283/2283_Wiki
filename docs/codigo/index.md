@@ -165,13 +165,13 @@ Un robot para Crescendo con feeder, shooter y una Limelight para apuntar al spea
 3. **Abre la carpeta de adentro.** El proyecto está un nivel abajo: `SwerveWithPathPlanner` en 2026, `Panteras FRC 2025` en 2025 y `Bobot2024` en 2024. Si abres la de afuera, WPILib no lo reconoce.
 4. **Usa el WPILib de ese año.** El código de 2026 se compila con WPILib 2026. Puedes tener varios años instalados a la vez.
 
-> Este código es para roboRIO. No funciona en [Systemcore](../systemcore/index.md) sin pasarlo a WPILib 2027.
+> ¿Es tu primera vez? Sigue la guía de [tu primer día](../primer-dia/index.md). Este código es para roboRIO. No funciona en [Systemcore](../systemcore/index.md) sin pasarlo a WPILib 2027.
 
 <!-- menu: Más código -->
 
 ## Pretemporada y pruebas
 
-- [2283_2027_Preseason_AdvantageKit](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit): pretemporada 2027, terminada en diciembre de 2026. Los mecanismos de Hurakán reescritos con AdvantageKit, que también permite simularlos. Todavía usa WPILib 2026.
+- [2283_2027_Preseason_AdvantageKit](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit): pretemporada 2027, terminada en diciembre de 2026. Los mecanismos de Hurakán reescritos con AdvantageKit. El swerve ya se simula; las clases para simular los mecanismos existen, pero falta conectarlas. Todavía usa WPILib 2026.
 - [2283_2026_Offseason](https://github.com/Panteras2283/2283_2026_Offseason): Hurakán con QuestNav, que usa un visor Meta Quest para ubicar el robot.
 - [2283_Preseason_25-26](https://github.com/Panteras2283/2283_Preseason_25-26): pretemporada 2025-2026. Elevador y garra con el swerve nuevo de CTRE.
 - [2283_2026_SwerveWithPathplanner](https://github.com/Panteras2283/2283_2026_SwerveWithPathplanner): la base de swerve de 2026 con PathPlanner y visión, sin mecanismos.
