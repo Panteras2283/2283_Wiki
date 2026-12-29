@@ -18,6 +18,17 @@ No necesitas instalar nada. Todo se puede hacer desde GitHub.
 3. Agrega el artículo a `nav` en `mkdocs.yml` y a la lista de la página de inicio.
 4. Guarda las imágenes en una carpeta `img` junto al artículo.
 
+## Hacer que se vea bien
+
+El sitio acomoda tu artículo solo: cada `##` es una sección, los `###` se ponen en columnas y las citas con `>` se vuelven avisos destacados. Si quieres más:
+
+- **Pasos con número grande:** en una lista `1.`, empieza cada paso con el título en negritas.
+- **Dato grande:** escribe `### 120 Ω | Resistencia terminal` y lo que va antes de `|` sale en grande.
+- **Nombre corto en el menú:** pon `<!-- menu: Luces -->` una línea antes del `##`.
+- **Listas de sí y no:** pon `<!-- vista: si -->` o `<!-- vista: no -->` antes de la lista, con una línea en blanco en medio.
+
+Los dibujos animados están en `theme/assets/figuras.js`. El [artículo de Systemcore](systemcore/index.md) usa todo esto, así que sirve de ejemplo.
+
 ## Reglas
 
 - **Nunca escribas contraseñas, llaves ni tokens**, ni en texto ni en capturas de pantalla.

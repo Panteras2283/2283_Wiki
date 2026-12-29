@@ -1,0 +1,51 @@
+{%- set en = page and page.url.startswith('en/') -%}
+{%- set home = page and page.url in ('', './', 'en/') -%}
+<!DOCTYPE html>
+<html lang="{{ 'en' if en else 'es' }}">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{% if page and page.title and not home %}{{ page.title|striptags }} · {% endif %}{{ config.site_name }}</title>
+<meta name="description" content="{{ (page.meta.description if page and page.meta.description) or config.site_description }}">
+{% if page and page.canonical_url %}<link rel="canonical" href="{{ page.canonical_url }}">{% endif %}
+{%- set otro = (page.url[3:] if en else 'en/' ~ page.url) if page else 'en/' %}
+<link rel="icon" href="{{ 'img/favicon.svg'|url }}">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="{{ 'assets/panteras.css'|url }}">
+<script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t;if(localStorage.getItem('quieto'))document.documentElement.classList.add('quieto')}catch{}</script>
+<script defer src="{{ 'assets/figuras.js'|url }}"></script>
+<script defer src="{{ 'assets/sitio.js'|url }}"></script>
+</head>
+<body{% if home %} class="inicio"{% endif %} data-base="{{ base_url }}">
+<a class="salta" href="#contenido">{{ 'Skip to content' if en else 'Ir al contenido' }}</a>
+<div class="team">
+  <a class="wm" href="{{ ('en/' if en else './')|url }}" translate="no">
+    <svg class="lp" viewBox="0 0 2191 1872" aria-hidden="true"><use href="{{ 'assets/marca.svg'|url }}#pantera"/></svg>
+    <svg class="lw" viewBox="0 0 2532 152" role="img" aria-label="Panteras 2283"><use href="{{ 'assets/marca.svg'|url }}#nombre"/></svg></a>
+  <div class="barra">
+    <button type="button" id="buscar">{{ 'Search' if en else 'Buscar' }}</button>
+    <button type="button" id="tema" aria-label="{{ 'Light or dark' if en else 'Claro u oscuro' }}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <a href="{{ (((otro if en else page.url) if page else '') or './')|url }}" lang="es"{% if not en %} aria-current="true"{% endif %}>Español</a>
+      <a href="{{ (page.url if en else otro)|url }}" lang="en"{% if en %} aria-current="true"{% endif %}>English</a>
+    </div>
+  </div>
+</div>
+{% if home %}<div class="pantera" aria-hidden="true">{% include 'pantera.svg' %}</div>{% endif %}
+{% if page and page.meta.secciones and not home and page.meta.secciones|length > 1 %}
+{%- set partes = page.content.split('</header>', 1) %}
+<main id="contenido">
+{{ partes[0] }}</header>
+<nav class="secciones" aria-label="{{ 'Sections' if en else 'Secciones' }}">{% for id, n in page.meta.secciones %}<a href="#{{ id }}">{{ n }}</a>{% endfor %}</nav>
+{{ partes[1] }}
+</main>
+{% else %}
+<main id="contenido">{% if page %}{{ page.content }}{% else %}{% block content %}{% endblock %}{% endif %}</main>
+{% endif %}
+<footer>
+  <div>{% for n in nav %}{% if n.url is defined and n.url is not none %}<a href="{{ (n.url or './')|url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
+  <div>{% if page and page.edit_url %}<a href="{{ page.edit_url }}">{{ 'Edit this page' if en else 'Editar esta página' }}</a>{% endif %}<a href="{{ config.repo_url }}">GitHub</a>
+  <button type="button" id="quieto" data-on="{{ 'Play animations' if en else 'Activar animaciones' }}" data-off="{{ 'Pause animations' if en else 'Pausar animaciones' }}"></button></div>
+</footer>
+<dialog id="busca" aria-label="{{ 'Search' if en else 'Buscar' }}"><form method="dialog"><input type="search" placeholder="{{ 'Search the wiki' if en else 'Buscar en el wiki' }}" aria-label="{{ 'Search the wiki' if en else 'Buscar en el wiki' }}" autocomplete="off"><button>{{ 'Close' if en else 'Cerrar' }}</button></form><div id="res" role="status" data-nada="{{ 'Nothing found.' if en else 'No se encontró nada.' }}"></div></dialog>
+</body></html>

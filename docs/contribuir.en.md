@@ -18,6 +18,17 @@ You don't need to install anything. You can do all of this on GitHub.
 3. Add the article to `nav` in `mkdocs.yml` and to the list on the home page.
 4. Keep images in an `img` folder next to the article.
 
+## Make it look good
+
+The site lays out your article for you: each `##` is a section, `###` headings become columns, and quotes with `>` become highlighted notices. If you want more:
+
+- **Big numbered steps:** in a `1.` list, start each step with its title in bold.
+- **Big fact:** write `### 120 Ω | Terminator` and whatever comes before `|` is shown large.
+- **Short menu name:** put `<!-- menu: Lights -->` on a line before the `##`.
+- **Do and don't lists:** put `<!-- vista: si -->` or `<!-- vista: no -->` before the list, with a blank line between them.
+
+The animated drawings are in `theme/assets/figuras.js`. The [Systemcore article](systemcore/index.md) uses all of this, so it's a good example.
+
 ## Rules
 
 - **Never write down passwords, keys or tokens**, in text or in screenshots.

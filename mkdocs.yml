@@ -6,22 +6,13 @@ repo_name: 2283_Wiki
 edit_uri: edit/main/docs/
 
 theme:
-  name: material
-  font: {text: Jost, code: Roboto Mono}
-  logo: img/pantera-blanco.svg
-  favicon: img/favicon.svg
-  features: [navigation.tabs, navigation.top, toc.follow, search.highlight, content.action.edit]
-  palette:
-    - media: "(prefers-color-scheme: light)"
-      scheme: default
-      primary: black
-      toggle: {icon: material/weather-night, name: Modo oscuro}
-    - media: "(prefers-color-scheme: dark)"
-      scheme: slate
-      primary: black
-      toggle: {icon: material/weather-sunny, name: Modo claro}
+  name: null
+  custom_dir: theme
+  static_templates: [404.html]
+  search_index_only: true
+  include_search_page: false
 
-extra_css: [css/extra.css]
+hooks: [hooks.py]
 
 nav:
   - Inicio: index.md
@@ -41,7 +32,9 @@ plugins:
 
 markdown_extensions:
   - tables
-  - toc: {permalink: true}
+  - toc
+  - fenced_code
+  - codehilite: {guess_lang: false}
 
 validation:
   links: {anchors: warn}

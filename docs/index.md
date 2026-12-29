@@ -8,6 +8,8 @@ Aquí guardamos lo que el equipo aprende, para que no se pierda cuando alguien s
 
 ## Artículos
 
+<!-- vista: articulos -->
+
 - [Configurar Systemcore](systemcore/index.md): primer arranque, cableado, CAN, conexión sin radio, luces y solución de fallas.
 
 ## ¿Falta algo?

@@ -8,6 +8,8 @@ This is where we keep what the team learns, so it isn't lost when someone gradua
 
 ## Articles
 
+<!-- vista: articulos -->
+
 - [Set up Systemcore](systemcore/index.md): first boot, wiring, CAN, connecting without a radio, lights and troubleshooting.
 
 ## Something missing?

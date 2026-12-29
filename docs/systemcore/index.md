@@ -4,39 +4,43 @@
 
 Aliméntalo con voltaje de batería, conecta una laptop a LINK o únete a su propio Wi-Fi, abre **robot.local**, actualiza y pon el número de tu equipo. No necesitas el radio del robot hasta que estés en una cancha.
 
-> **Versión visual:** abre la [guía visual en una sola página](visual.html?lang=es), con calculadora de direcciones y lista para imprimir. Funciona en el sitio web del wiki. En GitHub, descarga el archivo y ábrelo en tu navegador.
-
 ![Frente de Systemcore con cada puerto marcado en su posición real](img/dev-es.png)
+
+<!-- menu: Lo básico -->
 
 ## Seis cosas que debes saber antes de tocar un cable
 
-### 7–26 V: Directo del circuito de la batería
+### 7–26 V | Directo del circuito de la batería
 
 No le pongas un regulador ni un VRM antes. Algunos no dan suficiente potencia a plena carga. Consume hasta 40 W.
 
-### 120 Ω: Ya viene dentro de cada puerto CAN
+### 120 Ω | Ya viene dentro de cada puerto CAN
 
 No se puede desactivar, así que Systemcore siempre es un extremo del bus. Tú agregas la resistencia terminal en el otro extremo.
 
-### 3.3 V: No 5 V
+### 3.3 V | No 5 V
 
 Smart I/O e I2C entregan 3.3 V y comparten cerca de 1 A en total. Las entradas analógicas solo leen de 0 a 3.3 V.
 
-### Solo datos: El puerto USB-C LINK
+### Solo datos | El puerto USB-C LINK
 
 Una laptop en LINK no alimenta a Systemcore. Siempre necesitas una batería o fuente en PWR/BRIDGE.
 
-### Oro: Los contactos deben coincidir
+### Oro | Los contactos deben coincidir
 
 Todos los puertos usan contactos de oro. Una terminal de estaño en un conector de oro puede corroerse, así que compra o poncha terminales de oro.
 
-### 2027.1: Tres versiones, una familia
+### 2027.1 | Tres versiones, una familia
 
 La imagen del sistema, WPILib y la FIRST Driver Station deben ser todas 2027.1. La antigua Driver Station de NI no funciona.
+
+<!-- menu: Primer arranque -->
 
 ## Primer arranque, de la caja a habilitado
 
 Instala el software mientras todavía tienes internet. Al unirte al Wi-Fi de Systemcore, tu laptop se queda sin conexión.
+
+<!-- vista: arranque -->
 
 1. **Instala el software.** [WPILib 2027.1](https://github.com/wpilibsuite/allwpilib/releases), la [FIRST Driver Station](https://github.com/wpilibsuite/FirstDriverStation-Public/releases), las herramientas de tus proveedores y [Limelight Hardware Manager](https://docs.limelightvision.io/docs/resources/downloads) para recuperación.
 2. **Enciéndelo.** De la batería, por la distribución de energía, a PWR/BRIDGE. Espera a que PWR quede en verde fijo.
@@ -48,6 +52,8 @@ Instala el software mientras todavía tienes internet. Al unirte al Wi-Fi de Sys
 8. **Sube el código y habilita.** Crea un proyecto 2027 con tu número de equipo y súbelo. Ruedas sin tocar el piso. MODE pasa de amarillo fijo a parpadeante al habilitar.
 
 > **¿Qué imagen descargo?** Si los puertos tienen etiquetas impresas, usa el archivo **[beta](https://github.com/LimelightVision/systemcore-os-public/releases)**, también en las unidades de producción del kit. Si no tienen etiquetas, es una unidad alpha y necesita el archivo **[alpha](https://github.com/LimelightVision/systemcore-os-public/releases)**.
+
+<!-- menu: Cableado -->
 
 ## Todo el robot en una página
 
@@ -73,11 +79,15 @@ Tiene su propio puerto RSL: 10 V, cerca de 100 mA. Un corto apaga la salida y vu
 
 Smart I/O no puede alimentarlos. Usa un hub o inyector con alimentación, como el [REV Servo Hub](https://www.revrobotics.com/rev-11-1855/) o el [Servo Power Module](https://www.revrobotics.com/rev-11-1144/).
 
+<!-- menu: Pines -->
+
 ## Qué va en cada conector
 
 Extremos de los cables, con los hilos hacia arriba. Revisa las letras impresas junto a cada puerto antes de conectar. Los números de parte están en las [especificaciones de cables](https://downloads.limelightvision.io/documents/systemcore_motioncore_cable_specifications.pdf).
 
 ![Qué va en cada conector](img/plugs-es.png)
+
+<!-- vista: plugs -->
 
 - **PWR/BRIDGE:** Pines 1 a 4: CAN L, CAN H, +, −. Micro-Fit+. Energía 18 AWG, CAN 20 AWG.
 - **Bus CAN:** Pines 1 a 2: alto, bajo. Molex SL, par trenzado 22 AWG.
@@ -86,6 +96,8 @@ Extremos de los cables, con los hilos hacia arriba. Revisa las letras impresas j
 - **RSL:** Pines 1 a 2: −, 10 V. Molex SL, 22 AWG.
 
 > **¿Vas a reusar cables I2C de roboRIO?** SDA y SCL están invertidos. Systemcore usa el orden de pines Qwiic, así que primero intercambia esos dos cables.
+
+<!-- menu: CAN -->
 
 ## CAN: una línea, dos extremos, 60 ohms
 
@@ -97,7 +109,7 @@ Extremos de los cables, con los hilos hacia arriba. Revisa las letras impresas j
 
 **Incorrecto.** Una estrella con ramas largas y sin resistencia terminal. Puede funcionar en la mesa y luego fallar en un partido.
 
-### 60 Ω: Mídelo con multímetro
+### 60 Ω | Mídelo con multímetro
 
 Sin energía, mide entre amarillo y verde. Cerca de 60 es correcto, 120 indica que falta un extremo o hay un cable roto, y 40 que sobra una resistencia terminal.
 
@@ -113,9 +125,13 @@ Los pines CAN de PWR/BRIDGE son el mismo bus que S0. No los cuentes como dos bus
 
 Los cinco puertos aceptan CAN FD. Un dispositivo solo clásico causa errores en un bus FD, así que agrupa los dispositivos según lo que soportan.
 
+<!-- menu: Conexión -->
+
 ## Puedes probar sin el radio del robot
 
 Cualquiera de las tres primeras conexiones basta para abrir el panel web, subir código y manejar desde la Driver Station.
+
+<!-- vista: conexiones -->
 
 - **USB-C a LINK:** Lo mejor para la primera configuración. `172.26.0.1` en Windows, `172.27.0.1` en Mac o Linux. Tu laptop puede seguir en el Wi-Fi del taller para tener internet.
 - **Wi-Fi de Systemcore:** Sin cable y sin radio. `172.30.0.1`. Tu laptop pierde internet a menos que tenga otra conexión.
@@ -123,6 +139,8 @@ Cualquiera de las tres primeras conexiones basta para abrir el panel web, subir 
 - **Radio del robot:** Canchas y práctica a distancia completa. `10.TE.AM.2`, asignada por el radio. Para practicar, el fabricante del radio recomienda [un segundo VH-109 como punto de acceso](https://frc-radio.vivid-hosting.net/access-points/setting-vh-109-to-access-point-mode).
 
 ### Las direcciones de tu robot
+
+<!-- vista: calculadora -->
 
 | Dispositivo | Equipo 2283 |
 |---|---|
@@ -146,6 +164,8 @@ Sube el robot a bloques la primera vez que lo habilites. Que alguien tenga la ma
 
 Conecta Systemcore al puerto marcado RIO. En la [página de configuración del VH-109](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), activa **Enable SystemCore Mode** para que `robot.local` tenga la dirección correcta.
 
+<!-- menu: Apps -->
+
 ## Usa tus herramientas desde el robot
 
 Systemcore puede alojar apps. Abre **robot.local**, haz clic en un ícono y la app se abre en tu navegador, sin instalar nada en la laptop.
@@ -155,6 +175,8 @@ Systemcore puede alojar apps. Abre **robot.local**, haz clic en un ícono y la a
 Systemcore aloja las apps y tu navegador las abre. REV Hardware Client 2 llega a los dispositivos por los buses CAN del robot.
 
 ### Por qué vale la pena
+
+<!-- vista: si -->
 
 - Cualquier laptop, tableta o Chromebook puede ayudar en los pits.
 - Actualiza y prueba dispositivos REV por CAN, sin conectar USB a cada uno.
@@ -181,7 +203,11 @@ Esta la instalas tú. En el cliente de escritorio, abre Local Devices y haz clic
 
 Haz clic en Add Package en la página Home y elige el archivo **.ipk** del proveedor. Esto detiene el código del robot mientras se instala, así que hazlo en los pits.
 
+<!-- menu: Luces -->
+
 ## Primero mira las luces
+
+<!-- vista: leds -->
 
 | Luz | Significado |
 |---|---|
@@ -196,6 +222,8 @@ Haz clic en Add Package en la página Home y elige el archivo **.ipk** del prove
 | **STATUS: parpadeos rojos y pausa** | Falla de la pantalla |
 
 ### Brownout: qué pasa cuando baja el voltaje
+
+<!-- vista: voltaje -->
 
 | Voltaje | Estado |
 |---|---|
@@ -212,6 +240,8 @@ Debajo de 6.75 V, Systemcore deshabilita motores y neumática para protegerse. R
 
 La pantalla muestra voltaje, número de equipo, la dirección de cada red y fallas de CAN y de I/O. Hasta que pongas una contraseña de Wi-Fi, muestra la generada después de **P:**.
 
+<!-- menu: Solución de fallas -->
+
 ## ¿No conecta? Sigue esta lista
 
 | Síntoma | Qué hacer |
@@ -225,9 +255,13 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 | No arranca o falló una actualización | **Recuperación:** quita la energía, conecta LINK a una laptop con [Limelight Hardware Manager](https://docs.limelightvision.io/docs/resources/downloads), mantén presionado CONF, aplica energía, suelta y graba la imagen .zip completa. Las unidades alpha entran en este modo si conectas USB-C antes de la energía. |
 | Sigue sin funcionar | Genera un Support Bundle desde el panel web y súbelo a [Limelight Tools](https://tools.limelightvision.io). Incluye el programa de tu robot, a menos que marques la casilla para dejarlo fuera. |
 
+<!-- menu: Buenas prácticas -->
+
 ## Buenas prácticas
 
 ### Sí
+
+<!-- vista: si -->
 
 - Pon tu propia contraseña de Wi-Fi desde el primer día, y no la escribas en el robot ni en tu código.
 - Trenza los pares CAN, amarillo para alto y verde para bajo, y marca cada bus con su propio color.
@@ -239,6 +273,8 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 
 ### No
 
+<!-- vista: no -->
+
 - No uses relevadores, sensores SPI ni sensores analógicos de 5 V. [No son compatibles](https://docs.wpilib.org/en/latest/docs/yearly-overview/removed-features.html).
 - No uses las dos entradas de energía en una unidad alpha.
 - No supongas que el cableado viejo de los limit switches sirve en unidades alpha. Usan pull-down, mientras que las de producción usan pull-up como el roboRIO.
@@ -248,11 +284,15 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 
 ### Antes de cada partido
 
+<!-- vista: si -->
+
 - Batería cargada, PWR en verde, STATUS apagado
 - Ethernet bien conectado en ambos extremos
 - La pantalla muestra tu dirección 10.TE.AM.2
 - Sin fallas de CAN ni de I/O en pantalla
 - Cable USB-C de la laptop desconectado
+
+<!-- menu: Enlaces -->
 
 ## Descargas y enlaces
 
@@ -298,6 +338,9 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 - [Notas de prueba de Systemcore](https://github.com/wpilibsuite/SystemcoreTesting): Versiones compatibles, fallas conocidas
 - [Limelight Tools](https://tools.limelightvision.io): Análisis de registros y support bundles
 - [Materiales de temporada de FIRST](https://www.firstinspires.org/resources/library/frc/season-materials): Manual 2027, desde el 9 de enero
+
+<!-- menu: Reglas -->
+<!-- vista: aviso -->
 
 ## Revisa esto después del kickoff del 9 de enero de 2027
 
