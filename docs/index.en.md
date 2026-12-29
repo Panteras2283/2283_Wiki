@@ -1,5 +1,7 @@
 # Panteras 2283 wiki
 
+![Panteras 2283](img/banner.svg)
+
 [Leer esta página en español](https://panteras2283.github.io/2283_Wiki/)
 
 This is where we keep what the team learns, so it isn't lost when someone graduates.

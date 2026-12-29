@@ -1,5 +1,7 @@
 # Wiki de Panteras 2283
 
+![Panteras 2283](docs/img/banner.svg)
+
 Wiki del equipo Panteras 2283 (FRC), en español e inglés.
 
 | Artículo | Español | English |

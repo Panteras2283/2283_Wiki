@@ -1,6 +1,9 @@
-@import url("https://fonts.googleapis.com/css2?family=Michroma&display=swap");
-.md-header__topic:first-child{font-family:"BankGothic Md BT","Bank Gothic","BankGothic",Michroma,sans-serif;font-weight:700;text-transform:uppercase}
-@media (max-width:30em){.md-header__topic:first-child{font-size:.55rem}}
+/* The site name is drawn with the team lettering. */
+.md-header__topic:first-child .md-ellipsis{display:block;width:11.5rem;height:.69rem;background:url(../img/panteras-2283-blanco.svg) left center/contain no-repeat;color:transparent;font-size:0}
+.md-header__topic:first-child{display:flex;align-items:center;height:100%}
+.md-header__button.md-logo{margin:0 .2rem;padding:.2rem}
+.md-header__button.md-logo img{height:2rem}
+@media (max-width:30em){.md-header__topic:first-child .md-ellipsis{width:8rem}}
 .md-typeset h1,.md-typeset h2,.md-typeset h3{color:var(--md-default-fg-color);font-weight:600}
 .md-typeset a{text-decoration:underline}
 [data-md-color-scheme=default][data-md-color-primary]{--md-typeset-a-color:#000;--md-accent-fg-color:#555}

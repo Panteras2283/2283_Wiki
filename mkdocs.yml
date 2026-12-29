@@ -8,7 +8,8 @@ edit_uri: edit/main/docs/
 theme:
   name: material
   font: {text: Jost, code: Roboto Mono}
-  icon: {logo: material/robot}
+  logo: img/pantera-blanco.svg
+  favicon: img/favicon.svg
   features: [navigation.tabs, navigation.top, toc.follow, search.highlight, content.action.edit]
   palette:
     - media: "(prefers-color-scheme: light)"
