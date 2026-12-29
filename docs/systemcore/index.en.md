@@ -1,5 +1,7 @@
 # Systemcore setup cheat sheet
 
+[Leer esta página en español](https://panteras2283.github.io/2283_Wiki/systemcore/)
+
 Feed it battery voltage, plug a laptop into LINK or join its own Wi-Fi, open **robot.local**, update, set your team number. You don't need a robot radio until you're on a field.
 
 > **Visual version:** open the [one-page visual guide](visual.html?lang=en), with an address calculator and ready to print. It works on the wiki website. On GitHub, download the file and open it in your browser.

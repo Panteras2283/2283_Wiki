@@ -1,5 +1,7 @@
 # Cómo contribuir
 
+[Read this page in English](https://panteras2283.github.io/2283_Wiki/en/contribuir/)
+
 No necesitas instalar nada. Todo se puede hacer desde GitHub.
 
 ## Corregir un artículo

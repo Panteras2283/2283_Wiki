@@ -1,5 +1,7 @@
 # Wiki de Panteras 2283
 
+[Read this page in English](https://panteras2283.github.io/2283_Wiki/en/)
+
 Aquí guardamos lo que el equipo aprende, para que no se pierda cuando alguien se gradúa.
 
 ## Artículos

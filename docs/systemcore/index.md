@@ -1,5 +1,7 @@
 # Guía rápida para configurar Systemcore
 
+[Read this page in English](https://panteras2283.github.io/2283_Wiki/en/systemcore/)
+
 Aliméntalo con voltaje de batería, conecta una laptop a LINK o únete a su propio Wi-Fi, abre **robot.local**, actualiza y pon el número de tu equipo. No necesitas el radio del robot hasta que estés en una cancha.
 
 > **Versión visual:** abre la [guía visual en una sola página](visual.html?lang=es), con calculadora de direcciones y lista para imprimir. Funciona en el sitio web del wiki. En GitHub, descarga el archivo y ábrelo en tu navegador.
