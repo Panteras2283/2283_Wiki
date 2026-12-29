@@ -15,6 +15,8 @@
 <script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t;if(localStorage.getItem('quieto'))document.documentElement.classList.add('quieto')}catch{}</script>
 <script defer src="{{ 'assets/figuras.js'|url }}"></script>
 <script defer src="{{ 'assets/sitio.js'|url }}"></script>
+{#- Contador de visitas (sin cookies): https://panteras2283.goatcounter.com #}
+<script data-goatcounter="https://panteras2283.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body{% if home %} class="inicio"{% endif %} data-base="{{ base_url }}">
 <a class="salta" href="#contenido">{{ 'Skip to content' if en else 'Ir al contenido' }}</a>
@@ -46,6 +48,7 @@
   <div>{% for n in nav %}{% if n.url is defined and n.url is not none %}<a href="{{ (n.url or './')|url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
   <div>{% if page and page.edit_url %}<a href="{{ page.edit_url }}">{{ 'Edit this page' if en else 'Editar esta página' }}</a>{% endif %}<a href="{{ config.repo_url }}">GitHub</a>
   <button type="button" id="quieto" data-on="{{ 'Play animations' if en else 'Activar animaciones' }}" data-off="{{ 'Pause animations' if en else 'Pausar animaciones' }}"></button></div>
+  <p>{{ 'We count visits without cookies and without storing personal data, using' if en else 'Contamos las visitas sin cookies y sin guardar datos personales, con' }} <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>.</p>
 </footer>
 <dialog id="busca" aria-label="{{ 'Search' if en else 'Buscar' }}"><form method="dialog"><input type="search" placeholder="{{ 'Search the wiki' if en else 'Buscar en el wiki' }}" aria-label="{{ 'Search the wiki' if en else 'Buscar en el wiki' }}" autocomplete="off"><button>{{ 'Close' if en else 'Cerrar' }}</button></form><div id="res" role="status" data-nada="{{ 'Nothing found.' if en else 'No se encontró nada.' }}"></div></dialog>
 </body></html>
