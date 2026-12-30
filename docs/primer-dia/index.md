@@ -143,6 +143,7 @@ Nada llega al código del equipo hasta que alguien lo revisa y lo acepta.
 ## Qué sigue
 
 - [Código de competencia](../codigo/index.md): los robots de otros años, con enlaces a cada mecanismo.
+- [Ajusta un mecanismo](../ajuste/index.md): qué son kP, kV y las demás, y cómo encontrarlas.
 - [Configurar Systemcore](../systemcore/index.md): el controlador nuevo de 2027 y su versión de WPILib.
 - [Programación por comandos](https://docs.wpilib.org/en/2026/docs/software/commandbased/what-is-command-based.html): la explicación oficial de subsistemas y comandos, en inglés.
 - [Guía del simulador](https://docs.wpilib.org/en/latest/docs/software/wpilib-tools/robot-simulation/simulation-gui.html): todo lo que puede mostrar el simulador, en inglés.

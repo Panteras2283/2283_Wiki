@@ -143,6 +143,7 @@ Nothing reaches the team’s code until someone reviews and accepts it.
 ## What’s next
 
 - [Competition robot code](../codigo/index.md): robots from other years, with links to each mechanism.
+- [Tune a mechanism](../ajuste/index.md): what kP, kV and the rest are, and how to find them.
 - [Set up Systemcore](../systemcore/index.md): the new 2027 controller and its version of WPILib.
 - [Command-based programming](https://docs.wpilib.org/en/2026/docs/software/commandbased/what-is-command-based.html): the official explanation of subsystems and commands.
 - [Simulator guide](https://docs.wpilib.org/en/latest/docs/software/wpilib-tools/robot-simulation/simulation-gui.html): everything the simulator can show.
