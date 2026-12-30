@@ -115,7 +115,7 @@ Sin energía, mide entre amarillo y verde. Cerca de 60 es correcto, 120 indica q
 
 ### Divide por subsistema
 
-S0 a S4 son buses separados, así que un cable cortado en el brazo no deja sin control a la tracción. En el código, cada dispositivo CAN ahora necesita su puerto además de su ID.
+La [guía de CAN](../can/index.md) explica cómo cablear y encontrar fallas. S0 a S4 son buses separados, así que un cable cortado en el brazo no deja sin control a la tracción. En el código, cada dispositivo CAN ahora necesita su puerto además de su ID.
 
 ### S0 es compartido
 

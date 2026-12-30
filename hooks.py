@@ -10,7 +10,7 @@ Las imágenes que tienen versión animada (ver FIGS) se reemplazan por ella.
 import re
 from bs4 import BeautifulSoup, Comment, NavigableString
 
-FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion"}
+FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
 

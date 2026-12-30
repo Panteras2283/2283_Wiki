@@ -1,0 +1,209 @@
+# CAN: how it works, how to wire it, how to fix it
+
+[Leer esta página en español](https://panteras2283.github.io/2283_Wiki/can/)
+
+Two wires connect the robot controller to every motor and sensor. If one fails, half the robot can stop responding.
+
+<!-- menu: How it works -->
+
+## Everyone listens, one acts
+
+![The controller sends a message for ID 27; every device receives it and only 27 uses it](img/bus-en.png)
+
+Every device shares the same two wires. Each message carries a number, the ID, and only the device with that ID acts on it.
+
+### 2 | Wires, twisted together
+
+Yellow is CAN High and green is CAN Low.
+
+### 1 | Different ID per device
+
+Use 1 to 62. Many come from the factory set to 0, so change it before installing them.
+
+### 2 | Terminators, one at each end
+
+They are 120 Ω resistors. Without them the signal bounces back and corrupts messages.
+
+<!-- menu: Two wires -->
+
+## Why two wires
+
+![Noise moves CAN High and CAN Low equally, so the difference between them doesn’t change](img/senal-en.png)
+
+Motors make a lot of electrical noise. Because the wires are twisted, noise hits both almost equally. Devices only look at the difference, and that doesn’t change.
+
+<!-- menu: Wire it -->
+
+## How to wire it
+
+![Right: controller, three devices in a line and a terminator at the end](../systemcore/img/good-en.png)
+
+**Right.** One line, from each device to the next, with a terminator at each end.
+
+![Wrong: devices in a star, no terminator and a repeated ID](../systemcore/img/bad-en.png)
+
+**Wrong.** A star with long branches, no terminator and a repeated ID. It may work on the bench and fail in a match.
+
+### Step by step
+
+1. **Plan the order.** Draw the shortest path that passes through every device, with no branches.
+2. **Set IDs on the bench.** Connect one device at a time, set its ID, update its firmware and put a label on it.
+3. **Make the connectors.** Use 22 AWG twisted pair and tug each wire on its own. If it comes out, crimp it again.
+4. **Connect in a line.** Yellow to yellow and green to green, from one device to the next.
+5. **Terminate the end.** Put the terminator after the last device.
+6. **Measure before power-on.** You should read about 60 Ω between yellow and green.
+
+> On SPARK MAX and Kraken, CAN in and CAN out are joined inside. The bus keeps going even if the device has no power. Unplug it, though, and the bus is cut.
+
+<!-- menu: Ends -->
+
+## Where each terminator is
+
+| Device | Terminator | Where it goes |
+|---|---|---|
+| Systemcore | Inside every port, always on | At one end |
+| roboRIO | Built in, always on | At one end |
+| REV Power Distribution Hub | Built in, can be switched on or off | On if it is the other end, off if in the middle |
+| CANivore | Built in, set in software | On if it is an end |
+| Any other ending | None | Add a 120 Ω resistor or a ready-made terminator |
+
+<!-- menu: Measure -->
+
+## The meter tells you what’s wrong
+
+Turn the robot off, set the meter to ohms and measure between yellow and green anywhere on the bus.
+
+### 60 Ω | Good
+
+You see both terminators. The problem is something else.
+
+### 120 Ω | One missing
+
+There is a broken wire, or one end has no terminator.
+
+### 40 Ω | One too many
+
+There are three terminators. Check the one in the power distribution.
+
+### Near 0 Ω | Short
+
+Yellow and green are touching. Look for a pinched wire or a bad crimp.
+
+### No reading | Open
+
+You see no terminator at all. Check that your probes are touching the bus.
+
+<!-- menu: Debug -->
+
+## Find the fault
+
+![Devices before the break answer and those after it don’t; the fault is between the last one that answers and the first one missing](img/busca-en.png)
+
+A broken wire usually takes out everything after it. Look between the last device that answers and the first one missing.
+
+1. **Look at the lights.** Note which devices show a CAN error. The table below says what each one means.
+2. **List the devices.** Open Phoenix Tuner X for CTRE devices and REV Hardware Client for REV ones. Compare with your ID list.
+3. **Rule out power.** If only one is missing and it is dark, check its breaker and its red and black wires.
+4. **Measure.** Power off and look for 60 Ω.
+5. **Split the bus in half.** Disconnect it in the middle and measure each half. Each should read 120 Ω. The half that doesn’t has the fault. Repeat on that half.
+6. **Wiggle the wires.** With the robot on and disabled, wiggle each connector and watch the lights. If one blinks red, you found it.
+
+<!-- menu: Symptoms -->
+
+## What you see and what it means
+
+| What you see | Most likely |
+|---|---|
+| Nothing shows up | A short, yellow and green swapped, or the bus is unplugged from the controller. |
+| Everything is missing past one point | A broken wire or connector right there. |
+| Only one is missing | It has no power, its connector is loose, or it has a different ID. |
+| You have two but see only one | They have the same ID. Connect them one at a time and change one. |
+| It fails when the robot gets hit | A loose connector or a bad crimp. |
+| It shows in the tool but not in code | The code has a different ID or bus. |
+| Everything is there, with errors now and then | A missing terminator, or the bus is too full. |
+
+### What the lights say
+
+| Device | Light | Meaning |
+|---|---|---|
+| Kraken, Falcon | Alternating red | No CAN signal |
+| Kraken, Falcon | Alternating orange | CAN is there, but no program using Phoenix |
+| Kraken, Falcon | Both orange together | All good, robot disabled |
+| CANcoder | Slow, bright red | Lost CAN |
+| SPARK MAX | Red and yellow, one second each | CAN fault, the motor stopped |
+| REV Power Distribution Hub | Orange and yellow | CAN fault |
+
+<!-- menu: Traffic -->
+
+## The bus can fill up too
+
+### Over 90% | Danger
+
+CTRE warns that above this the bus can behave unpredictably. In 2026 you can see it in the Driver Station’s CAN/Power tab.
+
+### Ask for less | In code
+
+Lower the rate of data you don’t use. In Phoenix 6, `optimizeBusUtilization()` turns off what you didn’t ask for.
+
+### Spread out | In the wiring
+
+Use more than one bus. Systemcore has five, and a break in one doesn’t affect the others.
+
+<!-- menu: Code -->
+
+## Get a warning when a device is missing
+
+Add this to the `periodic()` of each subsystem with a Kraken and show it on the dashboard. If it is red before the match, there is still time to fix it.
+
+```java
+SmartDashboard.putBoolean("CAN/Shooter", motor.isConnected());
+```
+
+The ID isn’t enough: the code must also say which bus it is on. On Hurakán, the swerve uses the `Drivetrain` bus and everything else uses the roboRIO’s. In WPILib 2027, CAN devices also ask for their port.
+
+<!-- menu: Hurakán -->
+
+## Hurakán’s map
+
+The 23 devices the Laguna code used, on two buses. Make a list like this for every robot and tape it inside. They are in ID order, not wiring order.
+
+| Bus | ID | Device |
+|---|---|---|
+| Drivetrain | 10, 11, 20 | Front left: drive, steer, encoder |
+| Drivetrain | 13, 12, 21 | Front right: drive, steer, encoder |
+| Drivetrain | 15, 14, 18 | Back left: drive, steer, encoder |
+| Drivetrain | 16, 17, 19 | Back right: drive, steer, encoder |
+| Drivetrain | 22 | Gyro |
+| roboRIO | 23, 30 | Intake pivots |
+| roboRIO | 25 | Turret |
+| roboRIO | 26, 32 | Kicker |
+| roboRIO | 27, 29 | Shooter |
+| roboRIO | 28 | Spindexer |
+| roboRIO | 31, 33 | Intake rollers |
+
+<!-- menu: Rules -->
+
+## Keep it working at events
+
+<!-- vista: si -->
+
+- Label every device with its ID and bus.
+- Secure the wires near each connector so nothing pulls on it.
+- Check for 60 Ω and go through the device list when you arrive and after every repair.
+- Bring a spare terminator and ready-made cables.
+
+<!-- vista: no -->
+
+- Don’t leave devices on ID 0.
+- Don’t run CAN right along motor wires, or through moving parts without protection.
+- Don’t put classic-only devices on a CAN FD bus.
+
+<!-- menu: Next -->
+
+## Keep going
+
+- [Set up Systemcore](../systemcore/index.md): its five CAN ports and which connector each one uses.
+- [CAN wiring in WPILib](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/can-wiring-basics.html): the official guide with photos.
+- [CAN troubleshooting from CTRE](https://v6.docs.ctr-electronics.com/en/stable/docs/troubleshooting/canbus-troubleshooting.html): two ways to isolate a problem.
+- [SPARK MAX lights](https://docs.revrobotics.com/brushless/spark-max/status-led): every pattern.
+- [Lights on other devices](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/status-lights-ref.html): the official 2026 reference.

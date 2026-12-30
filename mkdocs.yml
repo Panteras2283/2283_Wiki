@@ -17,6 +17,7 @@ hooks: [hooks.py]
 nav:
   - Inicio: index.md
   - Primer día: primer-dia/index.md
+  - CAN: can/index.md
   - Ajuste: ajuste/index.md
   - Systemcore: systemcore/index.md
   - Código: codigo/index.md

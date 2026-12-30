@@ -115,7 +115,7 @@ With power off, measure between yellow and green. About 60 is right, 120 means a
 
 ### Split by subsystem
 
-S0 to S4 are separate buses, so a cut wire on the arm doesn't take out the drivetrain. In code, every CAN device now needs its port as well as its ID.
+See the [CAN guide](../can/index.md) for wiring and debugging. S0 to S4 are separate buses, so a cut wire on the arm doesn't take out the drivetrain. In code, every CAN device now needs its port as well as its ID.
 
 ### S0 is shared
 

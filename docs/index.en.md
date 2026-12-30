@@ -11,6 +11,7 @@ This is where we keep what the team learns, so it isn't lost when someone gradua
 <!-- vista: articulos -->
 
 - [Your first day in programming](primer-dia/index.md): install everything, drive Hurakán in a simulator and send your first change.
+- [CAN](can/index.md): how it works, how to wire it and how to find a fault.
 - [Tune a mechanism](ajuste/index.md): find kS, kV, kP and kD step by step, with test code and Hurakán’s numbers.
 - [Set up Systemcore](systemcore/index.md): first boot, wiring, CAN, connecting without a radio, lights and troubleshooting.
 - [Competition robot code](codigo/index.md): the code for every robot since 2024, with controls, autos and links to each mechanism.
