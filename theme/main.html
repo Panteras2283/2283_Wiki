@@ -11,10 +11,10 @@
 <link rel="icon" href="{{ 'img/favicon.svg'|url }}">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600;700&display=swap">
-<link rel="stylesheet" href="{{ 'assets/panteras.css'|url }}">
+<link rel="stylesheet" href="{{ 'assets/panteras.css'|url }}?v={{ config.extra.v }}">
 <script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t;if(localStorage.getItem('quieto'))document.documentElement.classList.add('quieto')}catch{}</script>
-<script defer src="{{ 'assets/figuras.js'|url }}"></script>
-<script defer src="{{ 'assets/sitio.js'|url }}"></script>
+<script defer src="{{ 'assets/figuras.js'|url }}?v={{ config.extra.v }}"></script>
+<script defer src="{{ 'assets/sitio.js'|url }}?v={{ config.extra.v }}"></script>
 {#- Contador de visitas (sin cookies): https://panteras2283.goatcounter.com #}
 <script data-goatcounter="https://panteras2283.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>

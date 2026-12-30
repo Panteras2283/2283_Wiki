@@ -7,12 +7,21 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- vista: leds -->   dibuja la lista o tabla siguiente con otro diseño
 Las imágenes que tienen versión animada (ver FIGS) se reemplazan por ella.
 """
+import hashlib
 import re
+from pathlib import Path
 from bs4 import BeautifulSoup, Comment, NavigableString
 
 FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
+
+
+def on_config(config):
+    """Cambia la dirección de los css y js cuando cambian, para que nadie vea una copia vieja."""
+    data = b"".join(f.read_bytes() for f in sorted(Path(__file__).parent.glob("theme/assets/*.*s*")) if f.suffix in (".css", ".js"))
+    config.extra["v"] = hashlib.sha1(data).hexdigest()[:8]
+    return config
 
 
 def on_page_content(html, page, config, files):
