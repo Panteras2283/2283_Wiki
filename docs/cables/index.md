@@ -27,7 +27,7 @@ Sujeta el cable cerca del conector y deja una curva floja entre los dos. En ingl
 
 ## Qué cable va en cada lugar
 
-![Cinco cables a escala, de 6 a 22 AWG, con su uso](img/calibres-es.png)
+![Seis cables a escala, de 4 a 22 AWG, con su uso](img/calibres-es.png)
 
 El cobre está a escala. En AWG, un número más chico es un cable más grueso.
 
@@ -41,6 +41,28 @@ El cobre está a escala. En AWG, un número más chico es un cable más grueso.
 | Señales, incluido CAN | 28 AWG |
 
 Son los mínimos de las reglas R609 y R622 de 2026. Para CAN usa 22 AWG, porque uno más delgado se rompe fácil.
+
+### Nuestra batería usa 4 AWG
+
+Usamos cable de silicón 4 AWG de la batería a la distribución, un paso más grueso que el mínimo. Nos ha funcionado muy bien.
+
+| | 6 AWG | 4 AWG |
+|---|---|---|
+| Resistencia por metro | 1.30 mΩ | 0.82 mΩ |
+| Voltaje perdido a 200 A, por metro | 0.26 V | 0.16 V |
+
+- **Menos resistencia:** el cobre más grueso tiene 37% menos, así que llega más voltaje a los motores cuando jalan fuerte. Al medir el largo cuenta el cable rojo y el negro.
+- **Más fácil de acomodar:** el cable de silicón se dobla fácil. Eso viene de sus hilos finos y su forro suave. La menor resistencia viene solo del cobre más grueso.
+- **Protégelo:** el silicón se corta más fácil que un forro normal. Aléjalo de los filos y no aprietes de más los cinchos.
+
+Para hacer el cambio:
+
+- **Terminales:** usa terminales de ojo 4 AWG y una ponchadora con dado de 4 AWG. En una de 6 AWG no cabe, y cortar hilos para que entre quita la ventaja.
+- **Conector de la batería:** los contactos estándar del SB50 llegan hasta 6 AWG. Usa contactos para 4 AWG y conserva el SB50 rojo o rosa para poder prestar baterías y cargadores.
+- **Distribución de REV (PDH):** acepta cable 4 AWG de hilos, pelado y sin puntera. Pela 20 mm (3/4″).
+- **Solo cobre:** revisa que el cable diga cobre y no CCA, que es aluminio cubierto de cobre y tiene más resistencia.
+
+> Una terminal floja desperdicia más voltaje del que ganas con cable grueso. Revisa primero los ponchados y las tuercas.
 
 ### Colores
 
@@ -138,7 +160,7 @@ Mantén el par trenzado y no cruces amarillo con verde. La [guía de CAN](../can
 | Falla después de un choque | Un conector a medio entrar o sin sujetar. |
 | El plástico está caliente, café o derretido | Una terminal floja o un cable muy delgado. Cámbialo, no lo reutilices. |
 | El breaker se bota seguido | Un mecanismo atorado o cobre que toca metal. No pongas un breaker más grande. |
-| El robot entero se apaga | Las conexiones de 6 AWG: batería, interruptor principal y distribución. No deben girar con la mano. |
+| El robot entero se apaga | Las conexiones del cable grueso: batería, interruptor principal y distribución. No deben girar con la mano. |
 
 <!-- menu: Revisión -->
 
@@ -160,4 +182,7 @@ Mantén el par trenzado y no cruces amarillo con verde. La [guía de CAN](../can
 - [Buenas prácticas de WPILib](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/wiring-best-practices.html): la guía oficial de cableado. En inglés.
 - [Cómo cablear un robot](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html): paso a paso, con fotos. En inglés.
 - [Radio de curva](https://www.igus.com/info/energy-chains-select-bend-radius-cable-carrier-ca): cómo escoger una cadena portacables, de igus. En inglés.
+- [Batería del robot](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): cable, terminales y SB50, de WPILib.
+- [Cableado del PDH](https://docs.revrobotics.com/ion-control/pdh/gs/wiring): qué cable cabe en cada terminal, de REV.
+- [Tabla de cables](https://hyperphysics.gsu.edu/hbase/Tables/wirega.html): la resistencia de cada grosor.
 - [Manual 2026](https://firstfrc.blob.core.windows.net/frc2026/Manual/HTML/2026GameManual.htm): las reglas eléctricas completas, sección 8. En inglés.

@@ -27,7 +27,7 @@ Secure the wire near the connector and leave a loose curve between the two. This
 
 ## Which wire goes where
 
-![Five wires to scale, 6 to 22 AWG, with their use](img/calibres-en.png)
+![Six wires to scale, 4 to 22 AWG, with their use](img/calibres-en.png)
 
 The copper is to scale. In AWG, a smaller number is a thicker wire.
 
@@ -41,6 +41,28 @@ The copper is to scale. In AWG, a smaller number is a thicker wire.
 | Signals, including CAN | 28 AWG |
 
 These are the minimums in 2026 rules R609 and R622. For CAN, use 22 AWG, because thinner wire breaks easily.
+
+### Our battery uses 4 AWG
+
+We use 4 AWG silicone wire from the battery to the distribution, one step thicker than the minimum. It has worked very well for us.
+
+| | 6 AWG | 4 AWG |
+|---|---|---|
+| Resistance per meter | 1.30 mΩ | 0.82 mΩ |
+| Voltage lost at 200 A, per meter | 0.26 V | 0.16 V |
+
+- **Less resistance:** the thicker copper has 37% less, so more voltage reaches the motors when they pull hard. Count the red and the black wire when you measure the length.
+- **Easier to route:** silicone wire bends easily. That comes from its fine strands and soft jacket. The lower resistance comes only from the thicker copper.
+- **Protect it:** silicone cuts more easily than regular insulation. Keep it away from sharp edges and don’t over-tighten the zip ties.
+
+To make the change:
+
+- **Lugs:** use 4 AWG lugs and a crimper with a 4 AWG die. A 6 AWG lug doesn’t fit, and cutting off strands to make it fit loses the advantage.
+- **Battery connector:** standard SB50 contacts go up to 6 AWG. Use contacts rated for 4 AWG, and keep the red or pink SB50 so you can still borrow batteries and chargers.
+- **REV distribution (PDH):** it takes bare 4 AWG stranded wire with no ferrule. Strip 20 mm (3/4″).
+- **Copper only:** check that the wire says copper and not CCA, which is copper-coated aluminum and has more resistance.
+
+> A loose lug wastes more voltage than you gain with thicker wire. Check the crimps and nuts first.
 
 ### Colors
 
@@ -138,7 +160,7 @@ Keep the pair twisted and don’t swap yellow and green. The [CAN guide](../can/
 | It fails after a hit | A connector that is half in or not secured. |
 | The plastic is hot, brown or melted | A loose terminal or a wire that is too thin. Replace it, don’t reuse it. |
 | The breaker keeps tripping | A jammed mechanism, or copper touching metal. Don’t put in a bigger breaker. |
-| The whole robot shuts off | The 6 AWG connections: battery, main breaker and distribution. You shouldn’t be able to turn them by hand. |
+| The whole robot shuts off | The thick wire connections: battery, main breaker and distribution. You shouldn’t be able to turn them by hand. |
 
 <!-- menu: Checklist -->
 
@@ -160,4 +182,7 @@ Keep the pair twisted and don’t swap yellow and green. The [CAN guide](../can/
 - [WPILib wiring best practices](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/wiring-best-practices.html): the official wiring guide.
 - [How to wire a robot](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html): step by step, with photos.
 - [Bend radius](https://www.igus.com/info/energy-chains-select-bend-radius-cable-carrier-ca): how to choose a cable chain, from igus.
+- [Robot battery](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): wire, lugs and SB50, from WPILib.
+- [PDH wiring](https://docs.revrobotics.com/ion-control/pdh/gs/wiring): which wire fits each terminal, from REV.
+- [Wire table](https://hyperphysics.gsu.edu/hbase/Tables/wirega.html): the resistance of each size.
 - [2026 manual](https://firstfrc.blob.core.windows.net/frc2026/Manual/HTML/2026GameManual.htm): the full electrical rules, section 8.
