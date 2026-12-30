@@ -58,7 +58,7 @@ We use 4 AWG silicone wire from the battery to the distribution, one step thicke
 To make the change:
 
 - **Lugs:** use 4 AWG lugs and a crimper with a 4 AWG die. A 6 AWG lug doesn’t fit, and cutting off strands to make it fit loses the advantage.
-- **Battery connector:** standard SB50 contacts go up to 6 AWG. Use contacts rated for 4 AWG, and keep the red or pink SB50 so you can still borrow batteries and chargers.
+- **Battery connector:** we use the SB50 with 4 AWG contacts. Standard contacts only go up to 6 AWG, so check the size before you crimp. Keep the housing red or pink so you can still borrow batteries and chargers.
 - **REV distribution (PDH):** it takes bare 4 AWG stranded wire with no ferrule. Strip 20 mm (3/4″).
 - **Copper only:** check that the wire says copper and not CCA, which is copper-coated aluminum and has more resistance.
 

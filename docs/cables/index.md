@@ -58,7 +58,7 @@ Usamos cable de silicón 4 AWG de la batería a la distribución, un paso más g
 Para hacer el cambio:
 
 - **Terminales:** usa terminales de ojo 4 AWG y una ponchadora con dado de 4 AWG. En una de 6 AWG no cabe, y cortar hilos para que entre quita la ventaja.
-- **Conector de la batería:** los contactos estándar del SB50 llegan hasta 6 AWG. Usa contactos para 4 AWG y conserva el SB50 rojo o rosa para poder prestar baterías y cargadores.
+- **Conector de la batería:** usamos el SB50 con contactos 4 AWG. Los estándar solo llegan hasta 6 AWG, así que revisa la medida antes de ponchar. Conserva la carcasa roja o rosa para poder pedir prestadas baterías y cargadores.
 - **Distribución de REV (PDH):** acepta cable 4 AWG de hilos, pelado y sin puntera. Pela 20 mm (3/4″).
 - **Solo cobre:** revisa que el cable diga cobre y no CCA, que es aluminio cubierto de cobre y tiene más resistencia.
 
