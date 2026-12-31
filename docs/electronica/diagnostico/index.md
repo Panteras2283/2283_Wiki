@@ -66,7 +66,7 @@ Primero mira las luces. Antes de tocar un cable, apaga el interruptor y desconec
 
 ![Tres canales de la distribución: luz apagada, hay voltaje; luz roja fija, no hay voltaje; luz roja parpadeando, falló antes](img/canal-es.png)
 
-Cada canal del PDH tiene su luz. Las demás luces están en [Systemcore](../../systemcore/index.md#primero-mira-las-luces) y en [CAN](../../can/index.md#que-ves-y-que-significa).
+Cada canal del PDH tiene su luz. Las demás luces están en [Systemcore](../../systemcore/index.md#primero-mira-las-luces) y las de los motores en [Motores](../motores/index.md#que-dice-la-luz-del-motor).
 
 <!-- menu: Después -->
 

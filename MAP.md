@@ -170,7 +170,7 @@
 
 ### [The basics: volts, amps and ohms](docs/electronica/basico/index.en.md)
 
-`docs/electronica/basico/index.en.md` · 93 lines, 0 tables, 0 code blocks
+`docs/electronica/basico/index.en.md` · 126 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -183,7 +183,7 @@
 
 ### [Diagnosis: something failed, what do I check?](docs/electronica/diagnostico/index.en.md)
 
-`docs/electronica/diagnostico/index.en.md` · 91 lines, 2 tables, 0 code blocks
+`docs/electronica/diagnostico/index.en.md` · 98 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -194,7 +194,7 @@
 
 ### [Multimeter: what to measure and what to expect](docs/electronica/multimetro/index.en.md)
 
-`docs/electronica/multimetro/index.en.md` · 108 lines, 2 tables, 0 code blocks
+`docs/electronica/multimetro/index.en.md` · 126 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -206,7 +206,7 @@
 
 ### [Measure voltage: is the battery full?](docs/electronica/voltaje/index.en.md)
 
-`docs/electronica/voltaje/index.en.md` · 43 lines, 1 tables, 0 code blocks
+`docs/electronica/voltaje/index.en.md` · 53 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -216,7 +216,7 @@
 
 ### [Measure resistance: is this wire broken?](docs/electronica/resistencia/index.en.md)
 
-`docs/electronica/resistencia/index.en.md` · 47 lines, 1 tables, 0 code blocks
+`docs/electronica/resistencia/index.en.md` · 62 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -226,7 +226,7 @@
 
 ### [Brownout: why the robot gets weak](docs/electronica/brownout/index.en.md)
 
-`docs/electronica/brownout/index.en.md` · 117 lines, 1 tables, 1 code blocks
+`docs/electronica/brownout/index.en.md` · 133 lines, 1 tables, 1 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -239,7 +239,7 @@
 
 ### [Connectors: crimp, solder and test](docs/electronica/conectores/index.en.md)
 
-`docs/electronica/conectores/index.en.md` · 126 lines, 2 tables, 0 code blocks
+`docs/electronica/conectores/index.en.md` · 185 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -253,13 +253,14 @@
 
 ### [Motors: which one it is, how to wire it and what it can take](docs/electronica/motores/index.en.md)
 
-`docs/electronica/motores/index.en.md` · 107 lines, 2 tables, 0 code blocks
+`docs/electronica/motores/index.en.md` · 198 lines, 4 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
 | Which one | Which motor is which | `#which-motor-is-which` |
 | Kraken | Wire a Kraken | `#wire-a-kraken` |
 | SPARK | Wire a SPARK MAX | `#wire-a-spark-max` |
+| Lights | What the motor’s light says | `#what-the-motors-light-says` |
 | Limits | The limits Hurakán has | `#the-limits-hurakan-has` |
 | 2027 | What changes in 2027 | `#what-changes-in-2027` |
 | Next | Keep going | `#keep-going` |
@@ -300,7 +301,7 @@
 
 ### [Sensors and LEDs: which to use and which no longer work](docs/electronica/sensores/index.en.md)
 
-`docs/electronica/sensores/index.en.md` · 123 lines, 3 tables, 0 code blocks
+`docs/electronica/sensores/index.en.md` · 154 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -448,7 +449,7 @@
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
-| `kraken` | electronica/motores |
+| `kraken` | electronica/conectores, electronica/motores |
 | `levanta` | baterias |
 | `mapa` | electronica |
 | `medida` | - |

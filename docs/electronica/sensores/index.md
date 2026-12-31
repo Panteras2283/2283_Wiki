@@ -142,6 +142,7 @@ Es cálculo nuestro: 20 mA por LED en uso normal y 60 mA como máximo.
 ## Para seguir
 
 - [Systemcore](../../systemcore/index.md#que-va-en-cada-conector): los pines de cada puerto.
+- [Componentes](../componentes/index.md): CANcoder, Pigeon 2.0 y Through Bore, con sus cables y sus luces.
 - [Conectores](../conectores/index.md): qué terminal llevan los sensores.
 - [Entradas digitales](https://docs.wpilib.org/en/latest/docs/hardware/sensors/digital-inputs-hardware.html): de WPILib. En inglés.
 - [LEDs](https://docs.wpilib.org/en/latest/docs/software/hardware-apis/misc/addressable-leds.html): tiras, energía y código, de WPILib. En inglés.

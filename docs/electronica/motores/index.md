@@ -6,7 +6,7 @@ Hurakán usa 16 motores con el controlador adentro, Kraken o Falcon, y dos de RE
 
 ![Atrás de un Kraken: dos tornillos grandes para el rojo y el negro, a 0.9 N·m, y dos chicos para CAN, a 0.6 N·m](img/kraken-es.png)
 
-La forma es un esquema. Busca los símbolos + y − en el tuyo.
+La forma es un esquema. El − va a la izquierda y el + a la derecha, como en el [dibujo de WCP](https://docs.wcproducts.com/welcome/electronics/kraken-x60/kraken-x60-+-talonfx/overview-and-features/wiring-and-modularity). Revisa los símbolos en el tuyo.
 
 <!-- menu: Cuál es -->
 

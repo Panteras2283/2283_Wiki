@@ -66,7 +66,7 @@ Look at the lights first. Before you touch a wire, turn off the main breaker and
 
 ![Three channels of the distribution: light off, there is voltage; solid red, no voltage; blinking red, it failed earlier](img/canal-en.png)
 
-Each PDH channel has its own light. The rest of the lights are in [Systemcore](../../systemcore/index.md#read-the-lights-first) and [CAN](../../can/index.md#what-you-see-and-what-it-means).
+Each PDH channel has its own light. The rest of the lights are in [Systemcore](../../systemcore/index.md#read-the-lights-first) and the motor ones in [Motors](../motores/index.md#what-the-motors-light-says).
 
 <!-- menu: After -->
 

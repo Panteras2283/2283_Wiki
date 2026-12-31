@@ -170,7 +170,7 @@
 
 ### [Lo básico: volts, amperes y ohms](docs/electronica/basico/index.md)
 
-`docs/electronica/basico/index.md` · 93 líneas, 0 tablas, 0 bloques de código
+`docs/electronica/basico/index.md` · 126 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -183,7 +183,7 @@
 
 ### [Diagnóstico: algo falló, ¿qué reviso?](docs/electronica/diagnostico/index.md)
 
-`docs/electronica/diagnostico/index.md` · 91 líneas, 2 tablas, 0 bloques de código
+`docs/electronica/diagnostico/index.md` · 98 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -194,7 +194,7 @@
 
 ### [Multímetro: qué mides y qué número esperar](docs/electronica/multimetro/index.md)
 
-`docs/electronica/multimetro/index.md` · 108 líneas, 2 tablas, 0 bloques de código
+`docs/electronica/multimetro/index.md` · 126 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -206,7 +206,7 @@
 
 ### [Mide voltaje: ¿está llena la batería?](docs/electronica/voltaje/index.md)
 
-`docs/electronica/voltaje/index.md` · 43 líneas, 1 tablas, 0 bloques de código
+`docs/electronica/voltaje/index.md` · 53 líneas, 1 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -216,7 +216,7 @@
 
 ### [Mide resistencia: ¿está roto este cable?](docs/electronica/resistencia/index.md)
 
-`docs/electronica/resistencia/index.md` · 47 líneas, 1 tablas, 0 bloques de código
+`docs/electronica/resistencia/index.md` · 62 líneas, 1 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -226,7 +226,7 @@
 
 ### [Brownout: por qué el robot pierde fuerza](docs/electronica/brownout/index.md)
 
-`docs/electronica/brownout/index.md` · 117 líneas, 1 tablas, 1 bloques de código
+`docs/electronica/brownout/index.md` · 133 líneas, 1 tablas, 1 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -239,7 +239,7 @@
 
 ### [Conectores: ponchar, soldar y probar](docs/electronica/conectores/index.md)
 
-`docs/electronica/conectores/index.md` · 126 líneas, 2 tablas, 0 bloques de código
+`docs/electronica/conectores/index.md` · 185 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -253,13 +253,14 @@
 
 ### [Motores: cuál es, cómo se conecta y cuánto aguanta](docs/electronica/motores/index.md)
 
-`docs/electronica/motores/index.md` · 107 líneas, 2 tablas, 0 bloques de código
+`docs/electronica/motores/index.md` · 198 líneas, 4 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
 | Cuál es | Cuál motor es cuál | `#cual-motor-es-cual` |
 | Kraken | Conecta un Kraken | `#conecta-un-kraken` |
 | SPARK | Conecta un SPARK MAX | `#conecta-un-spark-max` |
+| Luces | Qué dice la luz del motor | `#que-dice-la-luz-del-motor` |
 | Límites | Los límites que trae Hurakán | `#los-limites-que-trae-hurakan` |
 | 2027 | Qué cambia en 2027 | `#que-cambia-en-2027` |
 | Sigue | Para seguir | `#para-seguir` |
@@ -300,7 +301,7 @@
 
 ### [Sensores y LEDs: cuál usar y cuál ya no sirve](docs/electronica/sensores/index.md)
 
-`docs/electronica/sensores/index.md` · 123 líneas, 3 tablas, 0 bloques de código
+`docs/electronica/sensores/index.md` · 154 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -448,7 +449,7 @@
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
-| `kraken` | electronica/motores |
+| `kraken` | electronica/conectores, electronica/motores |
 | `levanta` | baterias |
 | `mapa` | electronica |
 | `medida` | - |

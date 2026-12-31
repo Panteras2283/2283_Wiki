@@ -142,6 +142,7 @@ It is our own calculation: 20 mA per LED in normal use and 60 mA at most.
 ## Keep going
 
 - [Systemcore](../../systemcore/index.md#what-goes-in-each-plug): the pins of each port.
+- [Components](../componentes/index.md): CANcoder, Pigeon 2.0 and Through Bore, with their wires and lights.
 - [Connectors](../conectores/index.md): which terminal sensors use.
 - [Digital inputs](https://docs.wpilib.org/en/latest/docs/hardware/sensors/digital-inputs-hardware.html): from WPILib.
 - [LEDs](https://docs.wpilib.org/en/latest/docs/software/hardware-apis/misc/addressable-leds.html): strips, power and code, from WPILib.
