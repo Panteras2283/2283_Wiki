@@ -54,7 +54,7 @@ _TEMAS = {
     "mapas.js": "maabre maproyectos macarpeta maequipo marobots maaprender maherramientas maprueba maviejos maids mamecanismo masimula mamapa27 mafalta maindice maprograma mafalla macorriente maarma macompite",
     "ajuste.js": "ajidea ajsi ajparo ajno ajvuelta ajclase ajboton ajdash ajvel ajpos ajhurakan ajreduccion ajgrafica ajguarda ajunidades",
     "codigo.js": "cotemporadas coeditor codonde26 copiloto26 cooperador26 comueve copuerta conotas codonde25 copiloto25 cooperador25 coauto2 coocelote cocambio coabrir coextra",
-    "systemcore.js": "",
+    "systemcore.js": "scseis scimagen sccablea sci2c sccadena sccanes scsinradio scapp4 scporque scescritorio scbrown scpantalla scflujo scfalla scsi scno scantes scfalta scyasabe",
     "contribuir.js": "",
     "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
 }
