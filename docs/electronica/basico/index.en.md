@@ -12,13 +12,15 @@ The battery is the tank. The wires are the pipes.
 
 ## Three words and one formula
 
+![Voltage: the multimeter reads 12.7 V on the battery. Current: 0.1 A for a sensor, 40 A for a motor. Resistance: a tight lug and a loose one that gets hot. 100 A times 0.01 Ω is 1 V](img/palabras-en.png)
+
 ### V | Voltage, in volts
 
 How hard the battery pushes. Ours is 12 V. Full, it reads 12.7 to 13.5 V.
 
 ### A | Current, in amps
 
-How much electricity goes through. A sensor asks for less than 0.1 A. A motor pushing hard asks for 40 A or more.
+How much electricity goes through. A sensor asks for less than 0.1 A. A motor pushing hard, 40 A or more.
 
 ### Ω | Resistance, in ohms
 
@@ -26,23 +28,36 @@ How much the path gets in the way. A good wire hardly does. A loose lug does.
 
 ### V = A × Ω | The only formula
 
-It says how much voltage is lost along a path. If a loose lug has 0.01 Ω and 100 A go through, 1 V is lost there.
+It says how much voltage is lost along a path. With a loose lug of 0.01 Ω and 100 A, 1 V is lost there.
 
 <!-- menu: The path -->
 
 ## Where the current goes
 
+It leaves through the red wire and comes back through the black one. The numbers match the steps.
+
+![The full loop: battery, main breaker, distribution, controller and motor through the red wire, and back through the black one](img/lavuelta-en.png)
+
+![The five parts of the path: battery, 120 A main breaker, distribution with its breakers, controller and motor](img/partes-en.png)
+
 1. **Battery.** It stores the energy. The [Batteries](../../baterias/index.md) guide says how to look after it.
-2. **Main breaker.** It turns everything off with the red button. It also trips by itself if too much current goes through for too long.
+2. **Main breaker.** The red button turns everything off. It also trips by itself if too much current goes through for too long.
 3. **Distribution.** It shares out the current. Each output has its breaker or its fuse.
 4. **Controller.** It gives the motor the part the code asks for. In a Kraken it is built in.
 5. **Motor.** It uses the current to turn and sends it back through the black wire.
 
-Current always goes all the way around. If the red or the black is cut anywhere, that whole path goes dead.
+Current always goes all the way around:
+
+![With the full loop the motor turns. With the black wire cut, it doesn’t](img/cortado-en.png)
+
+- **Complete:** the motor turns.
+- **Cut:** if the red or the black is cut anywhere, that whole path goes dead.
 
 <!-- menu: Two wires -->
 
 ## Two kinds of wire
+
+![Thick: red and black to a motor. Thin: the yellow and green CAN pair, and the three wires of a sensor](img/doscables-en.png)
 
 ### Thick | Carries power
 
@@ -56,17 +71,33 @@ Yellow and green for [CAN](../../can/index.md), or three wires together for a se
 
 ## What a short is
 
-It is when red touches black with nothing in between, or when both touch the robot’s metal. There is almost no resistance, so the current shoots up and the wire gets hot in seconds. If only one touches the metal, fix it now: you are one mistake away from a short.
+There is almost no resistance, so the current shoots up and the wire gets hot in seconds.
 
-The breaker cuts the current before the wire burns. **It protects the wire, not you.** That is why you never swap it for a bigger one. And between the battery and the main breaker, no breaker will save you.
+![Short: red touches black. Short: both touch the metal. Almost a short: only red touches the metal](img/corto-en.png)
+
+- **It is a short:** red touches black with nothing in between.
+- **It is a short too:** both touch the robot’s metal.
+- **One mistake away from a short:** only one touches the metal. Fix it now.
+
+The breaker cuts the current before the wire burns.
+
+![The breaker protects the wire, not the person. Don’t swap a 40 for a 60. There is no breaker between the battery and the main breaker](img/elbreaker-en.png)
+
+- **It protects the wire, not you.**
+- **Never swap it for a bigger one.** The wire could burn before the breaker trips.
+- **Careful here:** between the battery and the main breaker, no breaker will save you.
 
 <!-- menu: Stay safe -->
 
 ## How not to get hurt
 
+![A wrench touching both battery terminals gets red hot. Take off rings and bracelets](img/quema-en.png)
+
 <!-- vista: peligro -->
 
 > **12 V won’t shock you, but it will burn you.** A ring or a wrench touching both battery terminals gets red hot. Take off rings and bracelets.
+
+![Right: main breaker off and battery unplugged, glasses, calling out before turning on, and covered terminals](img/cuidasi-en.png)
 
 <!-- vista: si -->
 
@@ -74,6 +105,8 @@ The breaker cuts the current before the wire burns. **It protects the wire, not 
 - Wear glasses when you cut, crimp or solder.
 - Call it out loud before you turn the robot on.
 - Cover the battery terminals. They are always live.
+
+![Wrong: a tool on the battery, bare wires hanging, and a device when you don’t know which wire is red](img/cuidano-en.png)
 
 <!-- vista: no -->
 
@@ -90,4 +123,4 @@ The breaker cuts the current before the wire burns. **It protects the wire, not 
 - [Circuit lab](https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc-virtual-lab): build a circuit and short it without burning anything, from PhET. Free.
 - [FIRST safety manual](https://www.firstinspires.org/hubfs/web/program/all/safety-manual.pdf): batteries, glasses and what to do in an accident.
 
-> Checked on December 30, 2026.
+> Checked on December 31, 2026.
