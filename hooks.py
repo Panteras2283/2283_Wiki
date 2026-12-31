@@ -31,7 +31,7 @@ FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino",
         "voltaje", "ciclo", "levanta", "borne",
         "vuelta", "equipo", "cero", "decide",
         "caida", "mapa", "metro", "canal", "ponchado", "soldadura", "medirvolts", "resistencia",
-        "agua", "kraken", "barrera", "radio"}
+        "agua", "kraken", "barrera"}
 # dibujo -> archivo donde está; se carga solo en las páginas que lo usan, junto con piezas.js
 PIEZAS = {n: f for f, ns in {
     "robot.js": "robot2026 robot2027",
@@ -41,6 +41,7 @@ PIEZAS = {n: f for f, ns in {
     "pits.js": "flujofallas regreso encero roto",
     "tornillos.js": "ficha medir metrico usos barreno llavefloja roscas confunde dedos cabezas largo suma aprietasi aprietano salemal",
     "neumatica.js": "limites circuito seguro valvulas pide prohibido hub cablea llenar vaciar fugas manguera teflon lucesph sintomas sceros cual inspecciona",
+    "radio.js": "radio radiocual radiopuertos radiopuertos1 radiodip radioenergia radiopoe radionunca radioluces radioritmo radiocasa radiomodo radiopractica radioevento radioantes radiofirm radioreinicia radioswitch radioswitchmal radiosi radiono camaras camvolts camlime camorange campoe camsi camno",
 }.items() for n in ns.split()}
 FIGS |= PIEZAS.keys()
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma

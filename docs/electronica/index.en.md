@@ -32,6 +32,10 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 [Diagnosis](diagnostico/index.md) asks you one question at a time until you reach the fault. Between matches, tick off the [Pit checklist](../pits/index.md).
 
+### The robot won’t connect
+
+[Radio](radio/index.md): what its lights say, one question at a time until the fault, and how to set it up. For a camera, go to [Cameras](camaras/index.md).
+
 <!-- menu: Guides -->
 
 ## What each guide covers
@@ -50,7 +54,8 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 | [Motors](motores/index.md) | Kraken, NEO and SPARK: wiring, screws and current limits |
 | [Pneumatics](neumatica/index.md) | Compressed air: what the rules ask for, how to wire the Pneumatic Hub, fill, vent and find leaks. Interactive |
 | [Sensors and LEDs](sensores/index.md) | Which one to use and which work on Systemcore’s 3.3 V |
-| [Radio and cameras](radio/index.md) | What powers each one and why it restarts |
+| [Radio](radio/index.md) | What goes in each port, what its lights say and how to set it up. Interactive |
+| [Cameras](camaras/index.md) | What voltage each one takes and how to connect it without burning it |
 | [Diagnosis](diagnostico/index.md) | What you see, what to check and what is next, step by step. Interactive |
 | Board and inspection | Where everything goes, first power-on and inspection list. Interactive |
 | [Pit checklist](../pits/index.md) | What to check between matches. Tick it off on your phone |

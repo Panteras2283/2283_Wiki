@@ -32,6 +32,10 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 [Diagnóstico](diagnostico/index.md) te hace una pregunta a la vez hasta llegar a la falla. Entre partidos, palomea la [Lista de pits](../pits/index.md).
 
+### El robot no conecta
+
+[Radio](radio/index.md): qué dicen sus luces, una pregunta a la vez hasta la falla y cómo configurarlo. Para una cámara, ve a [Cámaras](camaras/index.md).
+
 <!-- menu: Guías -->
 
 ## Qué trae cada guía
@@ -50,7 +54,8 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 | [Motores](motores/index.md) | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
 | [Neumática](neumatica/index.md) | Aire a presión: qué pide el reglamento, cómo conectar el Pneumatic Hub, llenar, vaciar y encontrar fugas. Interactiva |
 | [Sensores y LEDs](sensores/index.md) | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
-| [Radio y cámaras](radio/index.md) | Con qué se alimenta cada uno y por qué se reinicia |
+| [Radio](radio/index.md) | Qué va en cada puerto, qué dicen sus luces y cómo configurarlo. Interactiva |
+| [Cámaras](camaras/index.md) | Cuánto voltaje acepta cada una y cómo conectarla sin quemarla |
 | [Diagnóstico](diagnostico/index.md) | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |
 | Tablero e inspección | Dónde va cada cosa, primer encendido y lista para inspección. Interactiva |
 | [Lista de pits](../pits/index.md) | Qué revisar entre partidos. Se palomea en el celular |

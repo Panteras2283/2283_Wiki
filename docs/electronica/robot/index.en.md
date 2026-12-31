@@ -21,7 +21,7 @@ Blue is an ID you see in Phoenix Tuner X, and red one from REV Hardware Client. 
 | PDH | Shares out the power, with one breaker per motor. We haven’t written down yet which channel is whose. | [Wiring](../../cables/index.md) |
 | roboRIO | Runs the code. Its CAN bus carries every mechanism. | [Code](../../codigo/index.md) |
 | Radio | VH-109. Links the robot to the field. Its version is still to confirm. | [Radio](../radio/index.md) |
-| Switch | Shares the network. Its model and what is plugged in are still to confirm. | [Radio](../radio/index.md) |
+| Switch | Shares the network. Its model and what is plugged in are still to confirm. | [Radio](../radio/index.md#network-switch-only-if-you-run-out-of-ports) |
 | CANivore | A separate CAN bus, `Drivetrain`, only for the swerve. It goes to the roboRIO by USB. | [CAN](../../can/index.md) |
 | Pigeon 2 | The gyro, ID 22. It says which way the robot points. | [CAN](../../can/index.md) |
 | Swerve | Eight Talon FX motors, 10 to 17, and four CANcoders, 18 to 21. The code doesn’t say which are Kraken and which Falcon. | [Motors](../motores/index.md) |
@@ -30,8 +30,8 @@ Blue is an ID you see in Phoenix Tuner X, and red one from REV Hardware Client. 
 | Kicker | One Talon FX, 26, and a NEO with a SPARK MAX, 32. | [Motors](../motores/index.md) |
 | Turret | One Talon FX, 25. | [Motors](../motores/index.md) |
 | Spindexer | One NEO Vortex with a SPARK Flex, 28. | [Motors](../motores/index.md) |
-| Limelight | The main camera, `limelight-three` in the code. It looks for AprilTags. | [Radio and cameras](../radio/index.md) |
-| Arducam | The second camera, `arducam_left`. It goes to a computer running PhotonVision. | [Radio and cameras](../radio/index.md) |
+| Limelight | The main camera, `limelight-three` in the code. It looks for AprilTags. | [Cameras](../camaras/index.md) |
+| Arducam | The second camera, `arducam_left`. It goes to a computer running PhotonVision. | [Cameras](../camaras/index.md) |
 | LEDs | A board running WLED. The code asks it for an effect over the network. | [Sensors and LEDs](../sensores/index.md) |
 
 The IDs and names come from the [Laguna code](https://github.com/Panteras2283/2283_2026_Rebuilt_Laguna/tree/bf1bb334775830165524f1f95541d5f4f65d6d27/SwerveWithPathPlanner/src/main/java/frc/robot). The drawing doesn’t show where each wire runs: real CAN goes from one device to the next.
@@ -61,8 +61,8 @@ This is a proposal. It follows [Systemcore_Playground](https://github.com/Panter
 | Kicker | Same IDs, 26 and 32. Port S4, with the spindexer. The SPARK MAX needs firmware 27.0.1. | [Motors](../motores/index.md) |
 | Turret | Same ID, 25. Port S3, with the shooter. | [Motors](../motores/index.md) |
 | Spindexer | Same ID, 28. Port S4, with the kicker. The SPARK Flex needs firmware 27.0.1. | [Motors](../motores/index.md) |
-| Limelight | Goes straight to the radio’s AUX1 port, with 2027 firmware. | [Radio and cameras](../radio/index.md) |
-| Arducam | Its computer goes straight to AUX2, if the radio is a V1.5 or V2. PhotonVision must be the same version as in the code. | [Radio and cameras](../radio/index.md) |
+| Limelight | Goes straight to the radio’s AUX1 port, with 2027 firmware. | [Cameras](../camaras/index.md) |
+| Arducam | Its computer goes straight to AUX2, if the radio is a V1.5 or V2. PhotonVision must be the same version as in the code. | [Cameras](../camaras/index.md) |
 | LEDs | No network board: the signal comes from Smart I/O and the power from a 5 V regulator. | [Sensors and LEDs](../sensores/index.md) |
 | Pneumatics | Hurakán has none. If the new robot does, REV’s Pneumatic Hub goes on S0, with the PDH. | [Pneumatics](../neumatica/index.md) |
 

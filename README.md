@@ -22,7 +22,8 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | Motores | [Leer](docs/electronica/motores/index.md) | [Read](docs/electronica/motores/index.en.md) |
 | Neumática | [Leer](docs/electronica/neumatica/index.md) | [Read](docs/electronica/neumatica/index.en.md) |
 | Sensores y LEDs | [Leer](docs/electronica/sensores/index.md) | [Read](docs/electronica/sensores/index.en.md) |
-| Radio y cámaras | [Leer](docs/electronica/radio/index.md) | [Read](docs/electronica/radio/index.en.md) |
+| Radio | [Leer](docs/electronica/radio/index.md) | [Read](docs/electronica/radio/index.en.md) |
+| Cámaras | [Leer](docs/electronica/camaras/index.md) | [Read](docs/electronica/camaras/index.en.md) |
 | Medir voltaje | [Leer](docs/electronica/voltaje/index.md) | [Read](docs/electronica/voltaje/index.en.md) |
 | Medir resistencia | [Leer](docs/electronica/resistencia/index.md) | [Read](docs/electronica/resistencia/index.en.md) |
 | Brownout | [Leer](docs/electronica/brownout/index.md) | [Read](docs/electronica/brownout/index.en.md) |
