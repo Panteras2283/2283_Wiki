@@ -5,6 +5,10 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- menu: Luces -->   nombre corto de la sección en el menú (antes de un ##)
   <!-- vista: pronto --> pone en gris algo que todavía no está listo
   <!-- vista: leds -->   dibuja la lista o tabla siguiente con otro diseño
+  <!-- vista: peligro --> pone en rojo la cita siguiente: mueve el robot o borra trabajo
+  <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
+Un bloque de código con su nombre en negritas arriba (ver PESTANAS) se junta con el
+siguiente, y el sitio muestra solo el que escoge quien lee.
 Las imágenes que tienen versión animada (ver FIGS) se reemplazan por ella.
 """
 import hashlib
@@ -13,9 +17,12 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment, NavigableString
 
 FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca",
-        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar"}
+        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar", "cualrepo", "robot", "flujogit"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
+# nombre en negritas -> (grupo, opción); el mismo comando para dos sistemas o dos controladores
+PESTANAS = {"Windows": ("so", "win"), "Mac y Linux": ("so", "mac"), "Mac and Linux": ("so", "mac"),
+            "roboRIO, 2026": ("robot", "rio"), "Systemcore, 2027": ("robot", "sys")}
 
 
 def on_config(config):
@@ -44,7 +51,7 @@ def on_page_content(html, page, config, files):
         return fig
 
     sections = [{"id": None, "menu": "", "cls": "", "nodes": []}]
-    menu = vista = None
+    menu = vista = pest = None
     for n in list(soup.contents):
         if isinstance(n, Comment):
             m = re.match(r"\s*(menu|vista):\s*(.+?)\s*$", n)
@@ -55,12 +62,26 @@ def on_page_content(html, page, config, files):
             continue
         n.extract()
         if n.name == "h2":
+            if pest: sections[-1]["nodes"].append(pest[1])
             sections.append({"id": n.get("id"), "menu": menu or n.get_text(), "cls": vista or "", "nodes": [n]})
-            menu = vista = None
+            menu = vista = pest = None
             continue
         nodes = sections[-1]["nodes"]
+        if pest:
+            if n.name == "pre" or n.find("pre"):
+                (grupo, valor), rotulo = pest
+                previo = nodes[-1] if nodes else None
+                if previo is None or previo.get("data-grupo") != grupo or previo.find(attrs={"data-opcion": valor}):
+                    previo = new("div", "pestanas", **{"data-grupo": grupo}); nodes.append(previo)
+                caja = new("div", **{"data-opcion": valor}); caja.append(rotulo); caja.append(n); previo.append(caja)
+                pest = None
+                continue
+            nodes.append(pest[1]); pest = None
         if n.name == "p":
             kids = [c for c in n.contents if str(c).strip()]
+            if len(kids) == 1 and getattr(kids[0], "name", None) == "strong" and kids[0].get_text() in PESTANAS:
+                pest = PESTANAS[kids[0].get_text()], n
+                continue
             if len(kids) == 1 and getattr(kids[0], "name", None) == "img":
                 n = figure(kids[0])
                 if n is None: continue
@@ -93,6 +114,7 @@ def on_page_content(html, page, config, files):
         if n.name == "table" and "data-vista" not in n.attrs:
             w = new("div", "scroll tabla"); w.append(n); n = w
         nodes.append(n)
+    if pest: sections[-1]["nodes"].append(pest[1])
 
     out = BeautifulSoup("", "html.parser")
     name = lambda n: n.get("data-name") or n.get("data-vista") or ""
@@ -121,9 +143,9 @@ def on_page_content(html, page, config, files):
         run = []
         def flush():
             if run:
-                g = new("div", "g tres" if len(run) in (3, 6) else "g"); [g.append(b) for b in run]; box.append(g); run.clear()
+                g = new("div", "g par" if s["cls"] == "comandos" else "g tres" if len(run) in (3, 6) else "g"); [g.append(b) for b in run]; box.append(g); run.clear()
         for b in blocks:
-            if b.find("table") or b.find("pre") or b.find("figure") or len(b.get_text()) > 900:
+            if b.find("table") or (b.find("pre") and s["cls"] != "comandos") or b.find("figure") or len(b.get_text()) > 900:
                 flush(); b["class"] = "ancho"; box.append(b)
             else: run.append(b)
         flush()
