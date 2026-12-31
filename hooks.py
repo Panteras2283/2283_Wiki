@@ -4,6 +4,7 @@ Los artículos se escriben en Markdown normal y se leen bien en GitHub.
 En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- menu: Luces -->   nombre corto de la sección en el menú (antes de un ##)
   <!-- vista: pronto --> pone en gris algo que todavía no está listo
+  <!-- vista: lista --> vuelve la lista siguiente una lista para palomear
   <!-- vista: leds -->   dibuja la lista o tabla siguiente con otro diseño
   <!-- vista: peligro --> pone en rojo la cita siguiente: mueve el robot o borra trabajo
   <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
@@ -17,7 +18,10 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment, NavigableString
 
 FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca",
-        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar", "cualrepo", "robot", "flujogit"}
+        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar",
+        "cualrepo", "robot", "flujogit",
+        "voltaje", "ciclo", "levanta", "borne",
+        "vuelta", "equipo", "cero", "decide"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
 # nombre en negritas -> (grupo, opción); el mismo comando para dos sistemas o dos controladores

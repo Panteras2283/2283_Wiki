@@ -22,7 +22,7 @@
 
 ### [Panteras 2283 wiki](docs/index.en.md)
 
-`docs/index.en.md` · 25 lines, 0 tables, 0 code blocks
+`docs/index.en.md` · 27 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 140 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 143 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -111,6 +111,39 @@
 | Repair | Repair a damaged wire | `#repair-a-damaged-wire` |
 | Faults | What the fault tells you | `#what-the-fault-tells-you` |
 | Checklist | Before every match | `#before-every-match` |
+| Next | Keep going | `#keep-going` |
+
+### [Pit checklist](docs/pits/index.en.md)
+
+`docs/pits/index.en.md` · 195 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Time | Use the time well | `#use-the-time-well` |
+| Who | Everyone has a job | `#everyone-has-a-job` |
+| Checklist | Before every match | `#before-every-match` |
+| Hurakán | Hurakán: position it before power-on | `#hurakan-position-it-before-power-on` |
+| It broke | Something broke | `#something-broke` |
+| Problems | Common problems | `#common-problems` |
+| What to bring | What to bring to the pit | `#what-to-bring-to-the-pit` |
+| Log | Write down every problem | `#write-down-every-problem` |
+| Next | Keep going | `#keep-going` |
+
+### [Batteries: charging, testing and care](docs/baterias/index.en.md)
+
+`docs/baterias/index.en.md` · 156 lines, 4 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Cycle | From one match to the next | `#from-one-match-to-the-next` |
+| Voltage | What the voltage tells you | `#what-the-voltage-tells-you` |
+| Health | How to know if it’s good | `#how-to-know-if-its-good` |
+| Labels | Label and log every one | `#label-and-log-every-one` |
+| Lifting | Never lift it by the wires | `#never-lift-it-by-the-wires` |
+| Terminals | Connect the terminals right | `#connect-the-terminals-right` |
+| Problems | What might be going on | `#what-might-be-going-on` |
+| Safety | If it leaks or is broken | `#if-it-leaks-or-is-broken` |
+| Checklist | Quick checklist | `#quick-checklist` |
 | Next | Keep going | `#keep-going` |
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
@@ -180,7 +213,7 @@
 
 ### [How to contribute](docs/contribuir.en.md)
 
-`docs/contribuir.en.md` · 41 lines, 0 tables, 0 code blocks
+`docs/contribuir.en.md` · 42 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -196,6 +229,7 @@
 | `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
+| `borne` | baterias |
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
@@ -203,14 +237,19 @@
 | `calibres` | cables |
 | `camino` | primer-dia |
 | `carrera` | primer-dia |
+| `cero` | pits |
+| `ciclo` | baterias |
 | `cualrepo` | mapas |
+| `decide` | pits |
 | `dev` | systemcore |
 | `elevador` | codigo |
 | `envio` | primer-dia |
+| `equipo` | pits |
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
 | `largo` | tornillos |
+| `levanta` | baterias |
 | `medida` | tornillos |
 | `pelar` | cables |
 | `posicion` | ajuste |
@@ -218,4 +257,6 @@
 | `roscas` | tornillos |
 | `senal` | can |
 | `velocidad` | ajuste |
+| `voltaje` | baterias |
+| `vuelta` | pits |
 | `wire` | systemcore |

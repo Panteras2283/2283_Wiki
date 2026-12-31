@@ -132,6 +132,9 @@ In 2027 each mechanism has its own folder. Inside, `Real` talks to the motors, `
 | Find kP and kV | [Tuning](../ajuste/index.md) |
 | Turn Systemcore on for the first time | [Systemcore: first boot](../systemcore/index.md#first-boot-from-box-to-enabled) |
 | Connect the laptop to the robot | [Systemcore: connect](../systemcore/index.md#you-can-test-without-a-robot-radio) |
+| Check the robot between matches | [Pit checklist](../pits/index.md#before-every-match) |
+| Know what to do when something breaks | [Pit: something broke](../pits/index.md#something-broke) |
+| Charge or test a battery | [Batteries](../baterias/index.md) |
 | Pick a wire | [Wiring: wire size](../cables/index.md#which-wire-goes-where) |
 | Fix a cut wire | [Wiring: repair](../cables/index.md#repair-a-damaged-wire) |
 | Pick a drill | [Screws: drills](../tornillos/index.md#which-drill-to-use) |

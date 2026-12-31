@@ -26,6 +26,7 @@ The site lays out your article for you: each `##` is a section, `###` headings b
 - **Big numbered steps:** in a `1.` list, start each step with its title in bold.
 - **Big fact:** write `### 120 Ω | Terminator` and whatever comes before `|` is shown large.
 - **Short menu name:** put `<!-- menu: Lights -->` on a line before the `##`.
+- **Tick lists:** put `<!-- vista: lista -->` before the list. The ticks are saved on each person's phone.
 - **Do and don't lists:** put `<!-- vista: si -->` or `<!-- vista: no -->` before the list, with a blank line between them.
 - **Red notice:** put `<!-- vista: peligro -->` before a `>` quote if the step moves the robot or deletes work.
 - **Command per system:** write **Windows** in bold and its code block, then **Mac and Linux** and its own. The site joins them into tabs. It also works with **roboRIO, 2026** and **Systemcore, 2027**.

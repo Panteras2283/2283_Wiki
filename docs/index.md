@@ -13,8 +13,10 @@ Aquí guardamos lo que el equipo aprende, para que no se pierda cuando alguien s
 - [Tu primer día en programación](primer-dia/index.md): instala todo, maneja a Hurakán en un simulador y manda tu primer cambio.
 - [Comandos útiles](comandos/index.md): Git, compilar, subir código y conectar con el robot, para copiar con un toque.
 - [Mapas: dónde está cada cosa](mapas/index.md): qué repositorio abrir, qué motor es cada ID y qué página contesta tu pregunta.
+- [Lista de pits](pits/index.md): qué revisar entre partidos, quién lo hace y qué hacer si algo se rompe. Se palomea en el celular.
 - [CAN](can/index.md): cómo funciona, cómo cablearlo y cómo encontrar una falla.
 - [Cables: ruta, sujeción y reparación](cables/index.md): cómo llevar los cables sin que se jalen ni se atoren, y cómo repararlos.
+- [Baterías: carga, prueba y cuidado](baterias/index.md): cómo tener siempre una lista, saber cuál es buena y cuándo retirarla.
 - [Tornillos: medidas, tipos y paso de rosca](tornillos/index.md): cómo leer una medida, qué broca usar y qué largo escoger.
 - [Ajusta un mecanismo](ajuste/index.md): encuentra kS, kV, kP y kD paso a paso, con código de prueba y los números de Hurakán.
 - [Configurar Systemcore](systemcore/index.md): primer arranque, cableado, CAN, conexión sin radio, luces y solución de fallas.

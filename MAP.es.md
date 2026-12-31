@@ -22,7 +22,7 @@
 
 ### [Wiki de Panteras 2283](docs/index.md)
 
-`docs/index.md` · 25 líneas, 0 tablas, 0 bloques de código
+`docs/index.md` · 27 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 140 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 143 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -111,6 +111,39 @@
 | Reparar | Repara un cable dañado | `#repara-un-cable-danado` |
 | Fallas | Qué te dice la falla | `#que-te-dice-la-falla` |
 | Revisión | Antes de cada partido | `#antes-de-cada-partido` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Lista de pits](docs/pits/index.md)
+
+`docs/pits/index.md` · 195 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Tiempo | Usa bien el tiempo | `#usa-bien-el-tiempo` |
+| Quién | Cada quien lo suyo | `#cada-quien-lo-suyo` |
+| Lista | Antes de cada partido | `#antes-de-cada-partido` |
+| Hurakán | Hurakán: acomódalo antes de encender | `#hurakan-acomodalo-antes-de-encender` |
+| Se rompió | Algo se rompió | `#algo-se-rompio` |
+| Fallas | Fallas comunes | `#fallas-comunes` |
+| Qué llevar | Qué llevar a los pits | `#que-llevar-a-los-pits` |
+| Bitácora | Anota cada falla | `#anota-cada-falla` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Baterías: carga, prueba y cuidado](docs/baterias/index.md)
+
+`docs/baterias/index.md` · 156 líneas, 4 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Ciclo | De un partido al siguiente | `#de-un-partido-al-siguiente` |
+| Voltaje | Qué te dice el voltaje | `#que-te-dice-el-voltaje` |
+| Salud | Cómo saber si es buena | `#como-saber-si-es-buena` |
+| Etiqueta | Etiqueta y registra cada una | `#etiqueta-y-registra-cada-una` |
+| Levantarla | Nunca la levantes de los cables | `#nunca-la-levantes-de-los-cables` |
+| Terminales | Conecta bien las terminales | `#conecta-bien-las-terminales` |
+| Fallas | Qué puede estar pasando | `#que-puede-estar-pasando` |
+| Seguridad | Si gotea o está rota | `#si-gotea-o-esta-rota` |
+| Lista | Lista rápida | `#lista-rapida` |
 | Sigue | Para seguir | `#para-seguir` |
 
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
@@ -180,7 +213,7 @@
 
 ### [Cómo contribuir](docs/contribuir.md)
 
-`docs/contribuir.md` · 41 líneas, 0 tablas, 0 bloques de código
+`docs/contribuir.md` · 42 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -196,6 +229,7 @@
 | `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
+| `borne` | baterias |
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
@@ -203,14 +237,19 @@
 | `calibres` | cables |
 | `camino` | primer-dia |
 | `carrera` | primer-dia |
+| `cero` | pits |
+| `ciclo` | baterias |
 | `cualrepo` | mapas |
+| `decide` | pits |
 | `dev` | systemcore |
 | `elevador` | codigo |
 | `envio` | primer-dia |
+| `equipo` | pits |
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
 | `largo` | tornillos |
+| `levanta` | baterias |
 | `medida` | tornillos |
 | `pelar` | cables |
 | `posicion` | ajuste |
@@ -218,4 +257,6 @@
 | `roscas` | tornillos |
 | `senal` | can |
 | `velocidad` | ajuste |
+| `voltaje` | baterias |
+| `vuelta` | pits |
 | `wire` | systemcore |
