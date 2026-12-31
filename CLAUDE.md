@@ -1,0 +1,44 @@
+# Panteras 2283 · Team wiki
+
+**English** · [Español](CLAUDE.es.md)
+
+FRC team wiki, in Spanish and English. MkDocs with its own design. Every merge to `main` publishes to <https://panteras2283.github.io/2283_Wiki/> right away. High-school students read it in the shop, mostly on their phones.
+
+**Before exploring, read [`MAP.md`](MAP.md)**: every article, its sections, their links and which file changes what.
+
+## Rules
+
+1. **Branch and draft pull request.** Never push to `main`: it is live in minutes. Someone else reviews it.
+2. **Both languages, same commit.** `index.md` is Spanish and `index.en.md` is English, with the same sections, tables and code. Commits and pull requests are in English.
+3. **Do not rename or move pages, or change a `##` title** without looking for links to it. Articles link to each other with `#anchors` made from the title, and to their other language with the full web address.
+4. **Do not make up numbers.** Every ID, value or command comes from the team's code, a measurement or official documentation. Link the source, and add the date if it can change.
+5. **Say what was tested on a robot and what was not.**
+6. **Do not say something is on `main` while it is still in a pull request.**
+7. **Public repository.** No passwords, keys, tokens or student data, not even in screenshots.
+8. **Red notice** (`<!-- vista: peligro -->`) for anything that moves the robot or deletes work.
+
+## How to write
+
+- Short sentences, spoken to the reader. Say what to do first and why after.
+- One idea per `###`. They become columns, so keep each one to a few lines.
+- 2026 (roboRIO) and 2027 (Systemcore) are different. Say which one. Links to WPILib 2026 use `/en/2026/`; `/en/stable/` and `/en/latest/` already show 2027.
+- Special formats are in [how to contribute](docs/contribuir.en.md).
+
+## Ask → Do
+
+| Ask | Do |
+|---|---|
+| New article | Folder in `docs/` with both languages → `nav` and `nav_translations` in `mkdocs.yml` → list in `docs/index.md` and `docs/index.en.md` → `README.md` → `FOTO` in `figuras.js` for its card |
+| New drawing | Function in `figuras.js`, its Spanish text in `ES`, its size in `FIG` → name in `FIGS` in `hooks.py` → PNG for both languages in the article's `img/`. 560 wide reads well on a phone |
+| Command that changes with the system | **Windows** in bold and its code block, then **Mac and Linux** and its own. Same with **roboRIO, 2026** and **Systemcore, 2027**. The names are in `PESTANAS` in `hooks.py` |
+| Hurakán's IDs | The code is the source, at the commit linked in `docs/codigo`. They appear in the table in `docs/can`, and in `robot` and `hurakan` in `figuras.js` |
+| Something about the 2027 repository | Read its [`main`](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit) and its open pull requests first |
+
+## Before the pull request
+
+```bash
+pip install -r requirements.txt
+python3 tools/wiki_map.py      # updates MAP.md and MAP.es.md, and checks both languages
+mkdocs build --strict          # the same thing GitHub runs
+mkdocs serve                   # look at it on a phone width, in both languages
+```
