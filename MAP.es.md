@@ -294,10 +294,11 @@
 
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
 
-`docs/tornillos/index.md` · 170 líneas, 4 tablas, 0 bloques de código
+`docs/tornillos/index.md` · 213 líneas, 3 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
+| Referencia | Referencia rápida | `#referencia-rapida` |
 | Leer la medida | Qué significa #10-32 × 1" | `#que-significa-10-32-1` |
 | Cuáles usamos | Las medidas que vas a encontrar | `#las-medidas-que-vas-a-encontrar` |
 | Brocas | Qué broca usar | `#que-broca-usar` |
@@ -379,7 +380,6 @@
 | `borne` | baterias |
 | `bus` | - |
 | `busca` | - |
-| `cabezas` | tornillos |
 | `cadena` | - |
 | `caida` | electronica/brownout |
 | `camino` | primer-dia |
@@ -397,10 +397,9 @@
 | `good` | can, systemcore |
 | `hurakan` | codigo |
 | `kraken` | electronica/motores |
-| `largo` | tornillos |
 | `levanta` | baterias |
 | `mapa` | electronica |
-| `medida` | tornillos |
+| `medida` | - |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
 | `ponchado` | electronica/conectores |
@@ -408,7 +407,6 @@
 | `radio` | electronica/radio |
 | `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
-| `roscas` | tornillos |
 | `senal` | can |
 | `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |

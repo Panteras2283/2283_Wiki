@@ -32,6 +32,7 @@ FRC team wiki, in Spanish and English. MkDocs with its own design. Every merge t
 | New page inside a section, like Electronics | `docs/electronica/<page>/`, both languages → under its section in `nav` → link it from the section’s own page and from its drawing `mapa` in `figuras.js` → `README.md` |
 | Brownout calculator numbers | They are read from the table in `docs/electronica/brownout`: three batteries, two cables, and the rest is added up. Keep that order |
 | Whole robot map | The two tables in `docs/electronica/robot` answer each part you tap, in the order of `ORDEN` in `robot.js`. IDs come from the code |
+| Screw card, quick reference | The card reads its numbers from the three tables in `docs/tornillos`, in that order: drills, keys and easy to mix up. Never type one in `tornillos.js`. After changing a table, export `img/ficha-es.png` and `img/ficha-en.png` again: GitHub shows those |
 | Multimeter ranges | They are read from the second table in `docs/electronica/multimetro`: `< 7 V`, `7 – 26 V`, `> 26 V`. The first row that fits wins. The first table says how to measure, and the names must match |
 | Diagnosis questions | They are read from the table in `docs/electronica/diagnostico`. A cell that starts with `→ A4` goes to that step; anything else is the fix |
 | Animated tutorial, like measuring voltage | `TUTO` in `figuras.js`: each step has a title, a line and poses, and a pose says only what changes. Its steps also go as text in the article. GitHub shows the GIF in `img/`, which has to be exported again after a change |

@@ -294,10 +294,11 @@
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
 
-`docs/tornillos/index.en.md` · 170 lines, 4 tables, 0 code blocks
+`docs/tornillos/index.en.md` · 213 lines, 3 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
+| Quick look | Quick reference | `#quick-reference` |
 | Read a size | What #10-32 × 1" means | `#what-10-32-1-means` |
 | Which to use | The sizes you will run into | `#the-sizes-you-will-run-into` |
 | Drills | Which drill to use | `#which-drill-to-use` |
@@ -379,7 +380,6 @@
 | `borne` | baterias |
 | `bus` | - |
 | `busca` | - |
-| `cabezas` | tornillos |
 | `cadena` | - |
 | `caida` | electronica/brownout |
 | `camino` | primer-dia |
@@ -397,10 +397,9 @@
 | `good` | can, systemcore |
 | `hurakan` | codigo |
 | `kraken` | electronica/motores |
-| `largo` | tornillos |
 | `levanta` | baterias |
 | `mapa` | electronica |
-| `medida` | tornillos |
+| `medida` | - |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
 | `ponchado` | electronica/conectores |
@@ -408,7 +407,6 @@
 | `radio` | electronica/radio |
 | `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
-| `roscas` | tornillos |
 | `senal` | can |
 | `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |
