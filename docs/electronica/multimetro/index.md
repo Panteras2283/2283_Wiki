@@ -88,7 +88,7 @@ Pita si las dos puntas están conectadas entre sí. Es la forma rápida de saber
 
 ## Lo que el multímetro no te dice
 
-- **Si la batería aguanta.** Una mala puede marcar 12.7 V y caerse en cuanto los motores jalan. Para eso mide su [resistencia interna](../bateria/index.md#mide-tu-bateria-con-el-multimetro) con un probador.
+- **Si la batería aguanta.** Una mala puede marcar 12.7 V y caerse en cuanto los motores jalan. Para eso mide su [resistencia interna](../../baterias/index.md#como-saber-si-es-buena) con un probador.
 - **Cuánta corriente jala un motor.** No la midas con el multímetro. Mírala en Phoenix Tuner X, en REV Hardware Client 2 o en el registro del robot.
 - **Una falla que aparece a ratos.** Mueve el cable mientras mides y mira si el número brinca.
 
@@ -97,7 +97,7 @@ Pita si las dos puntas están conectadas entre sí. Es la forma rápida de saber
 ## Para seguir
 
 - [Diagnóstico](../diagnostico/index.md): qué medir según lo que le pasa al robot.
-- [Batería](../bateria/index.md): qué hacer con el número que mediste.
+- [Baterías](../../baterias/index.md): qué hacer con el número que mediste.
 - [Cómo usar un multímetro](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/all): con fotos, de SparkFun. En inglés.
 - [Laboratorio de circuitos](https://phet.colorado.edu/es/simulations/circuit-construction-kit-dc-virtual-lab): practica con un voltímetro virtual, de PhET. En español y gratis.
 - [Batería del robot](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): de WPILib, de donde sale 12.7 a 13.5 V. En inglés.

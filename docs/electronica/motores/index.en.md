@@ -61,7 +61,7 @@ A SPARK Flex with a Vortex has no motor wires: it bolts on. Tighten both screws 
 | Kicker roller | 32 | Not set: whatever is saved in the SPARK stays. From the factory, 80 A |
 | Spindexer | 28 | Not set: REV’s own stays, 80 A |
 
-They come from the [Laguna code](../../codigo/index.md), not from the robot. Stator is the motor’s current and supply is the battery’s: the difference is in [Battery](../bateria/index.md#the-motor-and-the-battery-dont-see-the-same-current).
+They come from the [Laguna code](../../codigo/index.md), not from the robot. Stator is the motor’s current and supply is the battery’s: the difference is in [Brownout](../brownout/index.md#the-motor-and-the-battery-dont-see-the-same-current).
 
 <!-- vista: peligro -->
 

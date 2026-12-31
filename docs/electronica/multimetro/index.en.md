@@ -88,7 +88,7 @@ It beeps if the two probes are connected to each other. It is the quick way to k
 
 ## What the multimeter doesn’t tell you
 
-- **Whether the battery holds up.** A bad one can read 12.7 V and drop as soon as the motors pull. For that, measure its [internal resistance](../bateria/index.md#measure-your-battery-with-a-multimeter) with a tester.
+- **Whether the battery holds up.** A bad one can read 12.7 V and drop as soon as the motors pull. For that, measure its [internal resistance](../../baterias/index.md#how-to-know-if-its-good) with a tester.
 - **How much current a motor pulls.** Don’t measure it with the multimeter. See it in Phoenix Tuner X, REV Hardware Client 2 or the robot’s log.
 - **A fault that comes and goes.** Move the wire while you measure and see if the number jumps.
 
@@ -97,7 +97,7 @@ It beeps if the two probes are connected to each other. It is the quick way to k
 ## Keep going
 
 - [Diagnosis](../diagnostico/index.md): what to measure depending on what the robot does.
-- [Battery](../bateria/index.md): what to do with the number you got.
+- [Batteries](../../baterias/index.md): what to do with the number you got.
 - [How to use a multimeter](https://learn.sparkfun.com/tutorials/how-to-use-a-multimeter/all): with photos, from SparkFun.
 - [Circuit lab](https://phet.colorado.edu/en/simulations/circuit-construction-kit-dc-virtual-lab): practice with a virtual voltmeter, from PhET. Free.
 - [Robot battery](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): from WPILib, the source of 12.7 to 13.5 V.

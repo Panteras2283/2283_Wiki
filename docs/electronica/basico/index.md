@@ -32,7 +32,7 @@ Dice cuánto voltaje se pierde en un camino. Si una terminal floja tiene 0.01 Ω
 
 ## Por dónde pasa la corriente
 
-1. **Batería.** Guarda la energía. La [guía de batería](../bateria/index.md) dice cómo cuidarla.
+1. **Batería.** Guarda la energía. La guía de [Baterías](../../baterias/index.md) dice cómo cuidarla.
 2. **Interruptor principal.** Apaga todo con el botón rojo. También se bota solo si pasa demasiada corriente por mucho tiempo.
 3. **Distribución.** Reparte la corriente. Cada salida tiene su breaker o su fusible.
 4. **Controlador.** Le da al motor la parte que pide el código. En un Kraken viene adentro.

@@ -28,7 +28,7 @@ nav:
     - Multímetro: electronica/multimetro/index.md
     - Medir voltaje: electronica/voltaje/index.md
     - Medir resistencia: electronica/resistencia/index.md
-    - Batería: electronica/bateria/index.md
+    - Brownout: electronica/brownout/index.md
     - Conectores: electronica/conectores/index.md
     - Motores: electronica/motores/index.md
     - Sensores y LEDs: electronica/sensores/index.md
@@ -48,7 +48,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, Batería: Battery, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Sensores y LEDs: Sensors and LEDs, Radio y cámaras: Radio and cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Tornillos: Screws, Código: Code, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Sensores y LEDs: Sensors and LEDs, Radio y cámaras: Radio and cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Tornillos: Screws, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables

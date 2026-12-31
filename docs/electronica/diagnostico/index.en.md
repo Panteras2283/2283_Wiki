@@ -38,9 +38,9 @@ Look at the lights first. Before you touch a wire, turn off the main breaker and
 | B3 | Does the Driver Station say “No Robot Code”? | The code crashed. In Systemcore’s web dashboard open System, then Robot Program Log. It says why. | → B4 |
 | B4 | Does only the radio restart? | Check its power: it must come straight from the distribution, with firm wires and the fuse all the way in. Replace the Ethernet cable if its clip is broken. | → C1 |
 | C1 | Does Systemcore’s screen or the Driver Station say brownout, voltage that dropped too low? | → C2 | It is not the battery. If any light shows a CAN fault, start over and pick “Several motors don’t answer”. If not, look for a hot motor or a loose wheel and read the log. |
-| C2 | Swap the battery for one you know is good. Is it gone? | It was the battery. Mark it and [measure it](../bateria/index.md#measure-your-battery-with-a-multimeter). Over 20 mΩ, keep it for practice. | → C3 |
+| C2 | Swap the battery for one you know is good. Is it gone? | It was the battery. Mark it and [test it](../../baterias/index.md#how-to-know-if-its-good): the table says whether it is good for matches, for practice or for neither. | → C3 |
 | C3 | With no battery, does any thick lug turn, look burned or feel hot? | Tighten or replace it, and try again. The battery’s own terminals are always live: uncover and tighten one at a time. | → C4 |
-| C4 | With no battery, move the mechanism by hand. Is it stiff? | Something is jammed. Fix it before you touch the code. | The motors ask for too much. Lower their [supply limit](../bateria/index.md#the-motor-and-the-battery-dont-see-the-same-current). |
+| C4 | With no battery, move the mechanism by hand. Is it stiff? | Something is jammed. Fix it before you touch the code. | The motors ask for too much. Lower their [supply limit](../brownout/index.md#the-motor-and-the-battery-dont-see-the-same-current). |
 | D1 | Is the light of its channel on the distribution solid red? | No voltage reaches it. With no battery, push its breaker all the way in. If it trips again, start over and pick “A breaker trips”. | → D2 |
 | D2 | Does the motor controller have any light on? | → D3 | It is cut along the way. With no battery, check continuity on red and then on black, from the distribution to the motor. If both beep, check that they aren’t swapped. If they are right, replace the controller. |
 | D3 | Does the light show a CAN fault? Kraken: its two red lights take turns. SPARK MAX: red and yellow. | → E1 | → D4 |
@@ -52,7 +52,7 @@ Look at the lights first. Before you touch a wire, turn off the main breaker and
 | F2 | Is Robot Code on? | You are connected. If it won’t enable, check that nobody pressed the emergency stop and read the Driver Station’s messages. | The code isn’t running. In Systemcore’s web dashboard open System, then Robot Program Log. |
 | F3 | Connect the laptop to the LINK port with USB-C. Is it on now? | The robot is fine, it is the radio. Check that it has a light, give it a minute to start and swap the Ethernet cable. | Follow the list in [Systemcore: can’t connect](../../systemcore/index.md#cant-connect-work-down-this-list). |
 | G1 | Does it trip right away, before the motor turns? | It looks like a short. With no battery, look for a pinched wire or copper touching metal. Don’t power it again until you find it. | → G2 |
-| G2 | With no battery, does the mechanism turn freely by hand? | The motor pulls too much for too long. Lower its [supply limit](../bateria/index.md#the-motor-and-the-battery-dont-see-the-same-current). Never fit a bigger breaker. | It is jammed. Fix that first. |
+| G2 | With no battery, does the mechanism turn freely by hand? | The motor pulls too much for too long. Lower its [supply limit](../brownout/index.md#the-motor-and-the-battery-dont-see-the-same-current). Never fit a bigger breaker. | It is jammed. Fix that first. |
 
 > The steps come from the manufacturers’ guides and WPILib. We haven’t tried all of them on a robot with Systemcore yet. If one didn’t help you, [correct it](../../contribuir.md).
 
@@ -78,7 +78,8 @@ Each PDH channel has its own light. The rest of the lights are in [Systemcore](.
 ## Keep going
 
 - [Multimeter](../multimetro/index.md): how to do each measurement and what to expect.
-- [Battery](../bateria/index.md): brownouts, with a calculator.
+- [Brownout](../brownout/index.md): why the voltage drops, with a calculator.
+- [Pit checklist](../../pits/index.md): what to check between matches and what to do when there is no time to fix it.
 - [CAN](../../can/index.md): how to find a broken wire.
 - [Wiring](../../cables/index.md): how to repair one.
 - [PDH lights](https://docs.revrobotics.com/ion-control/pdh/status-led): every color, from REV.

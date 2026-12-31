@@ -61,7 +61,7 @@ En un SPARK Flex con Vortex no hay cables de motor: se atornilla. Aprieta los do
 | Rodillo del kicker | 32 | Sin configurar: queda lo guardado en el SPARK. De fábrica, 80 A |
 | Spindexer | 28 | Sin configurar: queda el de REV, 80 A |
 
-Salen del [código de Laguna](../../codigo/index.md), no del robot. Stator es la corriente del motor y supply la de la batería: la diferencia está en [Batería](../bateria/index.md#el-motor-y-la-bateria-no-ven-la-misma-corriente).
+Salen del [código de Laguna](../../codigo/index.md), no del robot. Stator es la corriente del motor y supply la de la batería: la diferencia está en [Brownout](../brownout/index.md#el-motor-y-la-bateria-no-ven-la-misma-corriente).
 
 <!-- vista: peligro -->
 

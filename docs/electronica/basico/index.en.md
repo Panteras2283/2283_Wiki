@@ -32,7 +32,7 @@ It says how much voltage is lost along a path. If a loose lug has 0.01 Ω and 10
 
 ## Where the current goes
 
-1. **Battery.** It stores the energy. The [battery guide](../bateria/index.md) says how to look after it.
+1. **Battery.** It stores the energy. The [Batteries](../../baterias/index.md) guide says how to look after it.
 2. **Main breaker.** It turns everything off with the red button. It also trips by itself if too much current goes through for too long.
 3. **Distribution.** It shares out the current. Each output has its breaker or its fuse.
 4. **Controller.** It gives the motor the part the code asks for. In a Kraken it is built in.

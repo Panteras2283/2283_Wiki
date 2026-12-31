@@ -22,11 +22,11 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 ### Voy a armar el tablero
 
-[Batería](bateria/index.md), Distribución, Tablero e inspección y [Systemcore](../systemcore/index.md).
+[Baterías](../baterias/index.md), Distribución, Tablero e inspección y [Systemcore](../systemcore/index.md).
 
 ### Estoy en el pit y algo falló
 
-[Diagnóstico](diagnostico/index.md) te hace una pregunta a la vez hasta llegar a la falla.
+[Diagnóstico](diagnostico/index.md) te hace una pregunta a la vez hasta llegar a la falla. Entre partidos, palomea la [Lista de pits](../pits/index.md).
 
 <!-- menu: Guías -->
 
@@ -39,10 +39,12 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 | [Medir voltaje](voltaje/index.md) | Tutorial animado: ¿está llena la batería? |
 | [Medir resistencia](resistencia/index.md) | Tutorial animado: ¿está roto este cable? |
 | [Conectores](conectores/index.md) | Ponchar, poner terminales y soldar |
-| [Batería](bateria/index.md) | Medirla, cargarla y evitar brownouts. Interactiva |
+| [Baterías](../baterias/index.md) | Cargarla, probarla, levantarla y conectarla |
+| [Brownout](brownout/index.md) | Por qué baja el voltaje y el robot da tirones. Interactiva |
 | Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
 | [Motores](motores/index.md) | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
 | [Sensores y LEDs](sensores/index.md) | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
 | [Radio y cámaras](radio/index.md) | Con qué se alimenta cada uno y por qué se reinicia |
 | [Diagnóstico](diagnostico/index.md) | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |
 | Tablero e inspección | Dónde va cada cosa, primer encendido y lista para inspección. Interactiva |
+| [Lista de pits](../pits/index.md) | Qué revisar entre partidos. Se palomea en el celular |

@@ -4,7 +4,7 @@
 
 Seis pasos con el multímetro. Míralo una vez y luego hazlo tú.
 
-![Cómo medir voltaje en seis pasos: negro en COM y rojo en VΩ, perilla en volts, negro con negro, rojo con rojo, leer 12.8 y sacar las puntas](img/voltaje-es.gif)
+![Cómo medir voltaje en seis pasos: negro en COM y rojo en VΩ, perilla en volts, negro con negro, rojo con rojo, leer 12.8 y sacar las puntas](img/medirvolts-es.gif)
 
 Antes, desconecta la batería del robot. Espera 30 minutos si la acabas de usar, o 4 horas si la acabas de cargar: si no, el número engaña.
 
@@ -37,7 +37,7 @@ Antes, desconecta la batería del robot. Espera 30 minutos si la acabas de usar,
 
 - [Mide resistencia](../resistencia/index.md): el otro tutorial, para saber si un cable está roto.
 - [Multímetro](../multimetro/index.md#escoge-que-mides-y-escribe-lo-que-marco): escribe lo que marcó y te dice qué sigue.
-- [Batería](../bateria/index.md): qué hacer si se descarga rápido.
+- [Baterías](../../baterias/index.md): cómo cargarla y saber si todavía es buena.
 - [Batería del robot](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): de WPILib, de donde sale 12.7 a 13.5 V. En inglés.
 
 > Revisado el 30 de diciembre de 2026.

@@ -21,7 +21,7 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | Radio y cámaras | [Leer](docs/electronica/radio/index.md) | [Read](docs/electronica/radio/index.en.md) |
 | Medir voltaje | [Leer](docs/electronica/voltaje/index.md) | [Read](docs/electronica/voltaje/index.en.md) |
 | Medir resistencia | [Leer](docs/electronica/resistencia/index.md) | [Read](docs/electronica/resistencia/index.en.md) |
-| Batería | [Leer](docs/electronica/bateria/index.md) | [Read](docs/electronica/bateria/index.en.md) |
+| Brownout | [Leer](docs/electronica/brownout/index.md) | [Read](docs/electronica/brownout/index.en.md) |
 | Tornillos | [Leer](docs/tornillos/index.md) | [Read](docs/tornillos/index.en.md) |
 | Ajuste | [Leer](docs/ajuste/index.md) | [Read](docs/ajuste/index.en.md) |
 | Systemcore | [Leer](docs/systemcore/index.md) | [Read](docs/systemcore/index.en.md) |

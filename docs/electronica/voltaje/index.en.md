@@ -4,7 +4,7 @@
 
 Six steps with the multimeter. Watch it once, then do it yourself.
 
-![How to measure voltage in six steps: black in COM and red in VΩ, dial on volts, black to black, red to red, read 12.8 and take the probes out](img/voltaje-en.gif)
+![How to measure voltage in six steps: black in COM and red in VΩ, dial on volts, black to black, red to red, read 12.8 and take the probes out](img/medirvolts-en.gif)
 
 First, unplug the battery from the robot. Wait 30 minutes if you just used it, or 4 hours if you just charged it: otherwise the number is misleading.
 
@@ -37,7 +37,7 @@ First, unplug the battery from the robot. Wait 30 minutes if you just used it, o
 
 - [Measure resistance](../resistencia/index.md): the other tutorial, to know if a wire is broken.
 - [Multimeter](../multimetro/index.md#pick-what-you-measure-and-type-what-it-read): type what it read and it tells you what is next.
-- [Battery](../bateria/index.md): what to do if it runs down fast.
+- [Batteries](../../baterias/index.md): how to charge it and know if it is still good.
 - [Robot battery](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): from WPILib, where 12.7 to 13.5 V comes from.
 
 > Checked on December 30, 2026.

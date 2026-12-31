@@ -22,11 +22,11 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 ### I’m building the board
 
-[Battery](bateria/index.md), Distribution, Board and inspection, and [Systemcore](../systemcore/index.md).
+[Batteries](../baterias/index.md), Distribution, Board and inspection, and [Systemcore](../systemcore/index.md).
 
 ### I’m in the pit and something failed
 
-[Diagnosis](diagnostico/index.md) asks you one question at a time until you reach the fault.
+[Diagnosis](diagnostico/index.md) asks you one question at a time until you reach the fault. Between matches, tick off the [Pit checklist](../pits/index.md).
 
 <!-- menu: Guides -->
 
@@ -39,10 +39,12 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 | [Measure voltage](voltaje/index.md) | Animated tutorial: is the battery full? |
 | [Measure resistance](resistencia/index.md) | Animated tutorial: is this wire broken? |
 | [Connectors](conectores/index.md) | Crimping, lugs and soldering |
-| [Battery](bateria/index.md) | Measure it, charge it and avoid brownouts. Interactive |
+| [Batteries](../baterias/index.md) | Charging, testing, lifting and connecting it |
+| [Brownout](brownout/index.md) | Why the voltage drops and the robot gets jerky. Interactive |
 | Distribution | Which breaker goes on each motor and how long it holds. Interactive |
 | [Motors](motores/index.md) | Kraken, NEO and SPARK: wiring, screws and current limits |
 | [Sensors and LEDs](sensores/index.md) | Which one to use and which work on Systemcore’s 3.3 V |
 | [Radio and cameras](radio/index.md) | What powers each one and why it restarts |
 | [Diagnosis](diagnostico/index.md) | What you see, what to check and what is next, step by step. Interactive |
 | Board and inspection | Where everything goes, first power-on and inspection list. Interactive |
+| [Pit checklist](../pits/index.md) | What to check between matches. Tick it off on your phone |

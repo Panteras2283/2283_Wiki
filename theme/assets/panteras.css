@@ -47,7 +47,7 @@ blockquote{background:var(--hero);color:var(--heroink);padding:14px 18px;border-
 .ip{font:600 clamp(17px,2.4vw,23px)/1.3 ui-monospace,Consolas,monospace}
 .calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:16px 26px;align-items:end;border:2px solid var(--ink);border-radius:10px;padding:18px;margin:10px 0 8px}
 label{font-weight:500;display:block}.calc input{font:600 24px ui-monospace,Consolas,monospace;width:100%;height:50px;padding:0 12px;border:2px solid var(--ink);border-radius:6px;background:var(--bg);color:var(--ink)}
-.scroll.agua,.scroll.kraken,.scroll.barrera,.scroll.radio,.scroll.caida,.scroll.mapa,.scroll.canal,.scroll.ponchado,.scroll.soldadura{max-width:620px}.scroll.metro,.scroll.voltaje,.scroll.resistencia{max-width:480px}.scroll.mapa a{cursor:pointer}.scroll.mapa a:hover rect,.scroll.mapa a:focus-visible rect{stroke-width:5}
+.scroll.agua,.scroll.kraken,.scroll.barrera,.scroll.radio,.scroll.caida,.scroll.mapa,.scroll.canal,.scroll.ponchado,.scroll.soldadura{max-width:620px}.scroll.metro,.scroll.medirvolts,.scroll.resistencia{max-width:480px}.scroll.mapa a{cursor:pointer}.scroll.mapa a:hover rect,.scroll.mapa a:focus-visible rect{stroke-width:5}
 /* calculadora de batería */
 .bat{border:2px solid var(--ink);border-radius:10px;padding:18px;margin:14px 0 18px;background:var(--bg);--k:var(--grn)}.bat[data-k=casi]{--k:var(--can)}.bat[data-k=mal]{--k:var(--red)}
 .lee{display:flex;flex-wrap:wrap;gap:4px 18px;align-items:center;min-height:92px}.volt{font-size:64px;line-height:1;font-weight:600;color:var(--k);font-variant-numeric:tabular-nums;min-width:172px}.lee p{margin:0;font-size:19px;font-weight:500;flex:1 1 230px}
