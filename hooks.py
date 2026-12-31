@@ -50,7 +50,7 @@ _TEMAS = {
     "conectores.js": "cualva herramienta powerpole unepp sccables sueldaono soldar calorquema prueba aguanta confsi confno",
     "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
     "primerdia.js": "pdantes pdinstala pdcual pdorden pdsimula pdgira pdlinea pdotra pdenvia pdfallas pdsi pdno",
-    "comandos.js": "",
+    "comandos.js": "cmddia cmdgit cmdcompila cmddeploy cmdsube cmdconecta cmdflujo cmdve cmdlog cmdentra cmdteclas cmdusb cmdreplay cmdmenulib cmdmotor cmdlib cmdmapas cmdanios cmdestop cmdfallas cmdnunca cmdprobado cmdterminal",
     "mapas.js": "maabre maproyectos macarpeta maequipo marobots maaprender maherramientas maprueba maviejos maids mamecanismo masimula mamapa27 mafalta maindice maprograma mafalla macorriente maarma macompite",
     "ajuste.js": "ajidea ajsi ajparo ajno ajvuelta ajclase ajboton ajdash ajvel ajpos ajhurakan ajreduccion ajgrafica ajguarda ajunidades",
     "codigo.js": "cotemporadas coeditor codonde26 copiloto26 cooperador26 comueve copuerta conotas codonde25 copiloto25 cooperador25 coauto2 coocelote cocambio coabrir coextra",
