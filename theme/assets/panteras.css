@@ -138,5 +138,7 @@ ul.palomea{list-style:none;padding:0;margin:8px 0 0}.palomea li{margin:0;border-
 .scroll>svg[data-forma=""]{max-width:calc(var(--r)*max(600px,82vh))}.scroll:has(>[data-forma=lap]){max-width:1000px}.scroll:is(.robot2026,.robot2027){max-width:none}
 .junto{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:0 44px;align-items:start;margin:18px 0}.junto figure{margin:0;width:min(560px,46vw,calc(var(--r)*max(600px,82vh)));position:sticky;top:64px}.junto figure .scroll{max-width:none}.junto details{min-width:0}.junto summary{padding-top:0;min-height:36px}.junto tbody td:first-child{min-width:110px}}
 /* hay más hacia la derecha: el borde se desvanece hasta llegar al final */
-[data-mas]{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),#0002);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),#0002)}
+[data-mas]:not(.secciones,.hermanas){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),#0002);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),#0002)}
+/* las barras van encima del texto: se tapa la orilla con su propio color, porque una máscara dejaría ver la página de atrás */
+:is(.secciones,.hermanas)[data-mas]::after{content:"";flex:none;position:sticky;right:calc(-1*var(--x));width:52px;margin-left:-52px;background:linear-gradient(90deg,transparent,var(--dev) 85%);pointer-events:none}.hermanas[data-mas]::after{background:linear-gradient(90deg,transparent,var(--soft) 85%)}
 @media print{[data-mas]{-webkit-mask-image:none;mask-image:none}}

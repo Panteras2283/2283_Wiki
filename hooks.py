@@ -49,6 +49,13 @@ _TEMAS = {
     "basico.js": "palabras lavuelta partes cortado doscables corto elbreaker quema cuidasi cuidano",
     "conectores.js": "cualva herramienta powerpole unepp sccables sueldaono soldar calorquema prueba aguanta confsi confno",
     "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
+    "primerdia.js": "",
+    "comandos.js": "",
+    "mapas.js": "",
+    "ajuste.js": "",
+    "codigo.js": "",
+    "systemcore.js": "",
+    "contribuir.js": "",
     "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
 }
 PIEZAS = {n: f for f, ns in _TEMAS.items() for n in ns.split()}

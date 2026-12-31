@@ -55,13 +55,36 @@ ojo:(x,y,r=22)=>`<circle class="late" cx="${x}" cy="${y}" r="${r}" fill="none" s
 linea:(x,y,s=1,a=0,b=0)=>G(x,y,s,R(0,0,110,26,'#e4eaeecc','#6b6f73',5,2.5)+R(24,10,62,6,'#9aa0a5','#6b6f73',1,1)+(a?L('M34 4L22-24',NAR,9):R(8,1,32,9,NAR,'#8a3a0c',3,1.5))+(b?L('M76 4L88-24',NAR,9):R(70,1,32,9,NAR,'#8a3a0c',3,1.5))),
 wago:(x,y,n=3,s=1,ab=0)=>G(x,y,s,R(0,0,n*24+6,58,'#e4eaeecc','#6b6f73',5,2.5)+R(6,14,n*24-6,8,'#9aa0a5','#6b6f73',1,1)+Array.from({length:n},(_,i)=>R(6+24*i,ab?-26:18,18,ab?30:32,NAR,'#8a3a0c',3,1.5)).join('')),
 luz:(x,y,c,k='',r=9)=>O(x,y,r+3,'#222','#999',1.5)+`<g class="${k}">${O(x,y,r,c)}<circle cx="${x}" cy="${y}" r="${r+9}" fill="${c}" opacity=".28"/></g>`,
+// Programación: laptop, ventana, terminal, tecla, botón, carpeta, archivo, commit, control, gráfica, robot sobre bloques y memoria USB.
+// ventana y laptop dibujan adentro con el origen en la esquina de su pantalla. En term cada renglón es texto o [texto, color].
+laptop:(x,y,s=1,b='',f='#1b1b1d')=>G(x,y,s,R(16,0,168,108,'#26282b','#8c8c8c',8,3)+R(24,8,152,92,f,'none',3)+`<path d="M0 124L16 108H184L200 124Q200 132 192 132H8Q0 132 0 124z" fill="#c3c7cb" stroke="#6b6f73" stroke-width="3" stroke-linejoin="round"/>`+R(82,110,36,6,'#8b9095','none',2)+(b?G(24,8,1,b):'')),
+ventana:(x,y,w,h,n='',b='',f='#fff')=>G(x,y,1,R(0,0,w,h,f,'#6b6f73',8,3)+`<path d="M1.5 26V9Q1.5 1.5 9 1.5H${w-9}Q${w-1.5} 1.5 ${w-1.5} 9V26z" fill="#3a3d41"/>`+[ROJO,'#f0c63c','#39a35c'].map((c,i)=>O(14+15*i,14,4.5,c)).join('')+(n?t(60,19.5,n,15,'#fff','start'):'')+(b?G(0,27,1,b):'')),
+term:(x,y,w,ls,z=20,h=0)=>{const a=z*1.4;return R(x,y,w,h||ls.length*a+18,'#141414','#8c8c8c',8,3)+ls.map((l,i)=>{const[q,c]=Array.isArray(l)?l:[l,'#f4f4f4'];return`<text x="${x+12}" y="${y+9+a*(i+.76)}" font-size="${z}" fill="${c}" font-family="ui-monospace,Consolas,DejaVu Sans Mono,monospace" font-weight="500" xml:space="preserve">${tr(q)}</text>`}).join('')},
+tecla:(x,y,n,w=48,h=46,on=0)=>R(x,y+4,w,h,on?'#8f6d00':'#6b6f73','none',8)+R(x,y,w,h-2,on?'#f0c63c':'#f4f4f4','#444',8,2.5)+t(x+w/2,y+h/2+7,n,h*.46,'#111'),
+boton:(x,y,n,w=120,c='#1b7a3c',h=40)=>R(x,y,w,h,c,'#0005',7,2.5)+t(x+w/2,y+h/2+7,n,20),
+cursor:(x,y,s=1)=>G(x,y,s,'<path d="M0 0V30L8 23L13 35L19 32L14 21H24z" fill="#fff" stroke="#111" stroke-width="2.5" stroke-linejoin="round"/>'),
+carpeta:(x,y,s=1,n='',c='#e0b13c')=>G(x,y,s,`<path d="M0 10Q0 4 6 4H28L36 12H78Q84 12 84 18V60Q84 66 78 66H6Q0 66 0 60z" fill="${c}" stroke="#6d5205" stroke-width="3" stroke-linejoin="round"/>`+L('M2 24H82','#6d5205',2)+(n?t(42,52,n,20,'#111'):'')),
+archivo:(x,y,s=1,n='',c=AZ)=>G(x,y,s,`<path d="M0 6Q0 0 6 0H38L56 18V70Q56 76 50 76H6Q0 76 0 70z" fill="#fff" stroke="#444" stroke-width="3" stroke-linejoin="round"/><path d="M38 0V18H56z" fill="#c3c7cb" stroke="#444" stroke-width="2.5" stroke-linejoin="round"/>`+L('M10 30H46M10 40H40','#9a9a9a',4)+(n?R(-6,48,68,20,c,'#fff',4,2)+t(28,63,n,14):'')),
+nube:(x,y,s=1,n='GitHub')=>G(x,y,s,`<path d="M34 84Q4 84 4 60Q4 38 28 36Q34 8 66 8Q94 8 102 32Q132 30 136 56Q138 84 108 84z" fill="var(--soft)" stroke="${GRIS}" stroke-width="4" stroke-linejoin="round"/>`+(n?T(70,66,n,24,C,'middle',600):'')),
+// commit: punto de una rama. rama(d, color) es la línea
+commit:(x,y,c=AZ,r=13,n='')=>O(x,y,r,c,'#fff',3)+(n?t(x,y+6,n,16):''),
+rama:(d,c=AZ,e='')=>L(d,c,7,e),
+// control tipo Xbox: on es {botón: color}. Botones: A B X Y LB RB LT RT start back arriba abajo izq der L R
+control:(x,y,s=1,on={})=>{const f=(k,d)=>on[k]||d,cr=(k,X,Y)=>R(X,Y,18,18,f(k,'#55575a'),'#111',3,1.5);return G(x,y,s,['LT','RT'].map((k,i)=>R(i?150:42,-30,48,24,f(k,'#55575a'),'#8c8c8c',8,2.5)).join('')+['LB','RB'].map((k,i)=>R(i?142:34,-10,64,30,f(k,'#55575a'),'#8c8c8c',8,2.5)+t(i?174:66,8,k,16)).join('')+`<path d="M58 14H182Q214 14 224 52L238 118Q242 150 220 152Q204 152 190 128L180 112H60L50 128Q36 152 20 152Q-2 150 2 118L16 52Q26 14 58 14z" fill="#26282b" stroke="#8c8c8c" stroke-width="4" stroke-linejoin="round"/>`+
+ O(58,54,19,'#111','#777')+O(58,54,12,f('L','#55575a'),'#999')+O(150,92,19,'#111','#777')+O(150,92,12,f('R','#55575a'),'#999')+cr('arriba',79,65)+cr('abajo',79,101)+cr('izq',61,83)+cr('der',97,83)+R(79,83,18,18,'#55575a')+[['Y',182,34],['X',163,53],['B',201,53],['A',182,72]].map(([k,X,Y])=>O(X,Y,11,f(k,'#111'),'#ddd',2)+t(X,Y+5.5,k,15,on[k]&&/^#f/.test(on[k])?'#111':'#fff')).join('')+O(104,50,6,f('back','#777'),'#ddd',1.5)+O(136,50,6,f('start','#777'),'#ddd',1.5))},
+// gráfica de w x h: d en coordenadas de la gráfica con el origen arriba a la izquierda; o es la altura del objetivo
+grafica:(x,y,w,h,d,o=0,c='var(--blue)')=>G(x,y,1,L(`M0 0V${h}H${w}`,C,3.5)+(o?L(`M0 ${o}H${w}`,'var(--mut)',3,'stroke-dasharray="3 9"'):'')+`<path d="${d}" fill="none" stroke="${c}" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>`),
+// robot de lado; bl=1 lo sube a bloques, con las llantas en el aire
+carro:(x,y,s=1,bl=0,n='2283')=>G(x,y,s,(bl?R(62,44,20,42,'#8a5a2b','#4a2f14',2,2.5)+R(118,44,20,42,'#8a5a2b','#4a2f14',2,2.5):'')+R(10,14,180,32,ROJO,'#7d150d',8,3)+t(100,37,n,20)+R(40,-22,120,36,'none',GRIS,4,5)+[36,164].map(X=>`<g${bl?' class="gira"':''}>${O(X,48,20,'#333','#111',3)}${L(`M${X-12} 48H${X+12}M${X} 36V60`,'#999',3.5)}</g>`).join('')+L(bl?'M0 87H200':'M0 70H200',C,4)),
+memoria:(x,y,s=1)=>G(x,y,s,R(56,8,30,26,'#c7c7c7','#444',2,2.5)+R(64,14,6,5,'#444')+R(64,23,6,5,'#444')+R(0,0,60,42,ROJO,'#7d150d',6,3)+t(29,28,'USB',18)),
 G,O,t,NEG,GRIS,NAR,ROJO,CU,AM,VE,AZ};
 WIKI.P=P;
 // Un dibujo por paso. En GitHub salen juntos en una imagen; en el sitio cada uno va a su paso: la lista que sigue a la imagen, o los ### si no hay lista.
 // pasos(nombre, [función,...], marca): cada función dibuja en 300 x 190. marca: 'n' número, 'si' palomita, 'no' tache, '' nada.
 // En el celular el dibujo va chico junto al texto: letras de 26 o más, o pon grande=1 para que ocupe todo el ancho.
-WIKI.pasos=(n,fs,m='n',grande=0)=>{const g=12,f=Math.ceil(fs.length/2),mk=i=>m=='n'?O(22,22,16,'var(--hero)')+T(22,28.5,i+1,19,'var(--heroink)','middle',600):m=='si'?P.bien(24,24):m=='no'?P.mal(24,24):'';
-WIKI.FIG[n]=[`-8 -8 628 ${f*202+4}`,()=>R(-8,-8,628,f*202+4,'var(--soft)','none',12)+fs.map((d,i)=>`<svg x="${i%2*(300+g)}" y="${(i>>1)*202}" width="300" height="190" viewBox="0 0 300 190">${R(1,1,298,188,'var(--bg)','var(--line)',10,2)}${d()}${mk(i)}</svg>`).join('')];
+// alto cambia los 190 de alto, por ejemplo 100 para una tira arriba de un comando.
+WIKI.pasos=(n,fs,m='n',grande=0,alto=190)=>{const g=12,q=alto+12,f=Math.ceil(fs.length/2),mk=i=>m=='n'?O(22,22,16,'var(--hero)')+T(22,28.5,i+1,19,'var(--heroink)','middle',600):m=='si'?P.bien(24,24):m=='no'?P.mal(24,24):'';
+WIKI.FIG[n]=[`-8 -8 628 ${f*q+4}`,()=>R(-8,-8,628,f*q+4,'var(--soft)','none',12)+fs.map((d,i)=>`<svg x="${i%2*(300+g)}" y="${(i>>1)*q}" width="300" height="${alto}" viewBox="0 0 300 ${alto}">${R(1,1,298,alto-2,'var(--bg)','var(--line)',10,2)}${d()}${mk(i)}</svg>`).join('')];
 const v=document.querySelector(`svg[data-fig="${n}"]`);if(!v)return;const fig=v.closest('figure'),l=fig.nextElementSibling;if(!l?.matches('ol,ul,.g')||l.children.length!=fs.length)return;const h=[...l.children];
-if(l.matches('ul'))l.classList.add('dibujos');h.forEach((x,i)=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 300 190');s.setAttribute('aria-hidden','true');s.setAttribute('class',grande?'paso grande':'paso');s.innerHTML=fs[i]()+(m=='si'||m=='no'?mk(i):'');x.prepend(s)});fig.remove()};
+if(l.matches('ul'))l.classList.add('dibujos');h.forEach((x,i)=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 300 '+alto);s.setAttribute('aria-hidden','true');s.setAttribute('class',grande?'paso grande':'paso');s.innerHTML=fs[i]()+(m=='si'||m=='no'?mk(i):'');x.prepend(s)});fig.remove()};
 }
