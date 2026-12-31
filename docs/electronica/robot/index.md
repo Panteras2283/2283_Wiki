@@ -42,7 +42,7 @@ Los IDs y nombres salen del [código de Laguna](https://github.com/Panteras2283/
 
 ![Propuesta 2027: Systemcore en lugar del roboRIO, mecanismos repartidos en los puertos S1, S3 y S4, PDH en S0, swerve en la CANivore, cámaras directo al radio y LEDs desde Smart I/O](img/robot2027-es.png)
 
-Es una propuesta. Sigue a [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), que todavía es un borrador y pone todos los mecanismos en S1. Aquí los repartimos por función. Nadie la ha armado.
+Es una propuesta. Sigue a [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), que todavía es un borrador y ya usa estos puertos. Nadie la ha armado.
 
 <!-- vista: robot -->
 
