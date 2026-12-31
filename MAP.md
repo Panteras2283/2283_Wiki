@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 145 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 146 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -115,7 +115,7 @@
 
 ### [Electronics](docs/electronica/index.en.md)
 
-`docs/electronica/index.en.md` · 42 lines, 1 tables, 0 code blocks
+`docs/electronica/index.en.md` · 48 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -135,7 +135,7 @@
 
 ### [Multimeter: what to measure and what to expect](docs/electronica/multimetro/index.en.md)
 
-`docs/electronica/multimetro/index.en.md` · 106 lines, 2 tables, 0 code blocks
+`docs/electronica/multimetro/index.en.md` · 108 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -143,6 +143,26 @@
 | The leads | Black in COM, red in VΩ | `#black-in-com-red-in-v` |
 | Measure | Pick what you measure and type what it read | `#pick-what-you-measure-and-type-what-it-read` |
 | It can’t | What the multimeter doesn’t tell you | `#what-the-multimeter-doesnt-tell-you` |
+| Next | Keep going | `#keep-going` |
+
+### [Measure voltage: is the battery full?](docs/electronica/voltaje/index.en.md)
+
+`docs/electronica/voltaje/index.en.md` · 43 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Steps | Now you do it | `#now-you-do-it` |
+| What it says | What the number means | `#what-the-number-means` |
+| Next | Keep going | `#keep-going` |
+
+### [Measure resistance: is this wire broken?](docs/electronica/resistencia/index.en.md)
+
+`docs/electronica/resistencia/index.en.md` · 47 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Steps | Now you do it | `#now-you-do-it` |
+| What it says | What the number means | `#what-the-number-means` |
 | Next | Keep going | `#keep-going` |
 
 ### [Battery: why the robot gets weak](docs/electronica/bateria/index.en.md)
@@ -280,9 +300,11 @@
 | `pelar` | cables |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
+| `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
 | `roscas` | tornillos |
 | `senal` | can |
 | `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |
+| `voltaje` | electronica/voltaje |
 | `wire` | systemcore |

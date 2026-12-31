@@ -8,6 +8,8 @@ Five measurements find almost any electrical fault on the robot. Here is how to 
 
 Yours may have the symbols in another order. Look for the same three.
 
+**First time?** Watch the animated tutorials: [measure voltage](../voltaje/index.md) and [measure resistance](../resistencia/index.md).
+
 <!-- menu: The dial -->
 
 ## Three positions are enough

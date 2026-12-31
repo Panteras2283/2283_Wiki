@@ -4,6 +4,8 @@ const $=i=>document.getElementById(i),H=document.documentElement,save=(k,v)=>{tr
 $('tema').onclick=()=>{const d=H.dataset.theme||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light');H.dataset.theme=d=='dark'?'light':'dark';save('tema',H.dataset.theme)};
 const q=$('quieto'),lab=()=>q.textContent=H.classList.contains('quieto')?q.dataset.on:q.dataset.off;
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)q.hidden=true;lab();q.onclick=()=>{save('quieto',H.classList.toggle('quieto')?'1':'');lab()};
+// en el celular, la página actual queda a la vista en la barra de la sección
+{const a=document.querySelector('.hermanas [aria-current]');if(a)a.parentNode.scrollLeft+=a.getBoundingClientRect().left-a.parentNode.getBoundingClientRect().left-60}
 // las animaciones solo corren cuando se ven
 const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('visible',e.isIntersecting)));
 document.querySelectorAll('[data-vivo]').forEach(e=>io.observe(e));

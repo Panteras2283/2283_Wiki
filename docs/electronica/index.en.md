@@ -12,6 +12,10 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 ## Where do I start
 
+### I have never used a multimeter
+
+[Measure voltage](voltaje/index.md) and [measure resistance](resistencia/index.md), two animated tutorials of six steps.
+
 ### I have never soldered
 
 [Multimeter](multimetro/index.md), [Connectors](conectores/index.md) and then [Wiring](../cables/index.md). That is enough to make a cable that doesn’t fail.
@@ -32,6 +36,8 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 |---|---|
 | Basics | Volts, amps, ohms and how not to get hurt |
 | [Multimeter](multimetro/index.md) | Five measurements and the number to expect. Type your reading and it tells you what is next. Interactive |
+| [Measure voltage](voltaje/index.md) | Animated tutorial: is the battery full? |
+| [Measure resistance](resistencia/index.md) | Animated tutorial: is this wire broken? |
 | [Connectors](conectores/index.md) | Crimping, lugs and soldering |
 | [Battery](bateria/index.md) | Measure it, charge it and avoid brownouts. Interactive |
 | Distribution | Which breaker goes on each motor and how long it holds. Interactive |

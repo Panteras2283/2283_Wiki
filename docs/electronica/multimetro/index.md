@@ -8,6 +8,8 @@ Con cinco mediciones encuentras casi cualquier falla eléctrica del robot. Aquí
 
 El tuyo puede tener los símbolos en otro orden. Busca los mismos tres.
 
+**¿Primera vez?** Mira los tutoriales animados: [mide voltaje](../voltaje/index.md) y [mide resistencia](../resistencia/index.md).
+
 <!-- menu: La perilla -->
 
 ## Tres posiciones bastan

@@ -12,6 +12,10 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 ## Por dónde empiezo
 
+### Nunca he usado un multímetro
+
+[Mide voltaje](voltaje/index.md) y [mide resistencia](resistencia/index.md), dos tutoriales animados de seis pasos.
+
 ### Nunca he soldado
 
 [Multímetro](multimetro/index.md), [Conectores](conectores/index.md) y luego [Cables](../cables/index.md). Con eso ya puedes hacer un cable que no falla.
@@ -32,6 +36,8 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 |---|---|
 | Lo básico | Volts, amperes, ohms y cómo no lastimarte |
 | [Multímetro](multimetro/index.md) | Cinco mediciones y qué número esperar. Escribes lo que marcó y te dice qué sigue. Interactiva |
+| [Medir voltaje](voltaje/index.md) | Tutorial animado: ¿está llena la batería? |
+| [Medir resistencia](resistencia/index.md) | Tutorial animado: ¿está roto este cable? |
 | [Conectores](conectores/index.md) | Ponchar, poner terminales y soldar |
 | [Batería](bateria/index.md) | Medirla, cargarla y evitar brownouts. Interactiva |
 | Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
