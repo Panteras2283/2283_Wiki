@@ -22,7 +22,7 @@
 
 ### [Wiki de Panteras 2283](docs/index.md)
 
-`docs/index.md` · 27 líneas, 0 tablas, 0 bloques de código
+`docs/index.md` · 28 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 143 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 152 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -144,6 +144,139 @@
 | Fallas | Qué puede estar pasando | `#que-puede-estar-pasando` |
 | Seguridad | Si gotea o está rota | `#si-gotea-o-esta-rota` |
 | Lista | Lista rápida | `#lista-rapida` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Electrónica](docs/electronica/index.md)
+
+`docs/electronica/index.md` · 50 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Por dónde | Por dónde empiezo | `#por-donde-empiezo` |
+| Guías | Qué trae cada guía | `#que-trae-cada-guia` |
+
+### [Lo básico: volts, amperes y ohms](docs/electronica/basico/index.md)
+
+`docs/electronica/basico/index.md` · 93 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Palabras | Tres palabras y una cuenta | `#tres-palabras-y-una-cuenta` |
+| El camino | Por dónde pasa la corriente | `#por-donde-pasa-la-corriente` |
+| Dos cables | Dos tipos de cable | `#dos-tipos-de-cable` |
+| Corto | Qué es un corto | `#que-es-un-corto` |
+| Cuídate | Cómo no lastimarte | `#como-no-lastimarte` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Diagnóstico: algo falló, ¿qué reviso?](docs/electronica/diagnostico/index.md)
+
+`docs/electronica/diagnostico/index.md` · 91 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué le pasa | ¿Qué le pasa al robot? | `#que-le-pasa-al-robot` |
+| Luces | En la distribución, apagado es bueno | `#en-la-distribucion-apagado-es-bueno` |
+| Después | Cuando ya lo arreglaste | `#cuando-ya-lo-arreglaste` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Multímetro: qué mides y qué número esperar](docs/electronica/multimetro/index.md)
+
+`docs/electronica/multimetro/index.md` · 108 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La perilla | Tres posiciones bastan | `#tres-posiciones-bastan` |
+| Los cables | El negro en COM, el rojo en VΩ | `#el-negro-en-com-el-rojo-en-v` |
+| Mide | Escoge qué mides y escribe lo que marcó | `#escoge-que-mides-y-escribe-lo-que-marco` |
+| No puede | Lo que el multímetro no te dice | `#lo-que-el-multimetro-no-te-dice` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Mide voltaje: ¿está llena la batería?](docs/electronica/voltaje/index.md)
+
+`docs/electronica/voltaje/index.md` · 43 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Pasos | Hazlo tú | `#hazlo-tu` |
+| Qué dice | Qué quiere decir el número | `#que-quiere-decir-el-numero` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Mide resistencia: ¿está roto este cable?](docs/electronica/resistencia/index.md)
+
+`docs/electronica/resistencia/index.md` · 47 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Pasos | Hazlo tú | `#hazlo-tu` |
+| Qué dice | Qué quiere decir el número | `#que-quiere-decir-el-numero` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Brownout: por qué el robot pierde fuerza](docs/electronica/brownout/index.md)
+
+`docs/electronica/brownout/index.md` · 117 líneas, 1 tablas, 1 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La idea | Casi todo se pierde dentro de la batería | `#casi-todo-se-pierde-dentro-de-la-bateria` |
+| Muévele | Muévele y mira cuánto queda | `#muevele-y-mira-cuanto-queda` |
+| Dos corrientes | El motor y la batería no ven la misma corriente | `#el-motor-y-la-bateria-no-ven-la-misma-corriente` |
+| La batería | Primero descarta la batería | `#primero-descarta-la-bateria` |
+| En el pit | El robot da tirones: revisa en este orden | `#el-robot-da-tirones-revisa-en-este-orden` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Conectores: ponchar, soldar y probar](docs/electronica/conectores/index.md)
+
+`docs/electronica/conectores/index.md` · 126 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál va | Qué conector va en cada lugar | `#que-conector-va-en-cada-lugar` |
+| Ponchar | Haz un Powerpole paso a paso | `#haz-un-powerpole-paso-a-paso` |
+| Systemcore | Para Systemcore, compra los cables hechos | `#para-systemcore-compra-los-cables-hechos` |
+| Soldar | Suelda solo placas y sensores | `#suelda-solo-placas-y-sensores` |
+| Probar | Prueba tu ponchado antes de confiar en él | `#prueba-tu-ponchado-antes-de-confiar-en-el` |
+| Sí y no | Lo que hace la diferencia | `#lo-que-hace-la-diferencia` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Motores: cuál es, cómo se conecta y cuánto aguanta](docs/electronica/motores/index.md)
+
+`docs/electronica/motores/index.md` · 103 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál es | Cuál motor es cuál | `#cual-motor-es-cual` |
+| Kraken | Conecta un Kraken | `#conecta-un-kraken` |
+| SPARK | Conecta un SPARK MAX | `#conecta-un-spark-max` |
+| Límites | Los límites que trae Hurakán | `#los-limites-que-trae-hurakan` |
+| 2027 | Qué cambia en 2027 | `#que-cambia-en-2027` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Sensores y LEDs: cuál usar y cuál ya no sirve](docs/electronica/sensores/index.md)
+
+`docs/electronica/sensores/index.md` · 123 líneas, 3 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál uso | Qué quieres saber | `#que-quieres-saber` |
+| 3.3 V | Funciona con 3.3 V | `#funciona-con-33-v` |
+| Conéctalo | Conecta un limit switch | `#conecta-un-limit-switch` |
+| Letras | Qué quieren decir NPN, PNP, NO y NC | `#que-quieren-decir-npn-pnp-no-y-nc` |
+| LEDs | LEDs: los datos de un lado, la energía de otro | `#leds-los-datos-de-un-lado-la-energia-de-otro` |
+| Sí y no | Antes de comprar o montar | `#antes-de-comprar-o-montar` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Radio y cámaras: que no se apaguen en el partido](docs/electronica/radio/index.md)
+
+`docs/electronica/radio/index.md` · 114 líneas, 3 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál es | Cuál radio tienes | `#cual-radio-tienes` |
+| Energía | Dale energía directa | `#dale-energia-directa` |
+| Puertos | Qué va en cada puerto | `#que-va-en-cada-puerto` |
+| Cámaras | Cuánto pide cada aparato | `#cuanto-pide-cada-aparato` |
+| Se reinicia | El radio se reinicia: revisa en este orden | `#el-radio-se-reinicia-revisa-en-este-orden` |
+| Sí y no | Para que aguante | `#para-que-aguante` |
 | Sigue | Para seguir | `#para-seguir` |
 
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
@@ -226,16 +359,20 @@
 
 | Nombre | Se usa en |
 |---|---|
+| `agua` | electronica/basico |
 | `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
+| `barrera` | electronica/sensores |
 | `borne` | baterias |
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
 | `cadena` | cables |
+| `caida` | electronica/brownout |
 | `calibres` | cables |
 | `camino` | primer-dia |
+| `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
 | `cero` | pits |
 | `ciclo` | baterias |
@@ -248,14 +385,22 @@
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
+| `kraken` | electronica/motores |
 | `largo` | tornillos |
 | `levanta` | baterias |
+| `mapa` | electronica |
 | `medida` | tornillos |
+| `medirvolts` | electronica/voltaje |
+| `metro` | electronica/multimetro |
 | `pelar` | cables |
+| `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
+| `radio` | electronica/radio |
+| `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
 | `roscas` | tornillos |
 | `senal` | can |
+| `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |
 | `voltaje` | baterias |
 | `vuelta` | pits |

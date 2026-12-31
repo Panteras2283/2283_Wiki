@@ -7,6 +7,9 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- vista: lista --> vuelve la lista siguiente una lista para palomear
   <!-- vista: leds -->   dibuja la lista o tabla siguiente con otro diseño
   <!-- vista: peligro --> pone en rojo la cita siguiente: mueve el robot o borra trabajo
+  <!-- vista: bateria --> calculadora de voltaje con los números de la tabla siguiente
+  <!-- vista: multimetro --> pregunta lo que marcó el multímetro y contesta con la tabla siguiente
+  <!-- vista: diagnostico --> hace las preguntas de la tabla siguiente, una a la vez
   <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
 Un bloque de código con su nombre en negritas arriba (ver PESTANAS) se junta con el
 siguiente, y el sitio muestra solo el que escoge quien lee.
@@ -21,7 +24,9 @@ FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino",
         "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar",
         "cualrepo", "robot", "flujogit",
         "voltaje", "ciclo", "levanta", "borne",
-        "vuelta", "equipo", "cero", "decide"}
+        "vuelta", "equipo", "cero", "decide",
+        "caida", "mapa", "metro", "canal", "ponchado", "soldadura", "medirvolts", "resistencia",
+        "agua", "kraken", "barrera", "radio"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
 # nombre en negritas -> (grupo, opción); el mismo comando para dos sistemas o dos controladores

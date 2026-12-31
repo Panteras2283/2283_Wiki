@@ -69,7 +69,7 @@ Cable 18 AWG a PWR/BRIDGE, rojo a + y negro a −. La entrada está protegida co
 
 ### Energía del radio
 
-En un [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), usa 12 V en el conector verde, PoE pasivo en el puerto RIO, o ambos con la misma fuente y voltaje. Un [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) entrega 18 V, así que **nunca lo combines con la entrada de 12 V**.
+En un [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), usa 12 V en el conector verde, PoE pasivo en el puerto RIO, o ambos con la misma fuente y voltaje. Un [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) entrega 18 V, así que **nunca lo combines con la entrada de 12 V**. En 2026, REV dice que solo es legal con el radio anterior, el OM5P. Con un VH-109 V1 hay un cuidado más: está en [Radio y cámaras](../electronica/radio/index.md).
 
 ### Luz de señal del robot
 
@@ -162,7 +162,7 @@ Sube el robot a bloques la primera vez que lo habilites. Que alguien tenga la ma
 
 ### Cómo configurar el radio
 
-Conecta Systemcore al puerto marcado RIO. En la [página de configuración del VH-109](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), activa **Enable SystemCore Mode** para que `robot.local` tenga la dirección correcta.
+Conecta Systemcore al puerto marcado RIO. Si tu VH-109 es V1 y usa el conector verde, conéctalo a AUX2 con su PoE apagado. En la [página de configuración del VH-109](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), activa **Enable SystemCore Mode** para que `robot.local` tenga la dirección correcta.
 
 <!-- menu: Apps -->
 
@@ -332,7 +332,7 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 
 - [Systemcore en AndyMark](https://andymark.com/products/limelight-systemcore): Página del producto
 - [REV Power Distribution Hub](https://www.revrobotics.com/rev-11-1850/): [Documentación del PDH](https://docs.revrobotics.com/ion-control/pdh/overview)
-- [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/): PoE de 18 V para el VH-109
+- [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/): PoE de 18 V. En 2026, REV lo indica solo para el OM5P
 - [REV Servo Hub](https://www.revrobotics.com/rev-11-1855/): Control de servos con alimentación
 - [Robot Radio V2](https://wcproducts.com/products/frc-radio-v2): Página del producto
 - [Notas de prueba de Systemcore](https://github.com/wpilibsuite/SystemcoreTesting): Versiones compatibles, fallas conocidas

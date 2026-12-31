@@ -22,7 +22,7 @@
 
 ### [Panteras 2283 wiki](docs/index.en.md)
 
-`docs/index.en.md` · 27 lines, 0 tables, 0 code blocks
+`docs/index.en.md` · 28 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 143 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 152 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -144,6 +144,139 @@
 | Problems | What might be going on | `#what-might-be-going-on` |
 | Safety | If it leaks or is broken | `#if-it-leaks-or-is-broken` |
 | Checklist | Quick checklist | `#quick-checklist` |
+| Next | Keep going | `#keep-going` |
+
+### [Electronics](docs/electronica/index.en.md)
+
+`docs/electronica/index.en.md` · 50 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Where to start | Where do I start | `#where-do-i-start` |
+| Guides | What each guide covers | `#what-each-guide-covers` |
+
+### [The basics: volts, amps and ohms](docs/electronica/basico/index.en.md)
+
+`docs/electronica/basico/index.en.md` · 93 lines, 0 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Words | Three words and one formula | `#three-words-and-one-formula` |
+| The path | Where the current goes | `#where-the-current-goes` |
+| Two wires | Two kinds of wire | `#two-kinds-of-wire` |
+| Short | What a short is | `#what-a-short-is` |
+| Stay safe | How not to get hurt | `#how-not-to-get-hurt` |
+| Next | Keep going | `#keep-going` |
+
+### [Diagnosis: something failed, what do I check?](docs/electronica/diagnostico/index.en.md)
+
+`docs/electronica/diagnostico/index.en.md` · 91 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| What’s wrong | What is the robot doing? | `#what-is-the-robot-doing` |
+| Lights | On the distribution, off is good | `#on-the-distribution-off-is-good` |
+| After | Once you fixed it | `#once-you-fixed-it` |
+| Next | Keep going | `#keep-going` |
+
+### [Multimeter: what to measure and what to expect](docs/electronica/multimetro/index.en.md)
+
+`docs/electronica/multimetro/index.en.md` · 108 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The dial | Three positions are enough | `#three-positions-are-enough` |
+| The leads | Black in COM, red in VΩ | `#black-in-com-red-in-v` |
+| Measure | Pick what you measure and type what it read | `#pick-what-you-measure-and-type-what-it-read` |
+| It can’t | What the multimeter doesn’t tell you | `#what-the-multimeter-doesnt-tell-you` |
+| Next | Keep going | `#keep-going` |
+
+### [Measure voltage: is the battery full?](docs/electronica/voltaje/index.en.md)
+
+`docs/electronica/voltaje/index.en.md` · 43 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Steps | Now you do it | `#now-you-do-it` |
+| What it says | What the number means | `#what-the-number-means` |
+| Next | Keep going | `#keep-going` |
+
+### [Measure resistance: is this wire broken?](docs/electronica/resistencia/index.en.md)
+
+`docs/electronica/resistencia/index.en.md` · 47 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Steps | Now you do it | `#now-you-do-it` |
+| What it says | What the number means | `#what-the-number-means` |
+| Next | Keep going | `#keep-going` |
+
+### [Brownout: why the robot gets weak](docs/electronica/brownout/index.en.md)
+
+`docs/electronica/brownout/index.en.md` · 117 lines, 1 tables, 1 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The idea | Most of it is lost inside the battery | `#most-of-it-is-lost-inside-the-battery` |
+| Try it | Move it and see what is left | `#move-it-and-see-what-is-left` |
+| Two currents | The motor and the battery don’t see the same current | `#the-motor-and-the-battery-dont-see-the-same-current` |
+| The battery | Rule out the battery first | `#rule-out-the-battery-first` |
+| In the pit | The robot is jerky: check in this order | `#the-robot-is-jerky-check-in-this-order` |
+| Next | Keep going | `#keep-going` |
+
+### [Connectors: crimp, solder and test](docs/electronica/conectores/index.en.md)
+
+`docs/electronica/conectores/index.en.md` · 126 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | Which connector goes where | `#which-connector-goes-where` |
+| Crimp | Make a Powerpole step by step | `#make-a-powerpole-step-by-step` |
+| Systemcore | For Systemcore, buy the cables ready made | `#for-systemcore-buy-the-cables-ready-made` |
+| Solder | Solder only boards and sensors | `#solder-only-boards-and-sensors` |
+| Test | Test your crimp before you trust it | `#test-your-crimp-before-you-trust-it` |
+| Do and don’t | What makes the difference | `#what-makes-the-difference` |
+| Next | Keep going | `#keep-going` |
+
+### [Motors: which one it is, how to wire it and what it can take](docs/electronica/motores/index.en.md)
+
+`docs/electronica/motores/index.en.md` · 103 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | Which motor is which | `#which-motor-is-which` |
+| Kraken | Wire a Kraken | `#wire-a-kraken` |
+| SPARK | Wire a SPARK MAX | `#wire-a-spark-max` |
+| Limits | The limits Hurakán has | `#the-limits-hurakan-has` |
+| 2027 | What changes in 2027 | `#what-changes-in-2027` |
+| Next | Keep going | `#keep-going` |
+
+### [Sensors and LEDs: which to use and which no longer work](docs/electronica/sensores/index.en.md)
+
+`docs/electronica/sensores/index.en.md` · 123 lines, 3 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | What do you want to know | `#what-do-you-want-to-know` |
+| 3.3 V | Does it work on 3.3 V | `#does-it-work-on-33-v` |
+| Wire it | Wire a limit switch | `#wire-a-limit-switch` |
+| Letters | What NPN, PNP, NO and NC mean | `#what-npn-pnp-no-and-nc-mean` |
+| LEDs | LEDs: data from one side, power from another | `#leds-data-from-one-side-power-from-another` |
+| Do and don’t | Before you buy or mount | `#before-you-buy-or-mount` |
+| Next | Keep going | `#keep-going` |
+
+### [Radio and cameras: keep them on during the match](docs/electronica/radio/index.en.md)
+
+`docs/electronica/radio/index.en.md` · 114 lines, 3 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | Which radio do you have | `#which-radio-do-you-have` |
+| Power | Give it direct power | `#give-it-direct-power` |
+| Ports | What goes in each port | `#what-goes-in-each-port` |
+| Cameras | What each device asks for | `#what-each-device-asks-for` |
+| It restarts | The radio restarts: check in this order | `#the-radio-restarts-check-in-this-order` |
+| Do and don’t | To make it last | `#to-make-it-last` |
 | Next | Keep going | `#keep-going` |
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
@@ -226,16 +359,20 @@
 
 | Name | Used in |
 |---|---|
+| `agua` | electronica/basico |
 | `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
+| `barrera` | electronica/sensores |
 | `borne` | baterias |
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
 | `cadena` | cables |
+| `caida` | electronica/brownout |
 | `calibres` | cables |
 | `camino` | primer-dia |
+| `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
 | `cero` | pits |
 | `ciclo` | baterias |
@@ -248,14 +385,22 @@
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
+| `kraken` | electronica/motores |
 | `largo` | tornillos |
 | `levanta` | baterias |
+| `mapa` | electronica |
 | `medida` | tornillos |
+| `medirvolts` | electronica/voltaje |
+| `metro` | electronica/multimetro |
 | `pelar` | cables |
+| `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
+| `radio` | electronica/radio |
+| `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
 | `roscas` | tornillos |
 | `senal` | can |
+| `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |
 | `voltaje` | baterias |
 | `vuelta` | pits |

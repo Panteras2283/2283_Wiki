@@ -15,6 +15,7 @@ Aquí guardamos lo que el equipo aprende, para que no se pierda cuando alguien s
 - [Mapas: dónde está cada cosa](mapas/index.md): qué repositorio abrir, qué motor es cada ID y qué página contesta tu pregunta.
 - [Lista de pits](pits/index.md): qué revisar entre partidos, quién lo hace y qué hacer si algo se rompe. Se palomea en el celular.
 - [CAN](can/index.md): cómo funciona, cómo cablearlo y cómo encontrar una falla.
+- [Electrónica](electronica/index.md): de la batería al último sensor, con piezas interactivas.
 - [Cables: ruta, sujeción y reparación](cables/index.md): cómo llevar los cables sin que se jalen ni se atoren, y cómo repararlos.
 - [Baterías: carga, prueba y cuidado](baterias/index.md): cómo tener siempre una lista, saber cuál es buena y cuándo retirarla.
 - [Tornillos: medidas, tipos y paso de rosca](tornillos/index.md): cómo leer una medida, qué broca usar y qué largo escoger.

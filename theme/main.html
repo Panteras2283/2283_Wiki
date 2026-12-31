@@ -34,6 +34,7 @@
   </div>
 </div>
 {% if home %}<div class="pantera" aria-hidden="true">{% include 'pantera.svg' %}</div>{% endif %}
+{% if page and page.parent %}<nav class="hermanas" aria-label="{{ page.parent.title }}">{% for p in page.parent.children %}<a href="{{ p.url|url }}"{% if p == page %} aria-current="page"{% endif %}>{{ p.title }}</a>{% endfor %}</nav>{% endif %}
 {% if page and page.meta.secciones and not home and page.meta.secciones|length > 1 %}
 {%- set partes = page.content.split('</header>', 1) %}
 <main id="contenido">
@@ -45,7 +46,7 @@
 <main id="contenido">{% if page %}{{ page.content }}{% else %}{% block content %}{% endblock %}{% endif %}</main>
 {% endif %}
 <footer>
-  <div>{% for n in nav %}{% if n.url is defined and n.url is not none %}<a href="{{ (n.url or './')|url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
+  <div>{% for n in nav %}{% set p = n.children[0] if n.children else n %}{% if p.url is defined and p.url is not none %}<a href="{{ (p.url or './')|url }}">{{ n.title }}</a>{% endif %}{% endfor %}</div>
   <div>{% if page and page.edit_url %}<a href="{{ page.edit_url }}">{{ 'Edit this page' if en else 'Editar esta página' }}</a>{% endif %}<a href="{{ config.repo_url }}">GitHub</a>
   <button type="button" id="quieto" data-on="{{ 'Play animations' if en else 'Activar animaciones' }}" data-off="{{ 'Pause animations' if en else 'Pausar animaciones' }}"></button></div>
   <p>{{ 'We count visits without cookies and without storing personal data, using' if en else 'Contamos las visitas sin cookies y sin guardar datos personales, con' }} <a href="https://www.goatcounter.com/help/privacy">GoatCounter</a>.</p>

@@ -135,6 +135,15 @@ En 2027 cada mecanismo tiene su propia carpeta. Adentro, `Real` habla con los mo
 | Revisar el robot entre partidos | [Lista de pits](../pits/index.md#antes-de-cada-partido) |
 | Saber qué hacer si algo se rompe | [Pits: algo se rompió](../pits/index.md#algo-se-rompio) |
 | Cargar o probar una batería | [Baterías](../baterias/index.md) |
+| Saber por qué el robot da tirones | [Brownout: el robot da tirones](../electronica/brownout/index.md#el-robot-da-tirones-revisa-en-este-orden) |
+| Encontrar una falla eléctrica | [Diagnóstico](../electronica/diagnostico/index.md) |
+| Entender volts, amperes y ohms | [Lo básico](../electronica/basico/index.md) |
+| Conectar un motor o ver su límite | [Motores](../electronica/motores/index.md) |
+| Escoger un sensor o poner LEDs | [Sensores y LEDs](../electronica/sensores/index.md) |
+| Alimentar el radio o una cámara | [Radio y cámaras](../electronica/radio/index.md) |
+| Medir voltaje o resistencia por primera vez | [Medir voltaje](../electronica/voltaje/index.md) y [Medir resistencia](../electronica/resistencia/index.md) |
+| Usar el multímetro | [Multímetro](../electronica/multimetro/index.md) |
+| Ponchar o soldar un cable | [Conectores](../electronica/conectores/index.md) |
 | Escoger un cable | [Cables: grosor](../cables/index.md#que-cable-va-en-cada-lugar) |
 | Arreglar un cable cortado | [Cables: reparar](../cables/index.md#repara-un-cable-danado) |
 | Escoger una broca | [Tornillos: brocas](../tornillos/index.md#que-broca-usar) |
