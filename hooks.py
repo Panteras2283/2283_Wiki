@@ -7,6 +7,8 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- vista: leds -->   dibuja la lista o tabla siguiente con otro diseño
   <!-- vista: peligro --> pone en rojo la cita siguiente: mueve el robot o borra trabajo
   <!-- vista: bateria --> calculadora de voltaje con los números de la tabla siguiente
+  <!-- vista: multimetro --> pregunta lo que marcó el multímetro y contesta con la tabla siguiente
+  <!-- vista: diagnostico --> hace las preguntas de la tabla siguiente, una a la vez
   <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
 Un bloque de código con su nombre en negritas arriba (ver PESTANAS) se junta con el
 siguiente, y el sitio muestra solo el que escoge quien lee.
@@ -18,7 +20,7 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment, NavigableString
 
 FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca",
-        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar", "cualrepo", "robot", "flujogit", "caida", "mapa"}
+        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar", "cualrepo", "robot", "flujogit", "caida", "mapa", "metro", "canal", "ponchado", "soldadura"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
 # nombre en negritas -> (grupo, opción); el mismo comando para dos sistemas o dos controladores
