@@ -52,7 +52,7 @@ _TEMAS = {
     "primerdia.js": "",
     "comandos.js": "",
     "mapas.js": "",
-    "ajuste.js": "",
+    "ajuste.js": "ajidea ajsi ajparo ajno ajvuelta ajclase ajboton ajdash ajvel ajpos ajhurakan ajreduccion ajgrafica ajguarda ajunidades",
     "codigo.js": "",
     "systemcore.js": "",
     "contribuir.js": "",
