@@ -49,7 +49,7 @@ _TEMAS = {
     "basico.js": "palabras lavuelta partes cortado doscables corto elbreaker quema cuidasi cuidano",
     "conectores.js": "cualva herramienta powerpole unepp sccables sueldaono soldar calorquema prueba aguanta confsi confno",
     "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
-    "primerdia.js": "",
+    "primerdia.js": "pdantes pdinstala pdcual pdorden pdsimula pdgira pdlinea pdotra pdenvia pdfallas pdsi pdno",
     "comandos.js": "",
     "mapas.js": "",
     "ajuste.js": "",

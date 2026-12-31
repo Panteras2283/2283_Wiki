@@ -142,3 +142,5 @@ ul.palomea{list-style:none;padding:0;margin:8px 0 0}.palomea li{margin:0;border-
 /* las barras van encima del texto: se tapa la orilla con su propio color, porque una máscara dejaría ver la página de atrás */
 :is(.secciones,.hermanas)[data-mas]::after{content:"";flex:none;position:sticky;right:calc(-1*var(--x));width:52px;margin-left:-52px;background:linear-gradient(90deg,transparent,var(--dev) 85%);pointer-events:none}.hermanas[data-mas]::after{background:linear-gradient(90deg,transparent,var(--soft) 85%)}
 @media print{[data-mas]{-webkit-mask-image:none;mask-image:none}}
+/* primer-dia: cinco pantallas con letreros van en tres columnas, para que se lean en laptop */
+@media(min-width:1000px){:is(#instala-las-herramientas,#install-the-tools,#si-algo-no-funciona,#if-something-doesnt-work) :is(.steps,.dibujos){grid-template-columns:repeat(3,1fr)}}
