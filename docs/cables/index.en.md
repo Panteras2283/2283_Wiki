@@ -8,13 +8,16 @@ How to run wires so nothing pulls on them, nothing snags them and you can fix th
 
 ## The pull never reaches the connector
 
-![Wrong: the wire goes straight to the connector, which takes every pull. Right: a zip tie takes the pull and there is slack before the connector](img/alivio-en.png)
+![Wrong: every pull reaches the connector. Right: a zip tie takes the pull and a loose curve is left](img/jalon-en.png)
 
-Secure the wire near the connector and leave a loose curve between the two. This is called strain relief.
+- **Wrong:** the wire goes straight in, and the connector comes out or breaks.
+- **Right:** hold the wire near the connector and leave a loose curve between the two. This is called strain relief.
 
 <!-- menu: Plan -->
 
 ## Plan the route before you cut
+
+![Six steps: put everything in place, move the mechanism, pick a path, measure with string, label and secure](img/planea-en.png)
 
 1. **Place everything first.** Mount controllers, motors and sensors before wiring.
 2. **Move every mechanism.** With the robot off, move it by hand from end to end. Mark where it passes.
@@ -27,9 +30,11 @@ Secure the wire near the connector and leave a loose curve between the two. This
 
 ## Which wire goes where
 
-![Six wires to scale, 4 to 22 AWG, with their use](img/calibres-en.png)
+![Six wires to scale, 4 to 22 AWG, and what each one connects](img/grosor-en.png)
 
 The copper is to scale. In AWG, a smaller number is a thicker wire.
+
+<!-- vista: detalle -->
 
 | Circuit | Minimum |
 |---|---|
@@ -44,7 +49,11 @@ These are the minimums in 2026 rules R609 and R622. For CAN, use 22 AWG, because
 
 ### Our battery uses 4 AWG
 
-We use 4 AWG silicone wire from the battery to the distribution, one step thicker than the minimum. It has worked very well for us.
+![4 AWG wire loses 0.16 V and 6 AWG 0.26 V, per meter at 200 A](img/cuatro-en.png)
+
+We use silicone wire, one step thicker than the minimum. It has worked very well for us.
+
+<!-- vista: detalle -->
 
 | | 6 AWG | 4 AWG |
 |---|---|---|
@@ -66,6 +75,8 @@ To make the change:
 
 ### Colors
 
+![Positive: red, yellow, white, brown or black with a stripe. Negative: black or blue](img/colores-en.png)
+
 Positive: red, yellow, white, brown or black with a stripe. Negative: black or blue. This is rule R624.
 
 > These are 2026 rules. Check the 2027 manual when it comes out on January 9.
@@ -74,9 +85,9 @@ Positive: red, yellow, white, brown or black with a stripe. Negative: black or b
 
 ## Wires on something that moves
 
-![Elevator: a cable chain forms a curve that travels with the carriage. Arm: the wire crosses right at the pivot](img/cadena-en.png)
-
 The wire should always bend in a wide curve, never at a point.
+
+![Elevator with cable chain, arm with the wire next to the pivot, and a radius of 10 times the wire’s thickness](img/mueve-en.png)
 
 ### Elevator
 
@@ -96,13 +107,15 @@ The curve’s radius should be at least 10 times the wire’s thickness. For a 4
 
 ## What to hold them with
 
-| What | Where it works |
-|---|---|
-| Zip ties | Almost everything. Cut the tail flush, because it leaves a sharp edge. |
-| Hook-and-loop straps | Wires you remove often. |
-| Braided sleeve | Several wires together, or where something may rub. |
-| Cable chain | Elevators and long straight movements. |
-| Rubber grommet | Holes in metal that a wire goes through. |
+![Zip tie, hook-and-loop strap, braided sleeve, cable chain and rubber grommet](img/sujetar-en.png)
+
+- **Zip ties:** almost everything. Cut the tail flush, because it leaves a sharp edge.
+- **Hook-and-loop straps:** wires you remove often.
+- **Braided sleeve:** several wires together, or where something may rub.
+- **Cable chain:** elevators and long straight movements.
+- **Rubber grommet:** holes in metal that a wire goes through.
+
+![Right: zip tie near the connector, separate bundle, SB50 secured and lights visible](img/sujetasi-en.png)
 
 <!-- vista: si -->
 
@@ -110,6 +123,8 @@ The curve’s radius should be at least 10 times the wire’s thickness. For a 4
 - Gather extra wire in a small bundle and tie it separately.
 - Use a zip tie or clip on connectors that can pop loose, like the battery’s SB50.
 - Keep the lights on the controllers visible.
+
+![Wrong: zip tie too tight, too many zip ties, and a wire tied to something that spins](img/sujetano-en.png)
 
 <!-- vista: no -->
 
@@ -121,9 +136,17 @@ The curve’s radius should be at least 10 times the wire’s thickness. For a 4
 
 ## Strip the right amount
 
-![Right: all the copper is inside. Too much: bare copper shows. Too little: the terminal clamps the plastic](img/pelar-en.png)
+How much to strip depends on the connector. The copper is to the same scale in all five.
 
-For the motor channels on the REV Power Distribution Hub, WPILib says about 12 mm. For CAN, 8 mm on the roboRIO and 9 mm on the Hub.
+![How much to strip: PDH motor channel 12 mm, PDH battery input 20 mm, Wago 221 11 mm, CAN on the roboRIO 8 mm and CAN on the PDH 9 mm](img/largos-en.png)
+
+PDH is REV’s Power Distribution Hub. In Wago’s bigger series, 221-6xx, it is 12 to 14 mm: it is printed on the side.
+
+![On a PDH motor channel. Good: all the copper inside. Too much: copper shows outside. Too little: it clamps the plastic](img/pelado-en.png)
+
+- **Good:** all the copper is inside the connector.
+- **Too much:** the copper outside can touch another wire.
+- **Too little:** the terminal clamps the plastic and makes no contact.
 
 **Tug every wire** after connecting it. If it comes out on the bench, it would have come out in a match. Also check that no loose copper strand is sticking out.
 
@@ -132,6 +155,8 @@ For the motor channels on the REV Power Distribution Hub, WPILib says about 12 m
 ## Repair a damaged wire
 
 > Turn the robot off and unplug the battery before touching any wire.
+
+![Find the sharp edge, cut out the damage, add a piece, join, tug and insulate, and secure both sides](img/repara-en.png)
 
 1. **Find out why it happened.** If you don’t remove what cut it, it will be cut again.
 2. **Cut out the damage.** Go back to clean, shiny copper on both sides.
@@ -142,36 +167,51 @@ For the motor channels on the REV Power Distribution Hub, WPILib says about 12 m
 
 ### In a hurry, between matches
 
-A lever connector is the fastest fix. Write it on the pit list and do the permanent repair at the end of the day.
+A lever connector is the fastest fix.
+
+![Power off and strip 11 mm, insert the wires with the levers up, close, tug and secure both sides](img/rapida-en.png)
+
+1. **Power off and strip.** 11 mm on each end, for the Wago 221.
+2. **Insert the wires.** Levers up, wire all the way in, levers down.
+3. **Tug, secure and write it down.** It goes on the pit list: do the permanent repair at the end of the day.
 
 ### If it is a CAN wire
 
-Keep the pair twisted and don’t swap yellow and green. The [CAN guide](../can/index.md) explains how to find the break.
+![Right: yellow to yellow and green to green, each in its own connector](img/cansi-en.png)
 
-**Don’t just twist and tape.** The joint loosens with vibration, heats up, and the tape peels off.
+<!-- vista: si -->
+
+- Join yellow to yellow and green to green, and keep the pair twisted. The [CAN guide](../can/index.md) explains how to find the break.
+
+![Wrong: yellow and green swapped. Wrong: wires twisted and taped](img/canno-en.png)
+
+<!-- vista: no -->
+
+- Don’t swap yellow and green.
+- Never join any wire by just twisting and taping it. It loosens with vibration, heats up, and the tape peels off.
 
 <!-- menu: Faults -->
 
 ## What the fault tells you
 
-| What you see | Look for |
-|---|---|
-| It fails only when the mechanism moves | A wire that stretches, or is broken inside the plastic right where it bends. |
-| It fails after a hit | A connector that is half in or not secured. |
-| The plastic is hot, brown or melted | A loose terminal or a wire that is too thin. Replace it, don’t reuse it. |
-| The breaker keeps tripping | A jammed mechanism, or copper touching metal. Don’t put in a bigger breaker. |
-| The whole robot shuts off | The thick wire connections: battery, main breaker and distribution. You shouldn’t be able to turn them by hand. |
+![Five faults: a wire that stretches, a connector half in, a burnt terminal, a bigger breaker and a loose thick wire](img/fallacable-en.png)
+
+- **It fails only when the mechanism moves:** a wire that stretches, or is broken inside the plastic right where it bends.
+- **It fails after a hit:** a connector that is half in or not secured.
+- **The plastic is hot, brown or melted:** a loose terminal or a wire that is too thin. Replace it, don’t reuse it.
+- **The breaker keeps tripping:** a jammed mechanism, or copper touching metal. Don’t put in a bigger breaker.
+- **The whole robot shuts off:** the thick wire connections: battery, main breaker and distribution. You shouldn’t be able to turn them by hand.
 
 <!-- menu: Checklist -->
 
 ## Before every match
 
-<!-- vista: si -->
+![Move the mechanism, tug the connectors, check that the battery cables don’t rotate and look for broken zip ties](img/antes-en.png)
 
-- Move each mechanism by hand, powered off, and watch the wires.
-- Gently tug the motor and CAN connectors.
-- Check that the battery cables don’t rotate.
-- Look for broken zip ties and hanging wires.
+- **Move** each mechanism by hand, powered off, and watch the wires.
+- **Tug** the motor and CAN connectors gently.
+- **Check** that the battery cables don’t rotate.
+- **Look** for broken zip ties and hanging wires.
 
 <!-- menu: Next -->
 
@@ -184,5 +224,6 @@ Keep the pair twisted and don’t swap yellow and green. The [CAN guide](../can/
 - [Bend radius](https://www.igus.com/info/energy-chains-select-bend-radius-cable-carrier-ca): how to choose a cable chain, from igus.
 - [Robot battery](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): wire, lugs and SB50, from WPILib.
 - [PDH wiring](https://docs.revrobotics.com/ion-control/pdh/gs/wiring): which wire fits each terminal, from REV.
+- [Wago 221](https://www.wago.com/us/wire-splicing-connectors/221): how to open and close each lever, from Wago.
 - [Wire table](https://hyperphysics.gsu.edu/hbase/Tables/wirega.html): the resistance of each size.
 - [2026 manual](https://firstfrc.blob.core.windows.net/frc2026/Manual/HTML/2026GameManual.htm): the full electrical rules, section 8.

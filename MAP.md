@@ -98,7 +98,7 @@
 
 ### [Wiring: routing, securing and repair](docs/cables/index.en.md)
 
-`docs/cables/index.en.md` · 188 lines, 4 tables, 0 code blocks
+`docs/cables/index.en.md` · 229 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -373,7 +373,6 @@
 | Name | Used in |
 |---|---|
 | `agua` | electronica/basico |
-| `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
 | `barrera` | electronica/sensores |
@@ -381,9 +380,8 @@
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
-| `cadena` | cables |
+| `cadena` | - |
 | `caida` | electronica/brownout |
-| `calibres` | cables |
 | `camino` | primer-dia |
 | `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
@@ -405,7 +403,6 @@
 | `medida` | tornillos |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
-| `pelar` | cables |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `radio` | electronica/radio |

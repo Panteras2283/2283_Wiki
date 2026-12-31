@@ -3,7 +3,7 @@
 // Medidas de fabricante cuando las hay; los dibujos son nuestros y no llevan logos.
 {
 const {R,T,L,F,C,tr}=WIKI,NEG='#1d1d1f',GRIS='#8c8c8c',NAR='#f26d23',ROJO='#cf2e22',CU='#d98b4a',AM='#e6ca3a',VE='#61a244',AZ='#3f7fe0';
-const G=(x,y,s,b,e='')=>`<g transform="translate(${x} ${y})${s==1?'':` scale(${s})`}" ${e}>${b}</g>`,O=(x,y,r,f,s='none',k=2)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${k}"/>`,
+const BUTT='style="stroke-linecap:butt"',G=(x,y,s,b,e='')=>`<g transform="translate(${x} ${y})${s==1?'':` scale(${s})`}" ${e}>${b}</g>`,O=(x,y,r,f,s='none',k=2)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${k}"/>`,
 t=(x,y,s,z,f='#fff',a='middle',w=600)=>T(x,y,s,z,f,a,w);
 const P={
 // MK ES17-12: 181 x 167 mm. Con la etiqueta de frente, negativo a la izquierda y positivo a la derecha
@@ -41,6 +41,27 @@ rsl:(x,y,s=1)=>G(x,y,s,R(4,26,28,12,'#333','#777',2,2)+`<path class="slow" d="M4
 // etiqueta de ID, con el color del programa que lo ve: azul Phoenix Tuner X, rojo REV Hardware Client
 id:(x,y,n,rev=0)=>R(x-19,y-14,38,28,'#fff',rev?ROJO:AZ,6,3.5)+T(x,y+6.5,n,18,'#111','middle',700),
 dud:(x,y)=>O(x,y,11,'#f0c63c','#000',1.5)+T(x,y+6,'?',17,'#000','middle',700),
+// taller: cable con su forro, cobre pelado, cincho, viga de aluminio, flecha y marcas de bien y mal
+cab:(d,c=ROJO,w=12)=>L(d,c==NEG?'#9a9a9a':'#0006',w+3,BUTT)+L(d,c,w,BUTT),
+cob:(d,w=7)=>`<path d="${d}" fill="none" stroke="#8a4d1c" stroke-width="${w+3}"/><path d="${d}" fill="none" stroke="${CU}" stroke-width="${w}"/>`,
+par:(x,y,w,h=9)=>{let a=`M${x} ${y-h}`,b=`M${x} ${y+h}`;const n=Math.max(2,Math.round(w/34)),q=w/n;for(let i=0;i<n;i++){const u=i%2?h:-h,X=x+q*i;a+=`C${X+q/2} ${y+u} ${X+q/2} ${y-u} ${X+q} ${y-u}`;b+=`C${X+q/2} ${y-u} ${X+q/2} ${y+u} ${X+q} ${y+u}`}return L(a,'#0006',8)+L(a,AM,5.5)+L(b,'#0006',8)+L(b,VE,5.5)},
+cincho:(x,y,h=26)=>R(x-4,y-h/2,8,h,'#111','#c9c9c9',2,1.5)+R(x-7,y-h/2-8,14,10,'#111','#c9c9c9',2,1.5),
+viga:(x,y,w,h=30)=>R(x,y,w,h,'#c3c7cb','#6b6f73',3,2.5)+Array.from({length:Math.floor((w-8)/26)},(_,i)=>O(x+17+26*i,y+h/2,4,'#7b8085')).join(''),
+fl:(d,x,y,r=0,c=AZ)=>L(d,c,6)+`<path d="M-2-11L14 0L-2 11z" fill="${c}" stroke="${c}" stroke-width="2" stroke-linejoin="round" transform="translate(${x} ${y})rotate(${r})"/>`,
+bien:(x,y)=>O(x,y,17,'#1b7a3c','#fff',3)+L(`M${x-8} ${y+1}l5.5 6l10-12`,'#fff',4.5),
+mal:(x,y)=>O(x,y,17,'#b3261e','#fff',3)+L(`M${x-6} ${y-6}l12 12m0-12l-12 12`,'#fff',4.5),
+ojo:(x,y,r=22)=>`<circle class="late" cx="${x}" cy="${y}" r="${r}" fill="none" stroke="var(--red)" stroke-width="5"/>`,
+// Wago 221: en línea (110 x 26) y de n cables por el mismo lado; a es 1 con la palanca arriba
+linea:(x,y,s=1,a=0,b=0)=>G(x,y,s,R(0,0,110,26,'#e4eaeecc','#6b6f73',5,2.5)+R(24,10,62,6,'#9aa0a5','#6b6f73',1,1)+(a?L('M34 4L22-24',NAR,9):R(8,1,32,9,NAR,'#8a3a0c',3,1.5))+(b?L('M76 4L88-24',NAR,9):R(70,1,32,9,NAR,'#8a3a0c',3,1.5))),
+wago:(x,y,n=3,s=1,ab=0)=>G(x,y,s,R(0,0,n*24+6,58,'#e4eaeecc','#6b6f73',5,2.5)+R(6,14,n*24-6,8,'#9aa0a5','#6b6f73',1,1)+Array.from({length:n},(_,i)=>R(6+24*i,ab?-26:18,18,ab?30:32,NAR,'#8a3a0c',3,1.5)).join('')),
+luz:(x,y,c,k='',r=9)=>O(x,y,r+3,'#222','#999',1.5)+`<g class="${k}">${O(x,y,r,c)}<circle cx="${x}" cy="${y}" r="${r+9}" fill="${c}" opacity=".28"/></g>`,
 G,O,t,NEG,GRIS,NAR,ROJO,CU,AM,VE,AZ};
 WIKI.P=P;
+// Un dibujo por paso. En GitHub salen juntos en una imagen; en el sitio cada uno va a su paso: la lista que sigue a la imagen, o los ### si no hay lista.
+// pasos(nombre, [función,...], marca): cada función dibuja en 300 x 190. marca: 'n' número, 'si' palomita, 'no' tache, '' nada.
+// En el celular el dibujo va chico junto al texto: letras de 26 o más, o pon grande=1 para que ocupe todo el ancho.
+WIKI.pasos=(n,fs,m='n',grande=0)=>{const g=12,f=Math.ceil(fs.length/2),mk=i=>m=='n'?O(22,22,16,'var(--hero)')+T(22,28.5,i+1,19,'var(--heroink)','middle',600):m=='si'?P.bien(24,24):m=='no'?P.mal(24,24):'';
+WIKI.FIG[n]=[`-8 -8 628 ${f*202+4}`,()=>R(-8,-8,628,f*202+4,'var(--soft)','none',12)+fs.map((d,i)=>`<g transform="translate(${i%2*(300+g)} ${(i>>1)*202})">${R(0,0,300,190,'var(--bg)','var(--line)',10,2)}${d()}${mk(i)}</g>`).join('')];
+const v=document.querySelector(`svg[data-fig="${n}"]`);if(!v)return;const fig=v.closest('figure'),l=fig.nextElementSibling;if(!l?.matches('ol,ul,.g')||l.children.length!=fs.length)return;const h=[...l.children];
+if(l.matches('ul'))l.classList.add('dibujos');h.forEach((x,i)=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 300 190');s.setAttribute('aria-hidden','true');s.setAttribute('class',grande?'paso grande':'paso');s.innerHTML=fs[i]()+(m=='si'||m=='no'?mk(i):'');x.prepend(s)});fig.remove()};
 }

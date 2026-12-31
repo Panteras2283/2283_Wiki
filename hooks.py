@@ -11,6 +11,7 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- vista: multimetro --> pregunta lo que marcó el multímetro y contesta con la tabla siguiente
   <!-- vista: diagnostico --> hace las preguntas de la tabla siguiente, una a la vez
   <!-- vista: robot -->    hace que el dibujo de arriba muestre la tabla siguiente al tocar cada pieza
+  <!-- vista: detalle --> guarda la tabla siguiente, que repite un dibujo, y la abre al tocar
   <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
 Un bloque de código con su nombre en negritas arriba (ver PESTANAS) se junta con el
 siguiente, y el sitio muestra solo el que escoge quien lee.
@@ -22,14 +23,17 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment, NavigableString
 
 FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca",
-        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar",
+        "medida", "roscas", "cabezas", "largo", "cadena",
         "cualrepo", "robot", "flujogit",
         "voltaje", "ciclo", "levanta", "borne",
         "vuelta", "equipo", "cero", "decide",
         "caida", "mapa", "metro", "canal", "ponchado", "soldadura", "medirvolts", "resistencia",
         "agua", "kraken", "barrera", "radio"}
 # dibujo -> archivo donde está; se carga solo en las páginas que lo usan, junto con piezas.js
-PIEZAS = {"robot2026": "robot.js", "robot2027": "robot.js"}
+PIEZAS = {n: f for f, ns in {
+    "robot.js": "robot2026 robot2027",
+    "cables.js": "jalon planea grosor cuatro colores mueve sujetar sujetasi sujetano largos pelado repara rapida cansi canno fallacable antes",
+}.items() for n in ns.split()}
 FIGS |= PIEZAS.keys()
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
@@ -55,7 +59,7 @@ def on_page_content(html, page, config, files):
             return None
         fig = new("figure", **{"data-name": name})
         if name in FIGS:
-            box = new("div", "scroll " + name)
+            box = new("div", "scroll " + name + (" dib" if name in PIEZAS else ""))
             box.append(new("svg", **{"data-fig": name, "role": "img", "aria-label": img.get("alt", "")}))
             ns = new("noscript"); ns.append(img.extract()); box.append(ns)
             fig.append(box)

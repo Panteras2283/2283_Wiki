@@ -98,7 +98,7 @@
 
 ### [Cables: ruta, sujeción y reparación](docs/cables/index.md)
 
-`docs/cables/index.md` · 188 líneas, 4 tablas, 0 bloques de código
+`docs/cables/index.md` · 229 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -373,7 +373,6 @@
 | Nombre | Se usa en |
 |---|---|
 | `agua` | electronica/basico |
-| `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
 | `barrera` | electronica/sensores |
@@ -381,9 +380,8 @@
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
-| `cadena` | cables |
+| `cadena` | - |
 | `caida` | electronica/brownout |
-| `calibres` | cables |
 | `camino` | primer-dia |
 | `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
@@ -405,7 +403,6 @@
 | `medida` | tornillos |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
-| `pelar` | cables |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `radio` | electronica/radio |
