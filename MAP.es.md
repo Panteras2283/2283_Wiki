@@ -22,7 +22,7 @@
 
 ### [Wiki de Panteras 2283](docs/index.md)
 
-`docs/index.md` · 25 líneas, 0 tablas, 0 bloques de código
+`docs/index.md` · 26 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 140 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 142 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -111,6 +111,30 @@
 | Reparar | Repara un cable dañado | `#repara-un-cable-danado` |
 | Fallas | Qué te dice la falla | `#que-te-dice-la-falla` |
 | Revisión | Antes de cada partido | `#antes-de-cada-partido` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Electrónica](docs/electronica/index.md)
+
+`docs/electronica/index.md` · 42 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Por dónde | Por dónde empiezo | `#por-donde-empiezo` |
+| Guías | Qué trae cada guía | `#que-trae-cada-guia` |
+
+### [Batería: por qué el robot pierde fuerza](docs/electronica/bateria/index.md)
+
+`docs/electronica/bateria/index.md` · 164 líneas, 2 tablas, 1 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La idea | Casi todo se pierde dentro de la batería | `#casi-todo-se-pierde-dentro-de-la-bateria` |
+| Muévele | Muévele y mira cuánto queda | `#muevele-y-mira-cuanto-queda` |
+| Dos corrientes | El motor y la batería no ven la misma corriente | `#el-motor-y-la-bateria-no-ven-la-misma-corriente` |
+| Mídela | Mide tu batería con el multímetro | `#mide-tu-bateria-con-el-multimetro` |
+| Cárgala | Cárgala y rótala | `#cargala-y-rotala` |
+| Cuidado | Pesa seis kilos y puede sacar chispas | `#pesa-seis-kilos-y-puede-sacar-chispas` |
+| En el pit | El robot da tirones: revisa en este orden | `#el-robot-da-tirones-revisa-en-este-orden` |
 | Sigue | Para seguir | `#para-seguir` |
 
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
@@ -200,6 +224,7 @@
 | `busca` | can |
 | `cabezas` | tornillos |
 | `cadena` | cables |
+| `caida` | electronica/bateria |
 | `calibres` | cables |
 | `camino` | primer-dia |
 | `carrera` | primer-dia |
@@ -211,6 +236,7 @@
 | `good` | can, systemcore |
 | `hurakan` | codigo |
 | `largo` | tornillos |
+| `mapa` | electronica |
 | `medida` | tornillos |
 | `pelar` | cables |
 | `posicion` | ajuste |

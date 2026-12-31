@@ -1,0 +1,42 @@
+# Electrónica
+
+[Read this page in English](https://panteras2283.github.io/2283_Wiki/en/electronica/)
+
+De la batería al último sensor. Toca una pieza del robot para abrir su guía.
+
+![Mapa de la sección: la batería alimenta la distribución, que alimenta motores, Systemcore y radio; abajo, las guías de taller y de pit](img/mapa-es.png)
+
+Con línea continua, las que ya puedes abrir. Con línea punteada, las que faltan por escribir. El punto amarillo marca las que tienen algo para mover.
+
+<!-- menu: Por dónde -->
+
+## Por dónde empiezo
+
+### Nunca he soldado
+
+Lo básico, Multímetro, Conectores y luego [Cables](../cables/index.md). Con eso ya puedes hacer un cable que no falla.
+
+### Voy a armar el tablero
+
+[Batería](bateria/index.md), Distribución, Tablero e inspección y [Systemcore](../systemcore/index.md).
+
+### Estoy en el pit y algo falló
+
+Si da tirones, [Batería](bateria/index.md). Si faltan motores, [CAN](../can/index.md). Si se apagó todo, [Cables](../cables/index.md).
+
+<!-- menu: Guías -->
+
+## Qué trae cada guía
+
+| Guía | Para qué |
+|---|---|
+| Lo básico | Volts, amperes, ohms y cómo no lastimarte |
+| Multímetro | Seis mediciones y qué número esperar. Escribes lo que marcó y te dice qué sigue. Interactiva |
+| Conectores | Ponchar, poner terminales y soldar |
+| [Batería](bateria/index.md) | Medirla, cargarla y evitar brownouts. Interactiva |
+| Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
+| Motores | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
+| Sensores y LEDs | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
+| Radio y cámaras | Con qué se alimenta cada uno y por qué se reinicia |
+| Diagnóstico | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |
+| Tablero e inspección | Dónde va cada cosa, primer encendido y lista para inspección. Interactiva |

@@ -21,6 +21,9 @@ nav:
   - Mapas: mapas/index.md
   - CAN: can/index.md
   - Cables: cables/index.md
+  - Electrónica:
+    - Mapa: electronica/index.md
+    - Batería: electronica/bateria/index.md
   - Tornillos: tornillos/index.md
   - Ajuste: ajuste/index.md
   - Systemcore: systemcore/index.md
@@ -36,7 +39,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Tornillos: Screws, Código: Code, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, Batería: Battery, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Tornillos: Screws, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables

@@ -22,7 +22,7 @@
 
 ### [Panteras 2283 wiki](docs/index.en.md)
 
-`docs/index.en.md` · 25 lines, 0 tables, 0 code blocks
+`docs/index.en.md` · 26 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 140 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 142 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -111,6 +111,30 @@
 | Repair | Repair a damaged wire | `#repair-a-damaged-wire` |
 | Faults | What the fault tells you | `#what-the-fault-tells-you` |
 | Checklist | Before every match | `#before-every-match` |
+| Next | Keep going | `#keep-going` |
+
+### [Electronics](docs/electronica/index.en.md)
+
+`docs/electronica/index.en.md` · 42 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Where to start | Where do I start | `#where-do-i-start` |
+| Guides | What each guide covers | `#what-each-guide-covers` |
+
+### [Battery: why the robot gets weak](docs/electronica/bateria/index.en.md)
+
+`docs/electronica/bateria/index.en.md` · 164 lines, 2 tables, 1 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The idea | Most of it is lost inside the battery | `#most-of-it-is-lost-inside-the-battery` |
+| Try it | Move it and see what is left | `#move-it-and-see-what-is-left` |
+| Two currents | The motor and the battery don’t see the same current | `#the-motor-and-the-battery-dont-see-the-same-current` |
+| Measure | Measure your battery with a multimeter | `#measure-your-battery-with-a-multimeter` |
+| Charge | Charge it and rotate it | `#charge-it-and-rotate-it` |
+| Care | It weighs 13 pounds and can spark | `#it-weighs-13-pounds-and-can-spark` |
+| In the pit | The robot is jerky: check in this order | `#the-robot-is-jerky-check-in-this-order` |
 | Next | Keep going | `#keep-going` |
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
@@ -200,6 +224,7 @@
 | `busca` | can |
 | `cabezas` | tornillos |
 | `cadena` | cables |
+| `caida` | electronica/bateria |
 | `calibres` | cables |
 | `camino` | primer-dia |
 | `carrera` | primer-dia |
@@ -211,6 +236,7 @@
 | `good` | can, systemcore |
 | `hurakan` | codigo |
 | `largo` | tornillos |
+| `mapa` | electronica |
 | `medida` | tornillos |
 | `pelar` | cables |
 | `posicion` | ajuste |
