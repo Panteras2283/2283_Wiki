@@ -142,6 +142,8 @@ Nothing reaches the team’s code until someone reviews and accepts it.
 
 ## What’s next
 
+- [Useful commands](../comandos/index.md): Git and WPILib from the terminal, to copy and paste.
+- [Maps](../mapas/index.md): which repository to open and where everything is.
 - [Competition robot code](../codigo/index.md): robots from other years, with links to each mechanism.
 - [Tune a mechanism](../ajuste/index.md): what kP, kV and the rest are, and how to find them.
 - [Set up Systemcore](../systemcore/index.md): the new 2027 controller and its version of WPILib.

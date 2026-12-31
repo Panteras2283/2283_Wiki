@@ -103,9 +103,9 @@ Lo que medimos en el simulador con `W` presionada dos segundos, contando lo que 
 
 Nada llega al código del equipo hasta que alguien lo revisa y lo acepta.
 
-1. **Crea una rama.** Haz clic en `main`, abajo a la izquierda, elige **Create new branch** y ponle `practica-tu-usuario`.
+1. **Crea una rama.** Haz clic en `main`, abajo a la izquierda, elige **Create new branch** y ponle `practice-tu-usuario`.
 2. **Elige qué guardar.** Abre **Source Control**, el ícono de ramas a la izquierda. Revisa las líneas en rojo y verde y haz clic en **+** solo en `RobotContainer.java`.
-3. **Guárdalo con un mensaje.** Escribe qué hiciste y por qué, por ejemplo “Modo lento para practicar”, y haz clic en **Commit**.
+3. **Guárdalo con un mensaje.** Escribe qué hiciste y por qué, por ejemplo “Slow mode for practice”, y haz clic en **Commit**.
 4. **Súbelo.** Haz clic en **Publish Branch** e inicia sesión en GitHub en el navegador si te lo pide.
 5. **Abre un pull request.** En tu copia en GitHub, haz clic en **Compare & pull request**. Abre el menú junto al botón verde y elige **Create draft pull request**.
 6. **Pide que lo revisen.** Manda el enlace a alguien de programación. Como es práctica, lo va a comentar y cerrar sin unirlo.
@@ -142,6 +142,8 @@ Nada llega al código del equipo hasta que alguien lo revisa y lo acepta.
 
 ## Qué sigue
 
+- [Comandos útiles](../comandos/index.md): Git y WPILib desde la terminal, para copiar y pegar.
+- [Mapas](../mapas/index.md): qué repositorio abrir y dónde está cada cosa.
 - [Código de competencia](../codigo/index.md): los robots de otros años, con enlaces a cada mecanismo.
 - [Ajusta un mecanismo](../ajuste/index.md): qué son kP, kV y las demás, y cómo encontrarlas.
 - [Configurar Systemcore](../systemcore/index.md): el controlador nuevo de 2027 y su versión de WPILib.

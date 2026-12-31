@@ -11,6 +11,8 @@ Aquí guardamos lo que el equipo aprende, para que no se pierda cuando alguien s
 <!-- vista: articulos -->
 
 - [Tu primer día en programación](primer-dia/index.md): instala todo, maneja a Hurakán en un simulador y manda tu primer cambio.
+- [Comandos útiles](comandos/index.md): Git, compilar, subir código y conectar con el robot, para copiar con un toque.
+- [Mapas: dónde está cada cosa](mapas/index.md): qué repositorio abrir, qué motor es cada ID y qué página contesta tu pregunta.
 - [CAN](can/index.md): cómo funciona, cómo cablearlo y cómo encontrar una falla.
 - [Cables: ruta, sujeción y reparación](cables/index.md): cómo llevar los cables sin que se jalen ni se atoren, y cómo repararlos.
 - [Tornillos: medidas, tipos y paso de rosca](tornillos/index.md): cómo leer una medida, qué broca usar y qué largo escoger.
