@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 152 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 153 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -148,12 +148,24 @@
 
 ### [Electronics](docs/electronica/index.en.md)
 
-`docs/electronica/index.en.md` · 50 lines, 1 tables, 0 code blocks
+`docs/electronica/index.en.md` · 55 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
 | Where to start | Where do I start | `#where-do-i-start` |
 | Guides | What each guide covers | `#what-each-guide-covers` |
+
+### [The whole robot: 2026 and 2027](docs/electronica/robot/index.en.md)
+
+`docs/electronica/robot/index.en.md` · 114 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| 2026 | Hurakán, with a roboRIO | `#hurakan-with-a-roborio` |
+| 2027 | How it would look in 2027, with Systemcore | `#how-it-would-look-in-2027-with-systemcore` |
+| The change | What stays and what changes | `#what-stays-and-what-changes` |
+| Missing | Help us confirm it | `#help-us-confirm-it` |
+| Next | Keep going | `#keep-going` |
 
 ### [The basics: volts, amps and ohms](docs/electronica/basico/index.en.md)
 
@@ -240,7 +252,7 @@
 
 ### [Motors: which one it is, how to wire it and what it can take](docs/electronica/motores/index.en.md)
 
-`docs/electronica/motores/index.en.md` · 103 lines, 2 tables, 0 code blocks
+`docs/electronica/motores/index.en.md` · 107 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|

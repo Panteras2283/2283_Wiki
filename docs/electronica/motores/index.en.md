@@ -2,7 +2,7 @@
 
 [Leer esta página en español](https://panteras2283.github.io/2283_Wiki/electronica/motores/)
 
-Hurakán uses Kraken motors with their controller inside, and two REV motors with a SPARK.
+Hurakán uses 16 motors with the controller inside, Kraken or Falcon, and two from REV with a SPARK: a NEO and a Vortex.
 
 ![Back of a Kraken: two large screws for red and black, at 0.9 N·m, and two small ones for CAN, at 0.6 N·m](img/kraken-en.png)
 
@@ -16,9 +16,12 @@ The shape is a sketch. Look for the + and − symbols on yours.
 |---|---|---|---|
 | Kraken X60 | Inside (Talon FX) | 6000 | 7.1 N·m |
 | Kraken X44 | Inside (Talon FX) | 7758 | 4.1 N·m |
+| Falcon 500 | Inside (Talon FX) | 6380 | 4.7 N·m |
 | NEO Vortex | SPARK Flex, bolted to the back | 6784 | 3.6 N·m |
 | NEO | SPARK MAX, separate | 5820 | 3.0 N·m |
 | NEO 550 | SPARK MAX, separate | 11000 | 0.97 N·m |
+
+Kraken or Falcon? The Falcon has its wires attached and gets narrower at the back. The Kraken has four screws to connect them. Both say Talon FX.
 
 These are the maker’s numbers. Top torque is with the motor stopped, and that is when it gets hottest.
 
@@ -58,14 +61,14 @@ A SPARK Flex with a Vortex has no motor wires: it bolts on. Tighten both screws 
 | Turret | 25 | 60 A |
 | Shooter | 27, 29 | 150 A |
 | Kicker | 26 | Not set in the code |
-| Kicker roller | 32 | Not set: whatever is saved in the SPARK stays. From the factory, 80 A |
+| Kicker roller, NEO | 32 | Not set: whatever is saved in the SPARK stays. From the factory, 80 A |
 | Spindexer | 28 | Not set: REV’s own stays, 80 A |
 
 They come from the [Laguna code](../../codigo/index.md), not from the robot. Stator is the motor’s current and supply is the battery’s: the difference is in [Brownout](../brownout/index.md#the-motor-and-the-battery-dont-see-the-same-current).
 
 <!-- vista: peligro -->
 
-> **A NEO 550 jammed at 80 A burns out in about 2 seconds.** It is a REV test. At 40 A it lasted 27 seconds, and at 20 A it did not fail. REV suggests 20 to 40 A for the NEO 550, and 40 to 60 A for the NEO. **The code doesn’t say which motor 32 is.** Look at it: if it is a NEO 550, set a limit before you use it.
+> **A NEO 550 jammed at 80 A burns out in about 2 seconds.** It is a REV test. At 40 A it lasted 27 seconds, and at 20 A it did not fail. REV suggests 20 to 40 A for the NEO 550, and 40 to 60 A for the NEO. The kicker roller, ID 32, is a NEO and has the factory 80 A: lower it to what REV suggests and check that it still pushes.
 
 <!-- menu: 2027 -->
 
@@ -94,6 +97,7 @@ The Talon FX inside Krakens stays. Relays leave too. BAG and Mini CIM only stay 
 - [Tuning](../../ajuste/index.md): how to make it get there and stay.
 - [Kraken X60 wiring](https://docs.wcproducts.com/welcome/electronics/kraken-x60/kraken-x60-+-talonfx/overview-and-features/wiring-and-modularity): screws and torque, from WCP.
 - [Kraken X60 numbers](https://docs.wcproducts.com/welcome/electronics/kraken-x60/kraken-x60-motor/overview-and-features/motor-performance) and [X44 numbers](https://docs.wcproducts.com/welcome/electronics/kraken-x44/kraken-x44-motor/overview-and-features/motor-performance): from WCP.
+- [Falcon 500 manual](https://ctre.download/files/user-manual/Falcon%20500%20v3%20User's%20Guide.pdf): numbers and wires, from CTRE.
 - [NEO motors compared](https://docs.revrobotics.com/brushless/neo/compare), [NEO 550](https://docs.revrobotics.com/brushless/neo/550) and [the limits REV suggests](https://docs.revrobotics.com/brushless/home/faq): from REV.
 - [SPARK MAX connections](https://docs.revrobotics.com/brushless/spark-max/specs/power-and-motor-connections): from REV.
 - [Jammed motor test](https://docs.revrobotics.com/brushless/neo/locked-rotor-testing): how long each NEO lasts, from REV.

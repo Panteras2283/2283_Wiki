@@ -136,6 +136,7 @@ In 2027 each mechanism has its own folder. Inside, `Real` talks to the motors, `
 | Know what to do when something breaks | [Pit: something broke](../pits/index.md#something-broke) |
 | Charge or test a battery | [Batteries](../baterias/index.md) |
 | Know why the robot is jerky | [Brownout: jerky robot](../electronica/brownout/index.md#the-robot-is-jerky-check-in-this-order) |
+| See everything on the robot | [The whole robot](../electronica/robot/index.md) |
 | Find an electrical fault | [Diagnosis](../electronica/diagnostico/index.md) |
 | Understand volts, amps and ohms | [The basics](../electronica/basico/index.md) |
 | Wire a motor or see its limit | [Motors](../electronica/motores/index.md) |

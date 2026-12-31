@@ -1,0 +1,114 @@
+# The whole robot: 2026 and 2027
+
+[Leer esta página en español](https://panteras2283.github.io/2283_Wiki/electronica/robot/)
+
+Everything on Hurakán, how it connects and what changes with Systemcore. Tap a part to see what it is.
+
+<!-- menu: 2026 -->
+
+## Hurakán, with a roboRIO
+
+![Hurakán 2026: the MK battery goes through the 120 A breaker to the PDH, which powers everything; the roboRIO runs the mechanisms and the CANivore the swerve; the radio shares the network with cameras and lights](img/robot2026-en.png)
+
+Blue is an ID you see in Phoenix Tuner X, and red one from REV Hardware Client. The **?** sign marks something to confirm on the robot.
+
+<!-- vista: robot -->
+
+| Part | What it is and does | Guide |
+|---|---|---|
+| Battery | MK ES17-12, 12 V. All the power comes from here. | [Batteries](../../baterias/index.md) |
+| Main breaker | 120 A. Turns the whole robot off. | [Wiring](../../cables/index.md) |
+| PDH | Shares out the power, with one breaker per motor. We haven’t written down yet which channel is whose. | [Wiring](../../cables/index.md) |
+| roboRIO | Runs the code. Its CAN bus carries every mechanism. | [Code](../../codigo/index.md) |
+| Radio | VH-109. Links the robot to the field. Its version is still to confirm. | [Radio](../radio/index.md) |
+| Switch | Shares the network. Its model and what is plugged in are still to confirm. | [Radio](../radio/index.md) |
+| CANivore | A separate CAN bus, `Drivetrain`, only for the swerve. It goes to the roboRIO by USB. | [CAN](../../can/index.md) |
+| Pigeon 2 | The gyro, ID 22. It says which way the robot points. | [CAN](../../can/index.md) |
+| Swerve | Eight Talon FX motors, 10 to 17, and four CANcoders, 18 to 21. The code doesn’t say which are Kraken and which Falcon. | [Motors](../motores/index.md) |
+| Intake | Four Talon FX. 23 and 30 raise and lower it; 31 and 33 spin the rollers. | [Motors](../motores/index.md) |
+| Shooter | Two Talon FX, 27 and 29. | [Motors](../motores/index.md) |
+| Kicker | One Talon FX, 26, and a NEO with a SPARK MAX, 32. | [Motors](../motores/index.md) |
+| Turret | One Talon FX, 25. | [Motors](../motores/index.md) |
+| Spindexer | One NEO Vortex with a SPARK Flex, 28. | [Motors](../motores/index.md) |
+| Limelight | The main camera, `limelight-three` in the code. It looks for AprilTags. | [Radio and cameras](../radio/index.md) |
+| Arducam | The second camera, `arducam_left`. It goes to a computer running PhotonVision. | [Radio and cameras](../radio/index.md) |
+| LEDs | A board running WLED. The code asks it for an effect over the network. | [Sensors and LEDs](../sensores/index.md) |
+
+The IDs and names come from the [Laguna code](https://github.com/Panteras2283/2283_2026_Rebuilt_Laguna/tree/bf1bb334775830165524f1f95541d5f4f65d6d27/SwerveWithPathPlanner/src/main/java/frc/robot). The drawing doesn’t show where each wire runs: real CAN goes from one device to the next.
+
+<!-- menu: 2027 -->
+
+## How it would look in 2027, with Systemcore
+
+![2027 proposal: Systemcore instead of the roboRIO, mechanisms on port S1, swerve on the CANivore, cameras straight to the radio and LEDs from Smart I/O](img/robot2027-en.png)
+
+This is a proposal. It follows [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft, and nobody has built it.
+
+<!-- vista: robot -->
+
+| Part | What changes | Guide |
+|---|---|---|
+| Battery | Nothing. | [Batteries](../../baterias/index.md) |
+| Main breaker | Nothing. | [Wiring](../../cables/index.md) |
+| PDH | It stays. The code now also says which CAN port it is on. | [Wiring](../../cables/index.md) |
+| Systemcore | Replaces the roboRIO. It goes straight to the PDH, with no regulator. | [Systemcore](../../systemcore/index.md) |
+| Radio | It stays. Turn on **Enable SystemCore Mode**. If it is a V1 on the green connector, Systemcore goes in AUX2. | [Radio](../radio/index.md) |
+| CANivore | It stays in 2027. FIRST said it can’t add buses from 2028 on. | [CAN](../../can/index.md) |
+| Pigeon 2 | It stays, with firmware 27. Systemcore also has a gyro inside. | [CAN](../../can/index.md) |
+| Swerve | It stays, with firmware 27 on motors and CANcoders. | [Motors](../motores/index.md) |
+| Intake | Same IDs. Moves to port S1. | [Motors](../motores/index.md) |
+| Shooter | Same IDs. Moves to port S1. | [Motors](../motores/index.md) |
+| Kicker | Same IDs. Moves to port S1. The SPARK MAX needs firmware 27.0.1. | [Motors](../motores/index.md) |
+| Turret | Same ID. Moves to port S1. | [Motors](../motores/index.md) |
+| Spindexer | Same ID. Moves to port S1. The SPARK Flex needs firmware 27.0.1. | [Motors](../motores/index.md) |
+| Limelight | Goes straight to the radio’s AUX1 port, with 2027 firmware. | [Radio and cameras](../radio/index.md) |
+| Arducam | Its computer goes straight to AUX2. PhotonVision must be the same version as in the code. | [Radio and cameras](../radio/index.md) |
+| LEDs | No network board: the signal comes from Smart I/O and the power from a 5 V regulator. | [Sensors and LEDs](../sensores/index.md) |
+| Pneumatics | Hurakán has none. If the new robot does, REV’s Pneumatic Hub connects over CAN. | [Systemcore](../../systemcore/index.md) |
+
+<!-- menu: The change -->
+
+## What stays and what changes
+
+### Stays
+
+Battery, main breaker, PDH, motors, SPARKs, CANcoders, Pigeon 2, CANivore and radio.
+
+### Changes
+
+The roboRIO for Systemcore, the firmware on everything from CTRE and on the SPARKs, and how the LEDs connect.
+
+### Can go
+
+The switch. With two devices, AUX1 and AUX2 are enough, and the radio’s maker [advises against one](https://frc-radio.vivid-hosting.net/overview/support/frequently-asked-questions).
+
+### 18 | Motors, and that is the limit
+
+Hurakán already has 18. FIRST said that will be the maximum in 2027, so adding one means removing another.
+
+> These are FIRST previews from August and October 2026. The January 9 manual decides.
+
+<!-- menu: Missing -->
+
+## Help us confirm it
+
+The code doesn’t say these. If you are next to the robot, write them down and [fix the page](../../contribuir.md).
+
+- Which PDH channel and breaker each motor uses
+- Which Talon FX are Kraken and which are Falcon
+- The radio’s version: it is on its label
+- The switch’s model and what is in each port
+- The LED board, and that its Wi-Fi is off
+- The order in which the CAN wire goes through the devices
+
+<!-- menu: Next -->
+
+## Keep going
+
+- [Maps](../../mapas/index.md): the IDs seen from above and which code to open.
+- [Diagnosis](../diagnostico/index.md): if something in this drawing doesn’t work.
+- [Systemcore](../../systemcore/index.md): how to turn it on for the first time.
+- [WLED API](https://kno.wled.ge/interfaces/http-api/): what the code asks the LEDs.
+- [2027 rule preview, part 1](https://www.firstinspires.org/community-blog/2026-event-robot-rule-preview-for-2027-season-part-1): motors and CANivore, from FIRST.
+
+> Checked on December 30, 2026.

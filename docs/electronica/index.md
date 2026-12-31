@@ -12,6 +12,10 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 ## Por dónde empiezo
 
+### Quiero ver el robot entero
+
+[El robot completo](robot/index.md): toca cada pieza y ve la energía, el CAN o la red por separado.
+
 ### Empiezo de cero
 
 [Lo básico](basico/index.md) y luego dos tutoriales animados de seis pasos: [mide voltaje](voltaje/index.md) y [mide resistencia](resistencia/index.md).
@@ -34,6 +38,7 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 | Guía | Para qué |
 |---|---|
+| [El robot completo](robot/index.md) | Todo lo que trae Hurakán, cómo se conecta y cómo quedaría en 2027. Interactiva |
 | [Lo básico](basico/index.md) | Volts, amperes, ohms y cómo no lastimarte |
 | [Multímetro](multimetro/index.md) | Cinco mediciones y qué número esperar. Escribes lo que marcó y te dice qué sigue. Interactiva |
 | [Medir voltaje](voltaje/index.md) | Tutorial animado: ¿está llena la batería? |

@@ -12,6 +12,10 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 ## Where do I start
 
+### I want to see the whole robot
+
+[The whole robot](robot/index.md): tap each part and see power, CAN or network on their own.
+
 ### I am starting from zero
 
 [The basics](basico/index.md) and then two animated tutorials of six steps: [measure voltage](voltaje/index.md) and [measure resistance](resistencia/index.md).
@@ -34,6 +38,7 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 | Guide | What for |
 |---|---|
+| [The whole robot](robot/index.md) | Everything on Hurakán, how it connects and how it would look in 2027. Interactive |
 | [Basics](basico/index.md) | Volts, amps, ohms and how not to get hurt |
 | [Multimeter](multimetro/index.md) | Five measurements and the number to expect. Type your reading and it tells you what is next. Interactive |
 | [Measure voltage](voltaje/index.md) | Animated tutorial: is the battery full? |

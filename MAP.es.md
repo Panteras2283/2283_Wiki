@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 152 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 153 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -148,12 +148,24 @@
 
 ### [Electrónica](docs/electronica/index.md)
 
-`docs/electronica/index.md` · 50 líneas, 1 tablas, 0 bloques de código
+`docs/electronica/index.md` · 55 líneas, 1 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
 | Por dónde | Por dónde empiezo | `#por-donde-empiezo` |
 | Guías | Qué trae cada guía | `#que-trae-cada-guia` |
+
+### [El robot completo: 2026 y 2027](docs/electronica/robot/index.md)
+
+`docs/electronica/robot/index.md` · 114 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| 2026 | Hurakán, con roboRIO | `#hurakan-con-roborio` |
+| 2027 | Cómo quedaría en 2027, con Systemcore | `#como-quedaria-en-2027-con-systemcore` |
+| El cambio | Qué se queda y qué cambia | `#que-se-queda-y-que-cambia` |
+| Falta | Ayúdanos a confirmarlo | `#ayudanos-a-confirmarlo` |
+| Sigue | Para seguir | `#para-seguir` |
 
 ### [Lo básico: volts, amperes y ohms](docs/electronica/basico/index.md)
 
@@ -240,7 +252,7 @@
 
 ### [Motores: cuál es, cómo se conecta y cuánto aguanta](docs/electronica/motores/index.md)
 
-`docs/electronica/motores/index.md` · 103 líneas, 2 tablas, 0 bloques de código
+`docs/electronica/motores/index.md` · 107 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|

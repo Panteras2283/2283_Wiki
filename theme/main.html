@@ -14,7 +14,8 @@
 <link rel="stylesheet" href="{{ 'assets/panteras.css'|url }}?v={{ config.extra.v }}">
 <script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t;if(localStorage.getItem('quieto'))document.documentElement.classList.add('quieto')}catch{}</script>
 <script defer src="{{ 'assets/figuras.js'|url }}?v={{ config.extra.v }}"></script>
-<script defer src="{{ 'assets/sitio.js'|url }}?v={{ config.extra.v }}"></script>
+{% for f in (page.meta.dibujos if page and page.meta.dibujos else []) %}<script defer src="{{ ('assets/' ~ f)|url }}?v={{ config.extra.v }}"></script>
+{% endfor %}<script defer src="{{ 'assets/sitio.js'|url }}?v={{ config.extra.v }}"></script>
 {#- Contador de visitas (sin cookies): https://panteras2283.goatcounter.com #}
 <script data-goatcounter="https://panteras2283.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>

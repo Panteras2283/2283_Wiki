@@ -136,6 +136,7 @@ En 2027 cada mecanismo tiene su propia carpeta. Adentro, `Real` habla con los mo
 | Saber qué hacer si algo se rompe | [Pits: algo se rompió](../pits/index.md#algo-se-rompio) |
 | Cargar o probar una batería | [Baterías](../baterias/index.md) |
 | Saber por qué el robot da tirones | [Brownout: el robot da tirones](../electronica/brownout/index.md#el-robot-da-tirones-revisa-en-este-orden) |
+| Ver todo lo que trae el robot | [El robot completo](../electronica/robot/index.md) |
 | Encontrar una falla eléctrica | [Diagnóstico](../electronica/diagnostico/index.md) |
 | Entender volts, amperes y ohms | [Lo básico](../electronica/basico/index.md) |
 | Conectar un motor o ver su límite | [Motores](../electronica/motores/index.md) |

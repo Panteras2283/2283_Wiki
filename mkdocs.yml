@@ -25,6 +25,7 @@ nav:
   - Baterías: baterias/index.md
   - Electrónica:
     - Mapa: electronica/index.md
+    - El robot: electronica/robot/index.md
     - Lo básico: electronica/basico/index.md
     - Diagnóstico: electronica/diagnostico/index.md
     - Multímetro: electronica/multimetro/index.md
@@ -50,7 +51,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Sensores y LEDs: Sensors and LEDs, Radio y cámaras: Radio and cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, El robot: The robot, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Sensores y LEDs: Sensors and LEDs, Radio y cámaras: Radio and cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables
