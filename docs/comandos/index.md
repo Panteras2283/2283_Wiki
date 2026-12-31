@@ -4,6 +4,8 @@
 
 Comandos para copiar y pegar en el taller. Pégalos en la terminal de WPILib VS Code: menú **Terminal**, **New Terminal**. Ahí Java ya viene listo.
 
+![Menú Terminal, New Terminal, y abajo el comando. En amarillo, lo que cambias: my-change por tu rama y RUTA/ARCHIVO.java por el tuyo. En rojo, lee el aviso primero](img/cmdterminal-es.png)
+
 <!-- vista: peligro -->
 
 > **Rojo significa cuidado.** Ese comando mueve el robot o borra trabajo. Lee el aviso completo antes de pegarlo.
@@ -18,6 +20,8 @@ Cambia `my-change` por el nombre de tu rama y lo que esté en MAYÚSCULAS por lo
 ![De main a tu rama, a un commit, a GitHub y de regreso a main con un pull request](img/flujogit-es.png)
 
 Siempre das la misma vuelta. Los nombres de ramas, commits y pull requests van en inglés.
+
+![Cuatro tiras: bajar lo nuevo a main y sacar tu rama de ahí; status lista los archivos y diff los renglones; commit guarda en tu laptop y no en GitHub; push sube la rama y abres un pull request en Draft](img/cmddia-es.png)
 
 ### Empieza desde lo más nuevo
 
@@ -60,6 +64,10 @@ Las siguientes veces basta con `git push`. Luego abre el enlace que imprime Git 
 
 ## Git: cuando algo sale mal
 
+Azul es tu rama, verde es `main`, gris es de otra persona y el aro amarillo es lo nuevo.
+
+![Trece tiras con las ramas antes y después de cada comando: juntar main, cancelar, resolver un conflicto, push rechazado, guardar y sacar del stash, mover commits de main a tu rama, deshacer un commit, revertirlo, rescatarlo, probar un pull request, marcar una versión y tirar cambios](img/cmdgit-es.png)
+
 ### Trae lo nuevo de main a tu rama
 
 ```bash
@@ -93,7 +101,7 @@ git pull --no-rebase --no-edit
 git push
 ```
 
-Alguien subió algo a la misma rama. Esto junta los dos cambios. Nunca lo arregles con `--force`.
+Alguien subió algo a la misma rama. Esto junta los dos cambios. Nunca uses `--force`.
 
 ### Guarda algo a medias y cambia de rama
 
@@ -109,7 +117,7 @@ git switch my-change
 git stash pop
 ```
 
-Si hay conflicto, aquí lo que dejaste a medias está **abajo** de `=======`. Arregla los archivos y corre `git add .`. Git conserva la copia, así que no se pierde nada.
+Si hay conflicto, aquí lo que dejaste a medias está **abajo** de `=======`. Arregla los archivos y corre `git add .`. Git conserva la copia: no se pierde nada.
 
 ### Hiciste commit en main sin querer
 
@@ -137,7 +145,7 @@ git revert --no-edit ID-DEL-COMMIT
 git push
 ```
 
-Corre primero `git log` y copia el ID que sale a la izquierda. Agrega un commit que hace lo contrario, sin borrar la historia. Para deshacer un pull request completo, usa el botón **Revert** en su página de GitHub.
+Corre primero `git log` y copia el ID de la izquierda. Agrega un commit que hace lo contrario, sin borrar la historia. Para deshacer un pull request completo, usa el botón **Revert** en su página de GitHub.
 
 ### Perdiste un commit o una rama
 
@@ -184,6 +192,8 @@ git restore RUTA/ARCHIVO.java
 Córrelos en la carpeta que tiene el archivo `gradlew`. El [mapa de repositorios](../mapas/index.md) dice cuál es en cada proyecto. Nada de esto toca al robot.
 
 > **2027 Preseason usa roboRIO.** Aunque su nombre dice 2027, es un proyecto de WPILib 2026: sigue lo que dice **roboRIO, 2026**.
+
+![Siete tiras: compilar termina en BUILD SUCCESSFUL o BUILD FAILED; simular 2026 y 2027 mueve un robot en la pantalla y no el de verdad; stacktrace muestra el error completo; clean borra la carpeta build y no src; probar sin Wi-Fi; y marcar Sim GUI](img/cmdcompila-es.png)
 
 ### Compila
 
@@ -277,7 +287,9 @@ sh gradlew build --offline
 
 Antes de un evento, compila con internet, apaga el Wi-Fi y corre esto. Debe decir BUILD SUCCESSFUL.
 
-> **¿No se abrió el simulador?** En los proyectos con AdvantageKit la ventana viene apagada. Usa `Ctrl+Shift+P`, **WPILib: Simulate Robot Code** y marca **Sim GUI**.
+### ¿No se abrió el simulador?
+
+En los proyectos con AdvantageKit la ventana viene apagada. Usa `Ctrl+Shift+P`, **WPILib: Simulate Robot Code** y marca **Sim GUI**.
 
 <!-- menu: Al robot -->
 <!-- vista: comandos -->
@@ -287,6 +299,10 @@ Antes de un evento, compila con internet, apaga el Wi-Fi y corre esto. Debe deci
 <!-- vista: peligro -->
 
 > **Cambia el código del robot y lo reinicia.** Hazlo con un mentor o líder de programación presente. Deshabilita, aleja a todos y pon el robot sobre bloques la primera vez. No quites la energía mientras sube.
+
+![Antes de deploy: un mentor contigo, el robot en Disabled, todos lejos, el robot sobre bloques y la batería conectada hasta que termine](img/cmddeploy-es.png)
+
+![Seis tiras: deploy sube el código y el robot se reinicia; igual sin Wi-Fi; cambiar 6328 por 2283; buscar al roboRIO; buscar al Systemcore; y las ramas event, que hacen un commit automático que no se sube a GitHub](img/cmdsube-es.png)
 
 ### Súbelo
 
@@ -368,12 +384,18 @@ sh gradlew discoverSystemcore
 
 Solo busca. No cambia nada.
 
-> **Ramas que empiezan con `event`:** en los proyectos con AdvantageKit, subir código desde una de esas ramas primero hace un commit automático de todo lo que cambiaste. Sirve en competencia, para saber qué traía el robot. No lo sube a GitHub: después corre `git push -u origin NOMBRE-DE-LA-RAMA`.
+### Ramas que empiezan con `event`
+
+En los proyectos con AdvantageKit, subir código desde una de esas ramas primero hace un commit automático de todo lo que cambiaste. Sirve en competencia, para saber qué traía el robot. No lo sube a GitHub: después corre `git push -u origin NOMBRE-DE-LA-RAMA`.
 
 <!-- menu: Conectar -->
 <!-- vista: comandos -->
 
 ## ¿La laptop ve al robot?
+
+![roboRIO 2026: roboRIO-2283-FRC.local, por el radio 10.22.83.2 y por USB 172.22.11.2. Systemcore 2027: robot.local, por el radio 10.22.83.2, por USB 172.26.0.1 en Windows y 172.27.0.1 en Mac o Linux, y por su propio Wi-Fi 172.30.0.1. El radio es 10.22.83.1](img/cmdconecta-es.png)
+
+<!-- vista: detalle -->
 
 | Conexión | roboRIO, 2026 | Systemcore, 2027 |
 |---|---|---|
@@ -383,7 +405,13 @@ Solo busca. No cambia nada.
 | USB en Mac o Linux | `172.22.11.2` | `172.27.0.1` |
 | Su propio Wi-Fi | No tiene | `172.30.0.1` |
 
-El radio es `10.22.83.1`. Si el nombre falla, prueba la dirección.
+El radio es `10.22.83.1`. Si el nombre falla, prueba la dirección. Luego revisa en este orden:
+
+![1. ¿Responde el radio? Si no, prueba con USB: si conecta, el problema es el radio. 2. ¿Responde el robot? Si no, revisa el cable de red entre los dos. 3. ¿Corre el código? Si no, lo más probable es que no arrancó. Si todo responde, todo bien](img/cmdflujo-es.png)
+
+> ¿Nada funciona? Sigue la lista de fallas de [Systemcore](../systemcore/index.md#no-conecta-sigue-esta-lista) o la [guía oficial de roboRIO](https://docs.wpilib.org/en/2026/docs/networking/networking-introduction/roborio-network-troubleshooting.html). Antes de cambiar algo, prueba con USB: si por USB sí conecta, el problema está en el radio.
+
+![Cuatro tiras: ping va y regresa del robot; si el radio responde y el robot no, el cable; tu dirección por el radio empieza con 10.22.83; y el puerto 5810 abierto significa que el código está corriendo](img/cmdve-es.png)
 
 ### ¿Responde?
 
@@ -441,14 +469,16 @@ nc -zv 10.22.83.2 5810
 
 Si falla pero el ping responde, hay conexión y lo más probable es que el código no arrancó.
 
-> ¿Nada funciona? Sigue la lista de fallas de [Systemcore](../systemcore/index.md#no-conecta-sigue-esta-lista) o la [guía oficial de roboRIO](https://docs.wpilib.org/en/2026/docs/networking/networking-introduction/roborio-network-troubleshooting.html). Antes de cambiar algo, prueba con USB: si por USB sí conecta, el problema está en el radio.
-
 <!-- menu: Adentro -->
 <!-- vista: comandos -->
 
 ## Entra al controlador
 
 Primero lo fácil: lee los errores del código. Con Systemcore, abre `http://robot.local` en el navegador y entra a **System**, **Robot Program Log**. Con roboRIO, usa **WPILib: Start RioLog** en VS Code.
+
+![En 2027, el navegador en http://robot.local, System, Robot Program Log. En 2026, Ctrl+Shift+P en VS Code y WPILib: Start RioLog](img/cmdlog-es.png)
+
+![Cuatro tiras: ssh entra y exit sale, sin cambiar la contraseña; cuánto espacio está usado y libre; los logs de la USB del robot a tu carpeta; y el aviso de llave cambiada, que es normal con otro Systemcore y si no, avisas a un mentor](img/cmdentra-es.png)
 
 ### Abre una sesión (SSH)
 
@@ -516,6 +546,10 @@ Es normal si reinstalaron el sistema o si hay otro Systemcore encendido. Si no e
 
 ## Mira qué pasó en AdvantageScope
 
+![Teclas de AdvantageScope: Ctrl más K conecta al robot, Ctrl más Shift más K al simulador, Ctrl más D descarga logs, Ctrl más O abre un log, Ctrl más diagonal invertida va a donde estuvo habilitado y Ctrl más E exporta a CSV. En Mac es Cmd en lugar de Ctrl](img/cmdteclas-es.png)
+
+<!-- vista: detalle -->
+
 | Quiero | Windows y Linux | Mac |
 |---|---|---|
 | Conectarme al robot | `Ctrl+K` | `Cmd+K` |
@@ -527,9 +561,13 @@ Es normal si reinstalaron el sistema o si hay otro Systemcore encendido. Si no e
 
 En 2026 pon primero la dirección `10.22.83.2` en las preferencias de AdvantageScope. En 2027 ya usa `robot.local`.
 
+![Con una memoria USB FAT32 en el robot hay log. Sin memoria no hay log](img/cmdusb-es.png)
+
 > **Sin memoria USB no hay log.** Los proyectos con AdvantageKit solo graban en una memoria con formato FAT32 puesta en el robot. Revísala antes de cada partido.
 
 ### Repite un partido con el código de hoy
+
+![1. El log de la USB a AdvantageScope. 2. Mode.SIM cambia a Mode.REPLAY. 3. replayWatch corre otra vez cada vez que guardas. 4. RealOutputs contra ReplayOutputs. 5. Regresa Mode.SIM y no va en tu commit](img/cmdreplay-es.png)
 
 1. **Abre el log.** Cópialo a tu laptop y ábrelo en AdvantageScope.
 2. **Cambia el modo.** En 2027 Preseason, abre `src/main/java/frc/robot/Constants.java` y en la línea de `simMode` cambia `Mode.SIM` por `Mode.REPLAY`.
@@ -558,6 +596,16 @@ Solo usa la laptop. En el `main` de 2027 Preseason, los mecanismos todavía no e
 ## Librerías y herramientas
 
 En VS Code: `Ctrl+Shift+P`, **WPILib: Manage Vendor Libraries**, **Install new libraries (online)** y pega la dirección de tu año.
+
+![1. Ctrl+Shift+P. 2. WPILib: Manage Vendor Libraries. 3. Install new libraries (online). 4. La dirección de tu año: la de 2026 en un proyecto de 2026 y la de 2027 en uno de 2027](img/cmdmenulib-es.png)
+
+<!-- vista: peligro -->
+
+> **Mueve el robot.** La pestaña **Run** de REV Hardware Client y el control de motores de Tuner X hacen girar el motor. Pon el robot sobre bloques y aleja las manos.
+
+![Run en REV Hardware Client y el control de Tuner X hacen girar el motor: robot sobre bloques y manos lejos](img/cmdmotor-es.png)
+
+![Qué usar cada año: Phoenix con Tuner X en 2026 y Tuner X Preview en 2027; REVLib con Hardware Client 2 y no el 1; AdvantageKit v26.0.2 y v27.0.0-beta-1; PhotonLib no se actualiza en 2026; PathPlanner no tiene versión para 2027 todavía](img/cmdlib-es.png)
 
 ### Phoenix 6, de CTRE
 
@@ -605,17 +653,20 @@ https://github.com/Mechanical-Advantage/AdvantageKit/releases/download/v26.0.2/A
 https://github.com/Mechanical-Advantage/AdvantageKit/releases/download/v27.0.0-beta-1/AdvantageKit.json
 ```
 
-<!-- vista: peligro -->
+### PhotonLib
 
-> **Mueve el robot.** La pestaña **Run** de REV Hardware Client y el control de motores de Tuner X hacen girar el motor. Pon el robot sobre bloques y aleja las manos.
+Su dirección es la misma los dos años y al 30 de diciembre de 2026 entrega la de 2027. No la actualices en un proyecto de 2026.
 
-- **PhotonLib:** su dirección es la misma los dos años y al 30 de diciembre de 2026 entrega la de 2027. No la actualices en un proyecto de 2026.
-- **PathPlanner:** al 30 de diciembre de 2026 no tiene versión para WPILib 2027.1.
+### PathPlanner
+
+Al 30 de diciembre de 2026 no tiene versión para WPILib 2027.1.
 
 <!-- menu: Mapas -->
 <!-- vista: comandos -->
 
 ## Actualiza los mapas
+
+![Tres tiras: wiki_map hace el mapa de la wiki y avisa si falta un idioma; repo_map hace el del repositorio 2027 y avisa si un ID se repite; mkdocs serve abre la wiki en 127.0.0.1:8000](img/cmdmapas-es.png)
 
 ### El mapa de esta wiki
 
@@ -672,6 +723,10 @@ Córrelos en la carpeta de la wiki. Luego abre `http://127.0.0.1:8000`.
 
 ## Lo que cambia entre 2026 y 2027
 
+![roboRIO 2026 contra Systemcore 2027, renglón por renglón: simular, buscar al robot, nombre en la red, usuario de SSH, Driver Station, habilitar, deshabilitar, paro de emergencia, quitar el paro y logs](img/cmdanios-es.png)
+
+<!-- vista: detalle -->
+
 | Qué | roboRIO, 2026 | Systemcore, 2027 |
 |---|---|---|
 | Simular | `simulateJava` | `run` |
@@ -689,24 +744,28 @@ Córrelos en la carpeta de la wiki. Luego abre `http://127.0.0.1:8000`.
 
 > **En un partido oficial estas teclas no funcionan.** Para detener el robot, presiona el botón rojo E-Stop de tu estación.
 
+![En un partido oficial las teclas de habilitar, Enter y Espacio no funcionan. Presiona el botón rojo E-Stop de tu estación](img/cmdestop-es.png)
+
 <!-- menu: Fallas -->
 
 ## Si el comando falla
 
-| Qué ves | Qué hacer |
-|---|---|
-| `Permission denied` con `./gradlew` | Usa `sh gradlew`. |
-| `gradlew` no se reconoce | En Windows escribe `.\gradlew`. Si sigue, estás en otra carpeta. |
-| `The simulateJava task has been removed` | El proyecto es de Systemcore. Usa `run`. |
-| `Missing Target!` o, en 2027, `Target discovery failed` | No encuentra al robot. Revisa la conexión y el número de equipo. En 2027, también que la imagen de Systemcore sea la de tu WPILib. |
-| `Dependency Error!` | Faltan librerías. Conéctate a internet, no al robot, y compila. |
-| Error de versión de Java | Usa la terminal de WPILib VS Code del mismo año que el proyecto. |
-| `cannot create project inside OneDrive` | Mueve el proyecto fuera de OneDrive. |
-| Git abre un editor negro | Presiona `Esc`, escribe `:wq` y presiona `Enter`. |
+![Ocho fallas: arriba de cada dibujo lo que sale en la terminal y abajo qué hacer](img/cmdfallas-es.png)
+
+- **`Permission denied` con `./gradlew`.** Usa `sh gradlew`.
+- **`gradlew` no se reconoce.** En Windows escribe `.\gradlew`. Si sigue, estás en otra carpeta.
+- **`The simulateJava task has been removed`.** El proyecto es de Systemcore. Usa `run`.
+- **`Missing Target!` o, en 2027, `Target discovery failed`.** No encuentra al robot. Revisa la conexión y el número de equipo. En 2027, también que la imagen de Systemcore sea la de tu WPILib.
+- **`Dependency Error!`** Faltan librerías. Conéctate a internet, no al robot, y compila.
+- **Error de versión de Java.** Usa la terminal de WPILib VS Code del mismo año que el proyecto.
+- **`cannot create project inside OneDrive`.** Mueve el proyecto fuera de OneDrive.
+- **Git abre un editor negro.** Presiona `Esc`, escribe `:wq` y presiona `Enter`.
 
 <!-- menu: Nunca -->
 
 ## Mejor no los uses
+
+![Lo que no debes usar: push --force borra commits de los demás; reset --hard tira lo que está a medias; clean -fd tira archivos nuevos; y dos comandos en un renglón con &&](img/cmdnunca-es.png)
 
 <!-- vista: no -->
 
@@ -720,6 +779,8 @@ Córrelos en la carpeta de la wiki. Luego abre `http://127.0.0.1:8000`.
 ## Qué probamos y de dónde sale
 
 Al 30 de diciembre de 2026:
+
+![Probado: los comandos de Git en Linux con repositorios de práctica. Sin probar: Windows, Mac y el robot](img/cmdprobado-es.png)
 
 - **Probado:** todos los comandos de Git, en Linux, con repositorios de práctica.
 - **Sin probar:** Windows, Mac, compilar, simular y todo lo que necesita un robot, como subir código. Sale de la documentación oficial y del código fuente de WPILib.

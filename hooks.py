@@ -50,7 +50,7 @@ _TEMAS = {
     "conectores.js": "cualva herramienta powerpole unepp sccables sueldaono soldar calorquema prueba aguanta confsi confno",
     "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
     "primerdia.js": "",
-    "comandos.js": "",
+    "comandos.js": "cmddia cmdgit cmdcompila cmddeploy cmdsube cmdconecta cmdflujo cmdve cmdlog cmdentra cmdteclas cmdusb cmdreplay cmdmenulib cmdmotor cmdlib cmdmapas cmdanios cmdestop cmdfallas cmdnunca cmdprobado cmdterminal",
     "mapas.js": "",
     "ajuste.js": "",
     "codigo.js": "",
