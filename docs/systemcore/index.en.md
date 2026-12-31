@@ -59,7 +59,7 @@ Install the software while you still have internet. Joining Systemcore's Wi-Fi t
 
 Power on the left, Systemcore in the middle, network below. Two CAN buses are shown, and you have five.
 
-![Wiring diagram: battery to main breaker to power distribution, which feeds Systemcore and the radio; CAN runs from Systemcore through motor controllers to a terminator; Ethernet runs from Systemcore to the radio](img/wire-en.png)
+![Wiring diagram: battery to main breaker to power distribution, which feeds Systemcore and the radio; CAN runs from Systemcore through motor controllers to a terminator; Ethernet runs from Systemcore to the radio’s RIO port, or to AUX2 on a V1](img/wire-en.png)
 
 Motor and motor controller power is left out for clarity. The bus split is an example. Pick your own by subsystem.
 
@@ -89,7 +89,7 @@ Cable ends, wire side up. Check the pin letters printed beside each port before 
 
 <!-- vista: plugs -->
 
-- **PWR/BRIDGE:** Pins 1 to 4: CAN L, CAN H, +, −. Micro-Fit+. Power 18 AWG, CAN 20 AWG.
+- **PWR/BRIDGE:** Pins 1 to 4: CAN L, CAN H, +, −, in two rows, as you see them on the port. Micro-Fit+. Power 18 AWG, CAN 20 AWG.
 - **CAN bus:** Pins 1 to 2: High, Low. Molex SL, 22 AWG twisted pair.
 - **Smart I/O:** Pins 1 to 3: −, 3.3 V, Signal. Molex SL, 22 AWG. PWM, digital, analog, LED, encoder.
 - **I2C:** Pins 1 to 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Qwiic order.

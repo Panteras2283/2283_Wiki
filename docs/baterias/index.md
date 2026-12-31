@@ -24,7 +24,7 @@ Cada batería hace siempre este recorrido. Nunca te saltes un paso.
 
 ## Qué te dice el voltaje
 
-![Escala de voltaje: cargada de 12.7 a 13.5 V, cámbiala a 12.5 V, los motores se apagan a 6.3 V y el roboRIO se reinicia a 4.5 V](img/voltaje-es.png)
+![Escala de voltaje: cargada de 12.7 a 13.5 V, cámbiala a 12.5 V, los motores se apagan a 6.75 V y el roboRIO se reinicia a 4.5 V](img/voltaje-es.png)
 
 El voltaje baja cuando los motores jalan fuerte y se recupera al soltar.
 
@@ -32,7 +32,7 @@ El voltaje baja cuando los motores jalan fuerte y se recupera al soltar.
 |---|---|
 | 12.7 a 13.5 V, desconectada | Cargada. |
 | 12.5 V o menos, robot quieto | Cámbiala antes del partido. |
-| Menos de 6.3 V, manejando | El roboRIO apaga los motores hasta volver a 7.5 V. En Systemcore pasa a 6.75 V. |
+| Menos de 6.75 V, manejando | El roboRIO 2 y Systemcore apagan los motores hasta volver a 7.5 V. El [roboRIO 1](https://docs.wpilib.org/en/2026/docs/software/roborio-info/roborio-brownouts.html) los apaga a 6.3 V. |
 | Menos de 4.5 V | El controlador puede reiniciarse a medio partido. |
 
 Una batería mala también puede marcar 13 V en reposo. El voltaje dice si está cargada, no si está sana.
