@@ -53,7 +53,7 @@ _TEMAS = {
     "comandos.js": "",
     "mapas.js": "",
     "ajuste.js": "",
-    "codigo.js": "",
+    "codigo.js": "cotemporadas coeditor codonde26 copiloto26 cooperador26 comueve copuerta conotas codonde25 copiloto25 cooperador25 coauto2 coocelote cocambio coabrir coextra",
     "systemcore.js": "",
     "contribuir.js": "",
     "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
