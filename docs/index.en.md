@@ -11,6 +11,8 @@ This is where we keep what the team learns, so it isn't lost when someone gradua
 <!-- vista: articulos -->
 
 - [Your first day in programming](primer-dia/index.md): install everything, drive Hurakán in a simulator and send your first change.
+- [Useful commands](comandos/index.md): Git, building, deploying and connecting to the robot, copied with one tap.
+- [Maps: where everything is](mapas/index.md): which repository to open, which motor each ID is and which page answers your question.
 - [Pit checklist](pits/index.md): what to check between matches, who does it and what to do when something breaks. Tick it off on your phone.
 - [CAN](can/index.md): how it works, how to wire it and how to find a fault.
 - [Wiring: routing, securing and repair](cables/index.md): how to run wires so nothing pulls or snags them, and how to fix them.

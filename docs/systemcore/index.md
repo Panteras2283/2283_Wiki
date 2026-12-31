@@ -123,7 +123,7 @@ Los pines CAN de PWR/BRIDGE son el mismo bus que S0. No los cuentes como dos bus
 
 ### Separa FD y CAN clásico
 
-Los cinco puertos aceptan CAN FD. Un dispositivo solo clásico causa errores en un bus FD, así que agrupa los dispositivos según lo que soportan.
+Los cinco puertos arrancan en CAN clásico, así que Kraken y SPARK pueden compartir uno. Si activas CAN FD en un puerto, deja ahí solo dispositivos que lo soporten: uno que solo usa CAN clásico causa errores. Al 30 de diciembre de 2026, el CAN FD de CTRE en Systemcore es [experimental y solo funciona en S2](https://api.ctr-electronics.com/changelog).
 
 <!-- menu: Conexión -->
 

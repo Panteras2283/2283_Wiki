@@ -123,7 +123,7 @@ The CAN pins in PWR/BRIDGE are the same bus as S0. Don't plan them as two buses.
 
 ### Keep FD and classic apart
 
-All five ports can run CAN FD. A classic-only device will throw errors on an FD bus, so group devices by what they support.
+All five ports start in classic CAN, so Krakens and SPARKs can share one. If you turn on CAN FD for a port, keep only devices that support it there: a classic-only one causes errors. As of December 30, 2026, CTRE’s CAN FD on Systemcore is [experimental and only works on S2](https://api.ctr-electronics.com/changelog).
 
 <!-- menu: Connect -->
 

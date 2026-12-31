@@ -17,6 +17,8 @@ hooks: [hooks.py]
 nav:
   - Inicio: index.md
   - Primer día: primer-dia/index.md
+  - Comandos: comandos/index.md
+  - Mapas: mapas/index.md
   - CAN: can/index.md
   - Cables: cables/index.md
   - Pits: pits/index.md
@@ -36,7 +38,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Primer día: First day, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables

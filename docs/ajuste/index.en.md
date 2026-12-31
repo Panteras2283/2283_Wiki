@@ -27,7 +27,7 @@ Slows down before arriving so it doesn’t overshoot. Mostly used on turrets, ar
 <!-- vista: si -->
 
 - Put the robot on blocks and keep hands, hair and cables away from the mechanism.
-- Have someone at the Driver Station. `Enter` disables. The space bar is the emergency stop, and the robot must be rebooted after it.
+- Have someone at the Driver Station. `Enter` disables. The space bar is the emergency stop. In 2026 the roboRIO must be rebooted after it. In 2027 it only works while the robot is enabled, and you clear it with `Esc` + `I` for 1 second.
 - Turn on position (soft) limits and current limits before testing a turret, arm or elevator. Arms and elevators can drop when you release the button, so support them.
 
 <!-- vista: no -->
@@ -44,6 +44,8 @@ This lets you change the numbers from the dashboard without deploying again. The
 ### 1. In the subsystem
 
 Add this to the class, with your motor in the `motor` variable. If the class already has a constructor or `periodic()`, merge the contents. The `import` lines go at the top of the file.
+
+**roboRIO, 2026**
 
 ```java
 import com.ctre.phoenix6.configs.Slot0Configs;
@@ -85,18 +87,77 @@ public void periodic() {
 }
 ```
 
+**Systemcore, 2027**
+
+```java
+import com.ctre.phoenix6.CANBus;
+import com.ctre.phoenix6.configs.Slot0Configs;
+import com.ctre.phoenix6.controls.VelocityVoltage;
+import com.ctre.phoenix6.controls.VoltageOut;
+import com.ctre.phoenix6.hardware.TalonFX;
+import org.wpilib.command2.Command;
+import org.wpilib.command2.SubsystemBase;
+import org.wpilib.hardware.bus.CANPort;
+import org.wpilib.telemetry.Telemetry;
+import org.wpilib.tunable.TunableDouble;
+import org.wpilib.tunable.Tunables;
+
+private final TalonFX motor = new TalonFX(27, new CANBus(CANPort.CAN_S1));
+
+private final Slot0Configs gains = new Slot0Configs();
+private final VoltageOut volts = new VoltageOut(0);
+private final VelocityVoltage velocity = new VelocityVoltage(0);
+
+private final TunableDouble kS = Tunables.addDouble("Tune/kS", 0);
+private final TunableDouble kV = Tunables.addDouble("Tune/kV", 0);
+private final TunableDouble kP = Tunables.addDouble("Tune/kP", 0);
+private final TunableDouble kD = Tunables.addDouble("Tune/kD", 0);
+private final TunableDouble testVoltage = Tunables.addDouble("Tune/Volts", 0);
+private final TunableDouble target = Tunables.addDouble("Tune/Target", 0);
+
+public Command testVolts() {
+  return runEnd(() -> motor.setControl(volts.withOutput(testVoltage.get())), motor::stopMotor);
+}
+
+public Command testGains() {
+  return startRun(
+      () -> motor.getConfigurator().apply(
+          gains.withKS(kS.get()).withKV(kV.get()).withKP(kP.get()).withKD(kD.get())),
+      () -> motor.setControl(velocity.withVelocity(target.get())))
+      .finallyDo(motor::stopMotor);
+}
+
+@Override
+public void periodic() {
+  Telemetry.log("Tune/Speed", motor.getVelocity().getValueAsDouble());
+}
+```
+
+In the 2027 version, change the ID and port to yours and delete the `motor` you already had. We checked it against the WPILib 2027.1 beta source, but nobody has run it on a robot.
+
 ### 2. In RobotContainer
 
 Use two buttons that are free.
+
+**roboRIO, 2026**
 
 ```java
 operator.a().whileTrue(shooter.testVolts());
 operator.b().whileTrue(shooter.testGains());
 ```
 
+**Systemcore, 2027**
+
+```java
+operator.faceDown().whileTrue(shooter.testVolts());  // A
+operator.faceRight().whileTrue(shooter.testGains()); // B
+```
+
+The 2027 version is for a `CommandGamepad`, which names buttons by position.
+
 ### 3. On the dashboard
 
-In Elastic, add the values from `SmartDashboard/Tune` and show `Speed` as a graph. New gains are applied each time you press the button again.
+In Elastic, add the values from `SmartDashboard/Tune` and show `Speed` as a graph. In 2027 the values are in `Tunables/Tune` and the speed is in `Telemetry/Tune`. New gains are applied each time you press the button again.
 
 <!-- menu: Shooter -->
 

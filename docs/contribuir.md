@@ -17,6 +17,7 @@ No necesitas instalar nada. Todo se puede hacer desde GitHub.
 2. Para la versión en inglés, agrega `index.en.md` en la misma carpeta. Si no existe, el sitio muestra la versión en español.
 3. Agrega el artículo a `nav` en `mkdocs.yml` y a la lista de la página de inicio.
 4. Guarda las imágenes en una carpeta `img` junto al artículo.
+5. Si tienes la wiki en tu laptop, corre `python3 tools/wiki_map.py` en su carpeta (en Windows, `py tools/wiki_map.py`). Actualiza el mapa del repositorio y avisa si falta algo.
 
 ## Hacer que se vea bien
 
@@ -27,8 +28,11 @@ El sitio acomoda tu artículo solo: cada `##` es una sección, los `###` se pone
 - **Nombre corto en el menú:** pon `<!-- menu: Luces -->` una línea antes del `##`.
 - **Listas para palomear:** pon `<!-- vista: lista -->` antes de la lista. Las marcas se guardan en el celular de cada quien.
 - **Listas de sí y no:** pon `<!-- vista: si -->` o `<!-- vista: no -->` antes de la lista, con una línea en blanco en medio.
+- **Aviso rojo:** pon `<!-- vista: peligro -->` antes de una cita con `>` si el paso mueve el robot o borra trabajo.
+- **Comando por sistema:** escribe **Windows** en negritas y su bloque de código, luego **Mac y Linux** y el suyo. El sitio los junta en pestañas. También funciona con **roboRIO, 2026** y **Systemcore, 2027**.
+- **Comandos en dos columnas:** pon `<!-- vista: comandos -->` antes del `##`.
 
-Los dibujos animados están en `theme/assets/figuras.js`. El [artículo de Systemcore](systemcore/index.md) usa todo esto, así que sirve de ejemplo.
+Los dibujos animados están en `theme/assets/figuras.js`. El [artículo de Systemcore](systemcore/index.md) y los [comandos útiles](comandos/index.md) usan todo esto, así que sirven de ejemplo.
 
 ## Reglas
 

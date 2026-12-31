@@ -1,0 +1,262 @@
+# Mapa de la wiki
+
+[English](MAP.md) · **Español**
+
+> Generado por `python3 tools/wiki_map.py`. No lo edites a mano.
+
+## Dónde se cambia cada cosa
+
+| Para cambiar | Archivo |
+|---|---|
+| Lo que dice un artículo | `docs/<artículo>/index.md` (español) e `index.en.md` (inglés), siempre los dos |
+| El menú y los nombres de las páginas | `nav` y `nav_translations` en `mkdocs.yml` |
+| Las tarjetas de la página de inicio | La lista de `docs/index.md` y `docs/index.en.md`. El dibujo: `FOTO` en `theme/assets/figuras.js` |
+| Un dibujo animado | `theme/assets/figuras.js` (el dibujo y su texto en español en `ES`) y su nombre en `FIGS` en `hooks.py`. El PNG de `img/` es lo que se ve en GitHub |
+| Cómo el Markdown se vuelve el diseño | `hooks.py` |
+| Colores y acomodo | `theme/assets/panteras.css` |
+| Búsqueda, botón de copiar, pestañas, modo oscuro | `theme/assets/sitio.js` |
+| Encabezado y pie | `theme/main.html` |
+| Compilar y publicar | `.github/workflows/site.yml` |
+
+## Artículos
+
+### [Wiki de Panteras 2283](docs/index.md)
+
+`docs/index.md` · 27 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Artículos | Artículos | `#articulos` |
+| ¿Falta algo? | ¿Falta algo? | `#falta-algo` |
+
+### [Tu primer día en programación](docs/primer-dia/index.md)
+
+`docs/primer-dia/index.md` · 151 líneas, 2 tablas, 3 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Antes | Antes de empezar | `#antes-de-empezar` |
+| Instalar | Instala las herramientas | `#instala-las-herramientas` |
+| El código | Cómo piensa el robot | `#como-piensa-el-robot` |
+| Simular | Maneja a Hurakán en tu laptop | `#maneja-a-hurakan-en-tu-laptop` |
+| Cambiar | Haz tu primer cambio | `#haz-tu-primer-cambio` |
+| Enviar | Manda tu cambio al equipo | `#manda-tu-cambio-al-equipo` |
+| Fallas | Si algo no funciona | `#si-algo-no-funciona` |
+| Reglas | Cuando ya sea un robot de verdad | `#cuando-ya-sea-un-robot-de-verdad` |
+| Sigue | Qué sigue | `#que-sigue` |
+
+### [Comandos útiles](docs/comandos/index.md)
+
+`docs/comandos/index.md` · 736 líneas, 4 tablas, 68 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Git diario | Tu cambio, de principio a fin | `#tu-cambio-de-principio-a-fin` |
+| Git al rescate | Git: cuando algo sale mal | `#git-cuando-algo-sale-mal` |
+| Compilar | Compila y simula | `#compila-y-simula` |
+| Al robot | Sube el código al robot | `#sube-el-codigo-al-robot` |
+| Conectar | ¿La laptop ve al robot? | `#la-laptop-ve-al-robot` |
+| Adentro | Entra al controlador | `#entra-al-controlador` |
+| Logs | Mira qué pasó en AdvantageScope | `#mira-que-paso-en-advantagescope` |
+| Librerías | Librerías y herramientas | `#librerias-y-herramientas` |
+| Mapas | Actualiza los mapas | `#actualiza-los-mapas` |
+| 2026 o 2027 | Lo que cambia entre 2026 y 2027 | `#lo-que-cambia-entre-2026-y-2027` |
+| Fallas | Si el comando falla | `#si-el-comando-falla` |
+| Nunca | Mejor no los uses | `#mejor-no-los-uses` |
+| Probado | Qué probamos y de dónde sale | `#que-probamos-y-de-donde-sale` |
+
+### [Mapas: dónde está cada cosa](docs/mapas/index.md)
+
+`docs/mapas/index.md` · 143 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué abrir | ¿Qué código abro? | `#que-codigo-abro` |
+| Repositorios | Todos los repositorios | `#todos-los-repositorios` |
+| CAN | Qué motor es cada ID | `#que-motor-es-cada-id` |
+| El código | De Laguna a 2027 | `#de-laguna-a-2027` |
+| La wiki | ¿Qué página me sirve? | `#que-pagina-me-sirve` |
+
+### [CAN: cómo funciona, cómo cablearlo y cómo repararlo](docs/can/index.md)
+
+`docs/can/index.md` · 228 líneas, 4 tablas, 2 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cómo funciona | Todos escuchan, uno responde | `#todos-escuchan-uno-responde` |
+| Dos cables | Por qué son dos cables | `#por-que-son-dos-cables` |
+| Cablear | Cómo cablearlo | `#como-cablearlo` |
+| Puntas | Dónde está cada terminador | `#donde-esta-cada-terminador` |
+| Medir | El multímetro te dice qué pasa | `#el-multimetro-te-dice-que-pasa` |
+| Reparar | Encuentra la falla | `#encuentra-la-falla` |
+| Síntomas | Qué ves y qué significa | `#que-ves-y-que-significa` |
+| Tráfico | El bus también se llena | `#el-bus-tambien-se-llena` |
+| Código | Avisa si falta un dispositivo | `#avisa-si-falta-un-dispositivo` |
+| Hurakán | El mapa de Hurakán | `#el-mapa-de-hurakan` |
+| Reglas | Para que no falle en competencia | `#para-que-no-falle-en-competencia` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Cables: ruta, sujeción y reparación](docs/cables/index.md)
+
+`docs/cables/index.md` · 188 líneas, 4 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La idea | El jalón nunca llega al conector | `#el-jalon-nunca-llega-al-conector` |
+| Planea | Planea la ruta antes de cortar | `#planea-la-ruta-antes-de-cortar` |
+| Grosor | Qué cable va en cada lugar | `#que-cable-va-en-cada-lugar` |
+| Lo que se mueve | Cables en algo que se mueve | `#cables-en-algo-que-se-mueve` |
+| Sujetar | Con qué sujetarlos | `#con-que-sujetarlos` |
+| Puntas | Pela la punta correcta | `#pela-la-punta-correcta` |
+| Reparar | Repara un cable dañado | `#repara-un-cable-danado` |
+| Fallas | Qué te dice la falla | `#que-te-dice-la-falla` |
+| Revisión | Antes de cada partido | `#antes-de-cada-partido` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Lista de pits](docs/pits/index.md)
+
+`docs/pits/index.md` · 195 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Tiempo | Usa bien el tiempo | `#usa-bien-el-tiempo` |
+| Quién | Cada quien lo suyo | `#cada-quien-lo-suyo` |
+| Lista | Antes de cada partido | `#antes-de-cada-partido` |
+| Hurakán | Hurakán: acomódalo antes de encender | `#hurakan-acomodalo-antes-de-encender` |
+| Se rompió | Algo se rompió | `#algo-se-rompio` |
+| Fallas | Fallas comunes | `#fallas-comunes` |
+| Qué llevar | Qué llevar a los pits | `#que-llevar-a-los-pits` |
+| Bitácora | Anota cada falla | `#anota-cada-falla` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Baterías: carga, prueba y cuidado](docs/baterias/index.md)
+
+`docs/baterias/index.md` · 156 líneas, 4 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Ciclo | De un partido al siguiente | `#de-un-partido-al-siguiente` |
+| Voltaje | Qué te dice el voltaje | `#que-te-dice-el-voltaje` |
+| Salud | Cómo saber si es buena | `#como-saber-si-es-buena` |
+| Etiqueta | Etiqueta y registra cada una | `#etiqueta-y-registra-cada-una` |
+| Levantarla | Nunca la levantes de los cables | `#nunca-la-levantes-de-los-cables` |
+| Terminales | Conecta bien las terminales | `#conecta-bien-las-terminales` |
+| Fallas | Qué puede estar pasando | `#que-puede-estar-pasando` |
+| Seguridad | Si gotea o está rota | `#si-gotea-o-esta-rota` |
+| Lista | Lista rápida | `#lista-rapida` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
+
+`docs/tornillos/index.md` · 170 líneas, 4 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Leer la medida | Qué significa #10-32 × 1" | `#que-significa-10-32-1` |
+| Cuáles usamos | Las medidas que vas a encontrar | `#las-medidas-que-vas-a-encontrar` |
+| Brocas | Qué broca usar | `#que-broca-usar` |
+| No los mezcles | Se parecen, pero no son iguales | `#se-parecen-pero-no-son-iguales` |
+| Cabezas | Tipos de cabeza | `#tipos-de-cabeza` |
+| Largo | Escoge el largo | `#escoge-el-largo` |
+| Que no se suelten | Para que no se suelten | `#para-que-no-se-suelten` |
+| Problemas | Cuando algo sale mal | `#cuando-algo-sale-mal` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Ajusta un mecanismo](docs/ajuste/index.md)
+
+`docs/ajuste/index.md` · 245 líneas, 2 tablas, 4 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La idea | Primero predice, luego corrige | `#primero-predice-luego-corrige` |
+| Seguridad | Antes de mover algo | `#antes-de-mover-algo` |
+| Preparar | Prepara el código de prueba | `#prepara-el-codigo-de-prueba` |
+| Shooter | Ajusta un shooter o un rodillo | `#ajusta-un-shooter-o-un-rodillo` |
+| Posición | Ajusta una torreta, un brazo o un elevador | `#ajusta-una-torreta-un-brazo-o-un-elevador` |
+| Hurakán | Los números de Hurakán | `#los-numeros-de-hurakan` |
+| Fallas | Qué te dice la gráfica | `#que-te-dice-la-grafica` |
+| Guardar | Guarda lo que encontraste | `#guarda-lo-que-encontraste` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Guía rápida para configurar Systemcore](docs/systemcore/index.md)
+
+`docs/systemcore/index.md` · 349 líneas, 4 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Lo básico | Seis cosas que debes saber antes de tocar un cable | `#seis-cosas-que-debes-saber-antes-de-tocar-un-cable` |
+| Primer arranque | Primer arranque, de la caja a habilitado | `#primer-arranque-de-la-caja-a-habilitado` |
+| Cableado | Todo el robot en una página | `#todo-el-robot-en-una-pagina` |
+| Pines | Qué va en cada conector | `#que-va-en-cada-conector` |
+| CAN | CAN: una línea, dos extremos, 60 ohms | `#can-una-linea-dos-extremos-60-ohms` |
+| Conexión | Puedes probar sin el radio del robot | `#puedes-probar-sin-el-radio-del-robot` |
+| Apps | Usa tus herramientas desde el robot | `#usa-tus-herramientas-desde-el-robot` |
+| Luces | Primero mira las luces | `#primero-mira-las-luces` |
+| Solución de fallas | ¿No conecta? Sigue esta lista | `#no-conecta-sigue-esta-lista` |
+| Buenas prácticas | Buenas prácticas | `#buenas-practicas` |
+| Enlaces | Descargas y enlaces | `#descargas-y-enlaces` |
+| Reglas | Revisa esto después del kickoff del 9 de enero de 2027 | `#revisa-esto-despues-del-kickoff-del-9-de-enero-de-2027` |
+
+### [Código de competencia](docs/codigo/index.md)
+
+`docs/codigo/index.md` · 189 líneas, 8 tablas, 1 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Rápido | Abre el código en un clic | `#abre-el-codigo-en-un-clic` |
+| 2026 Hurakán | 2026: Hurakán | `#2026-hurakan` |
+| 2025 Reefscape | 2025: Reefscape | `#2025-reefscape` |
+| 2024 Ocelote | 2024: Ocelote | `#2024-ocelote` |
+| Qué cambió | Qué cambió de un año a otro | `#que-cambio-de-un-ano-a-otro` |
+| Abrirlo | Ábrelo en tu laptop | `#abrelo-en-tu-laptop` |
+| Más código | Pretemporada y pruebas | `#pretemporada-y-pruebas` |
+
+### [Cómo contribuir](docs/contribuir.md)
+
+`docs/contribuir.md` · 42 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Corregir un artículo | Corregir un artículo | `#corregir-un-articulo` |
+| Escribir un artículo nuevo | Escribir un artículo nuevo | `#escribir-un-articulo-nuevo` |
+| Hacer que se vea bien | Hacer que se vea bien | `#hacer-que-se-vea-bien` |
+| Reglas | Reglas | `#reglas` |
+
+## Dibujos
+
+| Nombre | Se usa en |
+|---|---|
+| `alivio` | cables |
+| `appmap` | systemcore |
+| `bad` | can, systemcore |
+| `borne` | baterias |
+| `bus` | can |
+| `busca` | can |
+| `cabezas` | tornillos |
+| `cadena` | cables |
+| `calibres` | cables |
+| `camino` | primer-dia |
+| `carrera` | primer-dia |
+| `cero` | pits |
+| `ciclo` | baterias |
+| `cualrepo` | mapas |
+| `decide` | pits |
+| `dev` | systemcore |
+| `elevador` | codigo |
+| `envio` | primer-dia |
+| `equipo` | pits |
+| `flujogit` | comandos |
+| `good` | can, systemcore |
+| `hurakan` | codigo |
+| `largo` | tornillos |
+| `levanta` | baterias |
+| `medida` | tornillos |
+| `pelar` | cables |
+| `posicion` | ajuste |
+| `robot` | mapas, can |
+| `roscas` | tornillos |
+| `senal` | can |
+| `velocidad` | ajuste |
+| `voltaje` | baterias |
+| `vuelta` | pits |
+| `wire` | systemcore |

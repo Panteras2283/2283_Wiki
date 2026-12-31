@@ -102,7 +102,7 @@ No ves ningún terminador. Revisa que tus puntas estén tocando el bus.
 Un cable roto suele dejar fuera a todo lo que está después. Busca entre el último que responde y el primero que falta.
 
 1. **Mira las luces.** Anota cuáles dispositivos marcan error de CAN. La tabla de abajo dice qué significa cada una.
-2. **Haz la lista.** Abre Phoenix Tuner X para lo de CTRE y REV Hardware Client para lo de REV. Compara con tu lista de IDs.
+2. **Haz la lista.** Abre Phoenix Tuner X para lo de CTRE y REV Hardware Client 2 para lo de REV. Compara con tu lista de IDs.
 3. **Descarta la corriente.** Si falta uno solo y está apagado, revisa su breaker y sus cables rojo y negro.
 4. **Mide.** Apaga y busca los 60 Ω.
 5. **Parte el bus a la mitad.** Desconéctalo en medio y mide cada mitad. Cada una debe marcar 120 Ω. La que no, tiene la falla. Repite en esa mitad.
@@ -139,7 +139,7 @@ Un cable roto suele dejar fuera a todo lo que está después. Busca entre el úl
 
 ### Más de 90 % | Peligro
 
-CTRE advierte que arriba de ese uso el bus puede portarse de forma impredecible. En 2026 lo ves en la pestaña CAN/Power de la Driver Station.
+CTRE advierte que arriba de ese uso el bus puede portarse de forma impredecible. En 2026 lo ves en la pestaña CAN/Power de la Driver Station. En 2027, abre `http://robot.local` en el navegador y entra a **System**.
 
 ### Pide menos | En el código
 
@@ -155,31 +155,50 @@ Usa más de un bus. Systemcore tiene cinco, y un corte en uno no afecta a los de
 
 Agrega esto al `periodic()` de cada subsistema con Kraken y ponlo en el dashboard. Si está en rojo antes del partido, todavía hay tiempo de arreglarlo.
 
+**roboRIO, 2026**
+
 ```java
 SmartDashboard.putBoolean("CAN/Shooter", motor.isConnected());
 ```
 
-El ID no basta: el código también debe decir en qué bus está. En Hurakán, el swerve usa el bus `Drivetrain` y lo demás el del roboRIO. En WPILib 2027, los dispositivos CAN también piden su puerto.
+**Systemcore, 2027**
+
+```java
+Telemetry.log("CAN/Shooter", motor.isConnected()); // import org.wpilib.telemetry.Telemetry;
+```
+
+El ID no basta: el código también debe decir en qué bus está. En Hurakán, el swerve usa el bus `Drivetrain` y lo demás el del roboRIO. En WPILib 2027 el puerto es obligatorio, y el orden cambia según la marca: `new TalonFX(27, new CANBus(CANPort.CAN_S1))`, pero `new SparkMax(CANPort.CAN_S1, 32, MotorType.kBrushless)`.
 
 <!-- menu: Hurakán -->
 
 ## El mapa de Hurakán
 
-Los 23 dispositivos que usó el código de Laguna, en dos buses. Haz una lista así para cada robot y pégala adentro. El orden es por ID, no por cableado.
+![Hurakán desde arriba: IDs del swerve en cada esquina, giroscopio al centro y los mecanismos en el otro bus](img/robot-es.png)
 
-| Bus | ID | Dispositivo |
-|---|---|---|
-| Drivetrain | 10, 11, 20 | Adelante izquierda: avance, giro, encoder |
-| Drivetrain | 13, 12, 21 | Adelante derecha: avance, giro, encoder |
-| Drivetrain | 15, 14, 18 | Atrás izquierda: avance, giro, encoder |
-| Drivetrain | 16, 17, 19 | Atrás derecha: avance, giro, encoder |
-| Drivetrain | 22 | Giroscopio |
-| roboRIO | 23, 30 | Pivotes del intake |
-| roboRIO | 25 | Torreta |
-| roboRIO | 26, 32 | Kicker |
-| roboRIO | 27, 29 | Shooter |
-| roboRIO | 28 | Spindexer |
-| roboRIO | 31, 33 | Rodillos del intake |
+En cada esquina: motor de avance, motor de giro y encoder (E). Las posiciones no muestran por dónde va el cable.
+
+Los 23 dispositivos que usó el código de Laguna, en dos buses. Haz una lista así para cada robot y pégala adentro. Están agrupados por mecanismo, no en el orden del cable.
+
+| Bus | ID | Dispositivo | Tipo |
+|---|---|---|---|
+| Drivetrain | 10, 11, 20 | Adelante izquierda: avance, giro, encoder | TalonFX, TalonFX, CANcoder |
+| Drivetrain | 13, 12, 21 | Adelante derecha: avance, giro, encoder | TalonFX, TalonFX, CANcoder |
+| Drivetrain | 15, 14, 18 | Atrás izquierda: avance, giro, encoder | TalonFX, TalonFX, CANcoder |
+| Drivetrain | 16, 17, 19 | Atrás derecha: avance, giro, encoder | TalonFX, TalonFX, CANcoder |
+| Drivetrain | 22 | Giroscopio | Pigeon 2 |
+| roboRIO | 23, 30 | Pivotes del intake | TalonFX |
+| roboRIO | 31, 33 | Rodillos del intake | TalonFX |
+| roboRIO | 25 | Torreta | TalonFX |
+| roboRIO | 26 | Kicker | TalonFX |
+| roboRIO | 32 | Rodillo del kicker | SPARK MAX |
+| roboRIO | 27, 29 | Shooter | TalonFX |
+| roboRIO | 28 | Spindexer | SPARK Flex |
+
+Los SPARK salen en REV Hardware Client 2 y todo lo demás en Phoenix Tuner X. En Systemcore, usa Phoenix Tuner X Preview. TalonFX es el controlador que traen adentro los Kraken y los Falcon.
+
+### En Systemcore
+
+Los IDs son los mismos. En [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), que sigue en borrador, el swerve se queda en la CANivore y los mecanismos pasan del roboRIO al puerto S1. Falta confirmar ese puerto con el cableado.
 
 <!-- menu: Reglas -->
 

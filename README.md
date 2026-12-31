@@ -2,11 +2,21 @@
 
 ![Panteras 2283](docs/img/banner.svg)
 
-Wiki del equipo Panteras 2283 (FRC), en español e inglés.
+Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el sitio: **[panteras2283.github.io/2283_Wiki](https://panteras2283.github.io/2283_Wiki/)**.
 
 | Artículo | Español | English |
 |---|---|---|
+| Primer día | [Leer](docs/primer-dia/index.md) | [Read](docs/primer-dia/index.en.md) |
+| Comandos útiles | [Leer](docs/comandos/index.md) | [Read](docs/comandos/index.en.md) |
+| Mapas | [Leer](docs/mapas/index.md) | [Read](docs/mapas/index.en.md) |
+| CAN | [Leer](docs/can/index.md) | [Read](docs/can/index.en.md) |
+| Cables | [Leer](docs/cables/index.md) | [Read](docs/cables/index.en.md) |
+| Lista de pits | [Leer](docs/pits/index.md) | [Read](docs/pits/index.en.md) |
+| Baterías | [Leer](docs/baterias/index.md) | [Read](docs/baterias/index.en.md) |
+| Tornillos | [Leer](docs/tornillos/index.md) | [Read](docs/tornillos/index.en.md) |
+| Ajuste | [Leer](docs/ajuste/index.md) | [Read](docs/ajuste/index.en.md) |
 | Systemcore | [Leer](docs/systemcore/index.md) | [Read](docs/systemcore/index.en.md) |
+| Código | [Leer](docs/codigo/index.md) | [Read](docs/codigo/index.en.md) |
 | Cómo contribuir | [Leer](docs/contribuir.md) | [Read](docs/contribuir.en.md) |
 
 ## Ver el sitio en tu computadora
@@ -21,3 +31,7 @@ Luego abre `http://127.0.0.1:8000`.
 ## Publicar el sitio
 
 Cada cambio en `main` revisa que el sitio compile. Solo se publica en GitHub Pages si el repositorio es público y Pages está activado con **GitHub Actions** como fuente.
+
+## Editar con Claude
+
+[`CLAUDE.md`](CLAUDE.md) tiene las reglas y [`MAP.md`](MAP.md) el mapa del repositorio, en inglés. En español: [`CLAUDE.es.md`](CLAUDE.es.md) y [`MAP.es.md`](MAP.es.md).
