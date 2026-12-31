@@ -1,0 +1,21 @@
+// Dibujos de Brownout. Los mΩ de caminoohm son los de la tabla de la calculadora: si cambian ahí, cambia también aquí.
+{
+const {R,T,L,F,C,P,FIG,ES,tr,fondo}=WIKI,{G,O,t,cab,fl,ojo,bien,mal,ROJO,NEG,NAR,AZ,CU,GRIS}=P,bg='var(--bg)',FI='#f0c63c';
+Object.assign(ES,{"New battery":"Batería nueva","Used battery":"Batería usada","Old battery":"Batería vieja","4 AWG cable":"Cable 4 AWG","6 AWG cable":"Cable 6 AWG","SB50 connector":"Conector SB50","120 A main breaker":"Interruptor 120 A","Four lugs":"Cuatro terminales","Factory supply limit":"Límite de supply de fábrica","The example in the code":"El ejemplo del código","40 A after 1 s at the limit":"40 A después de 1 s en el límite","Rinse":"Enjuaga","15 min, no pause":"15 min, sin parar","Doctor, right away":"Médico, de inmediato","time":"tiempo"});
+// barra de voltaje de 0 a 12.7 con los límites; v es hasta dónde llega
+const barra=(v,c,u=6.75)=>{const y=w=>+(164-w*11).toFixed(1);return R(30,y(12.7),58,140,'var(--soft)',C,6,4)+R(32,y(v),54,v*11-2,c,'none',4)+L(`M22 ${y(u)}H166`,'var(--red)',5,'stroke-dasharray="9 7"')+T(98,y(u)-9,u+' V',25,'var(--red)','start',700)},
+motor=()=>P.talon(178,58,1.05);
+WIKI.pasos('umbrales',[
+()=>barra(12.7,'#1b7a3c')+P.mk(186,58,.56),
+()=>barra(6.4,'#cf2e22')+motor()+mal(272,124),
+()=>barra(8.6,'#f0a03c',7.5)+fl('M59 150V104',59,94,-90,'#fff')+motor()+bien(272,124)],'');
+const ic=[()=>P.mk(4,10,.2),()=>P.mk(4,10,.2),()=>P.mk(4,10,.2),()=>cab('M2 26H44',ROJO,13),()=>cab('M2 26H44',ROJO,9),()=>P.sb50(12,14,.32),()=>P.principal(2,10,.36),()=>cab('M2 26H16',ROJO,8)+O(32,26,10,'#c7c7c7','#333',3)+O(32,26,4,bg,'#333',2)];
+FIG.caminoohm=['-8 -8 464 450',()=>fondo(464,450)+[['New battery',11],['Used battery',20],['Old battery',30],['4 AWG cable',.98],['6 AWG cable',1.56],['SB50 connector',.4],['120 A main breaker',.7],['Four lugs',.4]].map(([n,v],i)=>{const y=4+54*i+(i>2?6:0),w=v*4.9;return G(0,y,1,ic[i]())+T(52,y+32,n,17.5,C,'start',600)+R(226,y+12,w.toFixed(1),28,i<3?'#cf2e22':'#f0a03c','none',2)+T(226+w+8,y+33,v.toFixed(i<3?0:2)+' mΩ',18,C,'start',600)}).join('')+L('M0 167H448','var(--line)',2)];
+WIKI.pasos('corrientes',[
+()=>P.talon(16,58,1.5)+`<g class="onda">${L('M72 46q-9-12 0-24M102 46q-9-12 0-24M132 46q-9-12 0-24','var(--red)',6)}</g>`+`<g class="gira" style="animation-duration:3s">${O(230,100,44,'#333','#111',5)+L('M230 62V138M192 100H268','#8c8c8c',6)}</g>`,
+()=>P.mk(12,62,.64)+cab('M108 66V40H190V60',ROJO,11)+F('M108 66V40H190V60',4)+R(170,60,112,96,'#414042','#141414',7,4)+R(188,76,76,40,NAR,'#8a3a0c',5,3)+t(226,105,'40',26,'#111')+t(226,144,'PDH',22),
+()=>P.mk(8,86,.46)+T(50,68,'40 A',32,'var(--red)','middle',700)+cab('M100 128H192',ROJO,7)+F('M100 128H192',3)+R(116,70,62,38,AZ,'#1a3f80',8,3)+t(147,97,'50%',25)+P.talon(184,96,1.08)+T(246,82,'80 A',32,C,'middle',700)],'');
+FIG.fabrica=['-8 -8 464 286',()=>fondo(464,286)+L('M52 16V222H440',C,4)+T(44,60,'70',21,C,'end',600)+T(44,132,'40',21,C,'end',600)+T(44,20,'A',21,C,'end',600)+L('M54 125H440',AZ,4,'stroke-dasharray="11 9"')+L('M54 53H168V125H436','#cf2e22',9)+L('M168 222V210','var(--ink)',4)+T(168,248,'1 s',21,C,'middle',600)+T(436,248,'time',18,'var(--mut)','end')+T(182,48,'Factory supply limit',20,'var(--red)','start',600)+T(182,74,'40 A after 1 s at the limit',17,'var(--red)','start')+T(182,158,'The example in the code',20,'var(--blue)','start',600)+T(182,184,'40 A',20,'var(--blue)','start',600)];
+FIG.ojos=['-8 -8 464 196',()=>fondo(464,196)+[['Rinse',()=>`<path d="M14 92Q68 44 122 92Q68 140 14 92z" fill="#fff" stroke="${C}" stroke-width="5"/>`+O(68,92,20,'#6b4a2a','#222',3)+O(68,92,8,'#111')+`<g class="onda">${L('M34 14V52M57 10V40M80 10V40M103 14V52',AZ,6)}</g>`],['15 min, no pause',()=>O(68,72,48,bg,C,5)+`<path d="M68 72V30A42 42 0 0 1 110 72z" fill="${AZ}"/>`+L('M68 72V34M68 72H102',C,5)],['Doctor, right away',()=>R(20,30,96,84,'#fff','#333',10,4)+R(58,44,20,56,'#cf2e22','none',2)+R(40,62,56,20,'#cf2e22','none',2)]].map(([n,g],i)=>R(152*i,0,144,180,bg,'var(--line)',10,2)+G(152*i+4,6,1,g())+tr(n).split(', ').map((l,k,a)=>`<text x="${152*i+72}" y="${(a.length>1?144:154)+22*k}" font-size="17" font-weight="600" fill="currentColor" text-anchor="middle">${l}</text>`).join('')).join('')];
+WIKI.pinta();
+}

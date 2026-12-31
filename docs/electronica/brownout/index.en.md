@@ -12,6 +12,8 @@ Calculated example: the robot asks for 165 A with a used battery and 4 AWG cable
 
 ## Most of it is lost inside the battery
 
+![Voltage bar: full, below 6.75 V with the motors off, and back at 7.5 V with the motors on](img/umbrales-en.png)
+
 ### 12.7 V | Full and at rest
 
 Charged, with nothing connected, it reads 12.7 to 13.5 V.
@@ -45,11 +47,15 @@ Pick a battery, how many motors are pushing and how many amps each one pulls.
 
 The math is voltage = 12.7 − amps × mΩ ÷ 1000. One mΩ is a thousandth of an ohm. It adds 5 A for Systemcore, radio and lights, which is an assumption.
 
+![Resistance of each part as bars: the battery, 11 to 30 mΩ, weighs far more than the cables, connector, breaker and lugs](img/caminoohm-en.png)
+
 > This is the best case, and we haven’t compared it with one of our robots yet. A loose lug or several seconds of pushing lowers the voltage more. WPILib warns that 240 A for more than a second or two is likely to cause trouble, even with a fresh battery.
 
 <!-- menu: Two currents -->
 
 ## The motor and the battery don’t see the same current
+
+![Stator in the motor, supply from the battery, and at 50% output 80 A in the motor is 40 A from the battery](img/corrientes-en.png)
 
 ### Stator | In the motor
 
@@ -75,9 +81,13 @@ motor.getConfigurator().apply(config);
 
 40 is an example. Test yours and check that the mechanism still does its job.
 
+![Factory supply limit: 70 A, then 40 A after one second at the limit. The example in the code is always 40 A](img/fabrica-en.png)
+
 <!-- menu: The battery -->
 
 ## Rule out the battery first
+
+![Measure the voltage, test the resistance and charge at the current it asks for](img/descarta-en.png)
 
 - **Is it charged?** [Measure its voltage](../voltaje/index.md) and compare it with [what the number tells you](../../baterias/index.md#what-the-voltage-tells-you).
 - **Is it healthy?** Its internal resistance tells you. A multimeter can’t measure it: use a tester and the table in [Batteries](../../baterias/index.md#how-to-know-if-its-good). Its 0.015 Ω are the 15 mΩ here.
@@ -85,11 +95,17 @@ motor.getConfigurator().apply(config);
 
 > Leaking or broken? Tell an adult and follow [these steps](../../baterias/index.md#if-it-leaks-or-is-broken). If acid gets in the eyes, rinse for 15 minutes without stopping, under the eyelids too, and get medical help right away.
 
+![Acid in the eyes: rinse, 15 minutes without a pause, and see a doctor right away](img/ojos-en.png)
+
 <!-- menu: In the pit -->
 
 ## The robot is jerky: check in this order
 
-Look at the Systemcore STATUS light. Very fast red means a brownout or a CAN fault, and its screen says which. If everything went dark, start at step 2.
+Look at the Systemcore STATUS light. Fast red means a brownout or a CAN fault. By eye they look alike: its screen says which. If everything went dark, start at step 2.
+
+![STATUS light: very fast blinking is a brownout, fast is a CAN fault](img/statusluz-en.png)
+
+![Swap the battery, look for a lug that turns, move the mechanism by hand, lower the limit and don’t move everything at once](img/tirones-en.png)
 
 1. **Swap the battery.** It is the fastest step and helps the most. Try again with one you know is good.
 2. **Look for a loose joint.** Turn off the main breaker and unplug the battery. Wiggle the lugs on the battery, main breaker and distribution. If one turns, tighten it. If it looks brown, replace it.

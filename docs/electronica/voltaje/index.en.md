@@ -6,11 +6,15 @@ Six steps with the multimeter. Watch it once, then do it yourself.
 
 ![How to measure voltage in six steps: black in COM and red in VΩ, dial on volts, black to black, red to red, read 12.8 and take the probes out](img/medirvolts-en.gif)
 
+![Used battery: wait 30 minutes. Freshly charged battery: wait 4 hours](img/voltantes-en.png)
+
 First, unplug the battery from the robot. Wait 30 minutes if you just used it, or 4 hours if you just charged it: otherwise the number is misleading.
 
 <!-- menu: Steps -->
 
 ## Now you do it
+
+![Black in COM and red in VΩ, dial on V⎓ 20, black to black, red to red, read 12.8 and take the probes out one at a time](img/volthazlo-en.png)
 
 1. **Plug in the leads.** Black in COM and red in VΩ. Never in 10A.
 2. **Turn the dial to volts.** It is the V with a line and dots, or it says DCV. If it has numbers, pick 20.
@@ -23,6 +27,10 @@ First, unplug the battery from the robot. Wait 30 minutes if you just used it, o
 
 ## What the number means
 
+![12.8 is full, 13.9 just charged, 12.3 charge it, 0.00 no contact or wrong dial, −12.8 swapped tips or a miswired battery](img/voltdice-en.png)
+
+<!-- vista: detalle -->
+
 | Reads | What is happening |
 |---|---|
 | 12.7 to 13.5 V | It is full |
@@ -30,6 +38,8 @@ First, unplug the battery from the robot. Wait 30 minutes if you just used it, o
 | Less than 12.7 V | Charge it |
 | Almost 0 | A tip isn’t touching metal, or the dial isn’t on volts. Measure again |
 | A minus sign, like −12.8 | Your probes are swapped. If not, the battery is wired wrong: don’t plug it in, and tell someone |
+
+> **Still a minus sign with the probes right?** The battery is wired wrong. Don’t plug it in, and tell someone.
 
 <!-- menu: Next -->
 
