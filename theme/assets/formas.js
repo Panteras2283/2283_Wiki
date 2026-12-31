@@ -60,13 +60,13 @@ forma('dev',{cel:['-8 -8 465 998',()=>{const s=FIG.dev[1]();return T(0,16,'Left 
 {const par=(a,b,w=5)=>L(a,'var(--red)',w)+L(b,'var(--blk)',w)+F(a,3)+F(b,3,1),red=(d,w=6)=>L(d,'var(--blue)',w)+F(d,3),p=(x,y,t,a='middle')=>T(x,y,t,16,'#fff',a,600);
 forma('wire',{cel:['-8 -8 464 992',()=>fondo(464,992)+
 par('M130 34H390V126','M130 66H364V126',8)+box(0,8,130,84,'Battery','12 V')+R(176,10,150,48,'var(--soft)',C,8)+T(251,40,'120 A main',18,C,'middle',600)+T(251,96,'Main breaker',17)+
-tw('M196 160H150')+tw('M72 196V222')+tw('M72 276V302')+tw('M72 380V426')+box(0,140,150,56,'More drive')+box(0,220,150,56,'Encoders')+box(0,300,150,80,'Drive motor','controllers')+renglones(166,268,'CAN bus S1,|one daisy chain',18,C,'start')+
+tw('M196 160H150')+tw('M72 196V222')+tw('M72 276V302')+tw('M72 380V426')+box(0,140,150,56,'More drive')+box(0,220,150,56,'Encoders')+box(0,300,150,80,'Drive motor','controllers')+renglones(160,268,'CAN bus S1,|one daisy chain',16,C,'start')+
 par('M302 214V426','M318 214V426')+T(290,398,'18 AWG',17,C,'end')+par('M420 214V646','M436 214V646')+renglones(410,340,'Radio|power',17,C,'end')+
 box(200,126,248,88,'','')+T(324,158,'Power distribution',19,C,'middle',600)+T(324,181,'120 Ω terminator on',16)+T(324,202,'end of bus S1',16)+
 tw('M22 560V796')+par('M66 560V772H222V796','M74 560V764H230V796',4)+red('M112 560V744H376V796')+red('M322 560V646',7)+
 R(0,430,392,130,'#141414','#8c8c8c',10,3)+T(196,504,'Systemcore',26,'#fff','middle',600)+p(75,452,'S1')+p(310,452,'PWR')+p(25,548,'S2')+p(68,548,'RSL')+p(114,548,'USB')+p(322,548,'ETH')+
 T(310,590,'Ethernet',17,C,'end')+T(310,611,'to RIO port',16,C,'end')+T(310,632,'V1 radio: to AUX2',16,'var(--red)','end',600)+
-L('M292 700H272','var(--blue)',5,'class="aire"')+box(296,650,152,76,'Robot radio','VH-109')+R(128,650,144,76,'var(--soft)',C,8)+T(200,685,'Driver laptop',16.5,C,'middle',600)+T(200,708,'field Wi-Fi link',16)+
+L('M292 700H276','var(--blue)',5,'class="aire"')+box(296,650,152,76,'Robot radio','VH-109')+R(120,650,154,76,'var(--soft)',C,8)+T(197,685,'Driver laptop',16,C,'middle',600)+T(197,708,'field Wi-Fi link',15)+
 tw('M66 860V888')+box(0,800,140,64,'Arm devices','bus S2')+R(0,890,140,32,'var(--hero)','none',6)+T(70,912,'120 Ω at the end',16,'var(--heroink)')+box(154,800,140,64,'Signal light','10 V')+box(308,800,140,64,'USB camera')+
 [['Battery +','var(--red)'],['Battery −','var(--blk)'],['Network, USB','var(--blue)'],['CAN high','var(--can)'],['CAN low','var(--grn)']].map(([t,c],i)=>{const x=4+i%3*146,y=i<3?946:970;return L(`M${x} ${y-6}h22`,c,7)+T(x+30,y,t,16,C,'start')}).join('')]})}
 
