@@ -144,3 +144,6 @@ ul.palomea{list-style:none;padding:0;margin:8px 0 0}.palomea li{margin:0;border-
 @media print{[data-mas]{-webkit-mask-image:none;mask-image:none}}
 /* primer-dia: cinco pantallas con letreros van en tres columnas, para que se lean en laptop */
 @media(min-width:1000px){:is(#instala-las-herramientas,#install-the-tools,#si-algo-no-funciona,#if-something-doesnt-work) :is(.steps,.dibujos){grid-template-columns:repeat(3,1fr)}}
+/* Mapas: lista de enlaces con dibujo; se toca todo el renglón y en el celular el texto queda en su columna, junto al dibujo */
+.ln.dibujos li{position:relative}.ln.dibujos li>a::after{content:"";position:absolute;inset:0}
+@media(max-width:640px){.ln.dibujos{gap:0}.ln.dibujos li{display:grid;grid-template-columns:42% minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 14px;padding:10px 0}.ln.dibujos .paso{float:none;width:100%;grid-area:1/1/3/2;margin:0;align-self:start}.ln.dibujos li>a{grid-area:1/2;overflow-wrap:anywhere}.ln.dibujos .mut{grid-area:2/2;overflow-wrap:anywhere}}
