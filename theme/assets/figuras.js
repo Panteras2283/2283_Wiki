@@ -201,8 +201,8 @@ L('M34 58V190M23 72L34 56L45 72M23 176L34 192L45 176','#fff',4)+T(54,112,'Voltag
 T(388,156,'Current',21,C,'middle',700)+T(388,179,'How much flows',15,C)+T(288,290,'Resistance',21,C,'middle',700)+T(288,312,'What gets in the way',15,C)+L('M288 240V266',C,3)};
 // atrás de un Kraken: qué cable va en cada tornillo
 const kraken=()=>{const g=(x,y,r,c)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="#c9c9c9" stroke="#000" stroke-width="2"/><path d="M${x-r*.5} ${y}H${x+r*.5}M${x-r*.25} ${y-r*.43}L${x+r*.25} ${y+r*.43}M${x+r*.25} ${y-r*.43}L${x-r*.25} ${y+r*.43}" stroke="#333" stroke-width="2.5"/>`;return fondo(464,316)+
-L('M66 96V-4','#cf2e22',13)+L('M166 96V-4','#000',13)+L('M166 96V-4','#777',3)+`<circle cx="116" cy="162" r="112" fill="#1d1d1d" stroke="#8c8c8c" stroke-width="3"/>`+L('M66 104V60','#cf2e22',13)+L('M166 104V60','#000',13)+L('M166 104V60','#777',3)+
-`<circle cx="66" cy="112" r="21" fill="#d98b4a" stroke="#000" stroke-width="2"/><circle cx="166" cy="112" r="21" fill="#d98b4a" stroke="#000" stroke-width="2"/>`+g(66,112,13)+g(166,112,13)+T(66,160,'+',26,'#fff','middle',700)+T(166,160,'−',26,'#fff','middle',700)+
+L('M166 96V-4','#cf2e22',13)+L('M66 96V-4','#000',13)+L('M66 96V-4','#777',3)+`<circle cx="116" cy="162" r="112" fill="#1d1d1d" stroke="#8c8c8c" stroke-width="3"/>`+L('M166 104V60','#cf2e22',13)+L('M66 104V60','#000',13)+L('M66 104V60','#777',3)+
+`<circle cx="66" cy="112" r="21" fill="#d98b4a" stroke="#000" stroke-width="2"/><circle cx="166" cy="112" r="21" fill="#d98b4a" stroke="#000" stroke-width="2"/>`+g(66,112,13)+g(166,112,13)+T(66,160,'−',26,'#fff','middle',700)+T(166,160,'+',26,'#fff','middle',700)+
 L('M88 216V300','#f0c63c',6)+L('M144 216V300','#3aa35c',6)+g(88,212,9)+g(144,212,9)+T(116,192,'CAN',16,'#fff','middle',600)+
 L('M190 112H244',C,3)+T(254,92,'Power',21,C,'start',700)+T(254,117,'10 AWG wire',16,C,'start')+T(254,140,'Torx T10, 0.9 N·m',16,C,'start')+L('M158 212H244',C,3)+T(254,204,'CAN',21,C,'start',700)+T(254,229,'22 AWG, twisted',16,C,'start')+T(254,252,'Torx T8, 0.6 N·m',16,C,'start')};
 // sensor de barrera: la señal con y sin pieza

@@ -6,7 +6,7 @@ Hurakán uses Kraken motors with their controller inside, and two REV motors wit
 
 ![Back of a Kraken: two large screws for red and black, at 0.9 N·m, and two small ones for CAN, at 0.6 N·m](img/kraken-en.png)
 
-The shape is a sketch. Look for the + and − symbols on yours.
+The shape is a sketch. − is on the left and + on the right, as in [WCP’s drawing](https://docs.wcproducts.com/welcome/electronics/kraken-x60/kraken-x60-+-talonfx/overview-and-features/wiring-and-modularity). Check the symbols on yours.
 
 <!-- menu: Which one -->
 
