@@ -52,7 +52,7 @@ _TEMAS = {
     "primerdia.js": "pdantes pdinstala pdcual pdorden pdsimula pdgira pdlinea pdotra pdenvia pdfallas pdsi pdno",
     "comandos.js": "",
     "mapas.js": "maabre maproyectos macarpeta maequipo marobots maaprender maherramientas maprueba maviejos maids mamecanismo masimula mamapa27 mafalta maindice maprograma mafalla macorriente maarma macompite",
-    "ajuste.js": "",
+    "ajuste.js": "ajidea ajsi ajparo ajno ajvuelta ajclase ajboton ajdash ajvel ajpos ajhurakan ajreduccion ajgrafica ajguarda ajunidades",
     "codigo.js": "",
     "systemcore.js": "",
     "contribuir.js": "",
