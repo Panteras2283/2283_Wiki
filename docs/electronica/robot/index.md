@@ -52,7 +52,7 @@ Es una propuesta. Sigue a [Systemcore_Playground](https://github.com/Panteras228
 | Interruptor principal | Nada. | [Cables](../../cables/index.md) |
 | PDH | Se queda. Su CAN va en S0, por el mismo conector que le da energía a Systemcore. | [Cables](../../cables/index.md) |
 | Systemcore | Reemplaza al roboRIO. Va directo al PDH, sin regulador. | [Systemcore](../../systemcore/index.md) |
-| Radio | Se queda. Activa **Enable SystemCore Mode**. Con un V1.5 o V2, Systemcore va en su puerto RIO o ROBOT. Con un V1 en el conector verde va en AUX2, y ya no queda puerto para las dos cámaras. | [Radio](../radio/index.md) |
+| Radio | Se queda. Activa **Enable SystemCore Mode**. Con un V1.5 o V2, Systemcore va en su puerto RIO o ROBOT. Con un V1 en el conector de 12 V va en AUX2, y ya no queda puerto para las dos cámaras. | [Radio](../radio/index.md) |
 | CANivore | Se queda en 2027. FIRST avisó que desde 2028 ya no podrá agregar buses. | [CAN](../../can/index.md) |
 | Pigeon 2 | Se queda, con firmware 27. Systemcore también trae un giroscopio adentro. | [Componentes](../componentes/index.md#pigeon-20-hacia-donde-apunta-el-robot) |
 | Swerve | Se queda, con firmware 27 en motores y CANcoder. | [Motores](../motores/index.md) |
@@ -116,7 +116,7 @@ El roboRIO por Systemcore, el firmware de todo lo de CTRE y los SPARK, y cómo s
 
 El switch, solo si el radio es V1.5 o V2: Systemcore usa su propio puerto y las dos cámaras usan AUX1 y AUX2. El fabricante del radio [recomienda no usar uno](https://frc-radio.vivid-hosting.net/overview/support/frequently-asked-questions).
 
-Con un V1 en el conector verde no alcanzan los puertos: Systemcore ocupa AUX2, porque por el puerto RIO [regresan 12 V](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html). Conserva el switch o aliméntalo con un inyector PoE, que deja libres AUX1 y AUX2. **Todavía no sabemos qué versión tenemos:** mira la etiqueta.
+Con un V1 en el conector de 12 V no alcanzan los puertos: Systemcore ocupa AUX2, porque por el puerto RIO [regresan 12 V](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html). Conserva el switch o aliméntalo con un inyector PoE, que deja libres AUX1 y AUX2. **Todavía no sabemos qué versión tenemos:** mira la etiqueta.
 
 ### 18 | Motores, y es el límite
 

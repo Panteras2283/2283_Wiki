@@ -69,7 +69,7 @@ Motor and motor controller power is left out for clarity. The bus split is an ex
 
 ### Radio power
 
-On a [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), use 12 V into the green connector, passive PoE into the RIO port, or both from the same source and voltage. A [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) puts out 18 V, so **never combine it with the 12 V input**. In 2026, REV says it is only legal with the previous radio, the OM5P. A VH-109 V1 needs one more precaution: it is in [Radio](../electronica/radio/index.md).
+On a [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), use 12 V into its connector, passive PoE into the RIO port, or both from the same source and voltage. A [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) puts out 18 V, so **never combine it with the 12 V input**. In 2026, REV says it is only legal with the previous radio, the OM5P. A VH-109 V1 needs one more precaution: it is in [Radio](../electronica/radio/index.md).
 
 ### Robot signal light
 
@@ -162,7 +162,7 @@ Put the robot on blocks for the first enable. Keep someone's hand by the spaceba
 
 ### Setting up the radio
 
-Plug Systemcore into the port marked RIO. If your VH-109 is a V1 and uses the green connector, plug it into AUX2 with its PoE off. In the [VH-109 setup page](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), turn on **Enable SystemCore Mode** so `robot.local` gets the right address.
+Plug Systemcore into the port marked RIO. If your VH-109 is a V1 and uses the 12 V connector, plug it into AUX2 with its PoE off. In the [VH-109 setup page](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), turn on **Enable SystemCore Mode** so `robot.local` gets the right address.
 
 <!-- menu: Apps -->
 

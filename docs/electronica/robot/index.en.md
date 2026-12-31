@@ -52,7 +52,7 @@ This is a proposal. It follows [Systemcore_Playground](https://github.com/Panter
 | Main breaker | Nothing. | [Wiring](../../cables/index.md) |
 | PDH | It stays. Its CAN goes on S0, through the same connector that powers Systemcore. | [Wiring](../../cables/index.md) |
 | Systemcore | Replaces the roboRIO. It goes straight to the PDH, with no regulator. | [Systemcore](../../systemcore/index.md) |
-| Radio | It stays. Turn on **Enable SystemCore Mode**. On a V1.5 or V2, Systemcore goes in its RIO or ROBOT port. On a V1 with the green connector it goes in AUX2, and then there is no port left for both cameras. | [Radio](../radio/index.md) |
+| Radio | It stays. Turn on **Enable SystemCore Mode**. On a V1.5 or V2, Systemcore goes in its RIO or ROBOT port. On a V1 powered through its 12 V connector it goes in AUX2, and then there is no port left for both cameras. | [Radio](../radio/index.md) |
 | CANivore | It stays in 2027. FIRST said it can’t add buses from 2028 on. | [CAN](../../can/index.md) |
 | Pigeon 2 | It stays, with firmware 27. Systemcore also has a gyro inside. | [Components](../componentes/index.md#pigeon-20-which-way-the-robot-points) |
 | Swerve | It stays, with firmware 27 on motors and CANcoders. | [Motors](../motores/index.md) |
@@ -116,7 +116,7 @@ The roboRIO for Systemcore, the firmware on everything from CTRE and on the SPAR
 
 The switch, only if the radio is a V1.5 or V2: Systemcore uses its own port and the two cameras use AUX1 and AUX2. The radio’s maker [advises against one](https://frc-radio.vivid-hosting.net/overview/support/frequently-asked-questions).
 
-On a V1 with the green connector there aren’t enough ports: Systemcore takes AUX2, because the RIO port [feeds 12 V back](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html). Keep the switch, or power the radio with a PoE injector, which leaves AUX1 and AUX2 free. **We don’t know yet which version we have:** look at the label.
+On a V1 powered through its 12 V connector there aren’t enough ports: Systemcore takes AUX2, because the RIO port [feeds 12 V back](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html). Keep the switch, or power the radio with a PoE injector, which leaves AUX1 and AUX2 free. **We don’t know yet which version we have:** look at the label.
 
 ### 18 | Motors, and that is the limit
 
