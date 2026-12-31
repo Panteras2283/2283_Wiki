@@ -42,7 +42,7 @@ The IDs and names come from the [Laguna code](https://github.com/Panteras2283/22
 
 ![2027 proposal: Systemcore instead of the roboRIO, mechanisms split between ports S1, S3 and S4, PDH on S0, swerve on the CANivore, cameras straight to the radio and LEDs from Smart I/O](img/robot2027-en.png)
 
-This is a proposal. It follows [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft and puts every mechanism on S1. Here we split them by job. Nobody has built it.
+This is a proposal. It follows [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft and already uses these ports. Nobody has built it.
 
 <!-- vista: robot -->
 
