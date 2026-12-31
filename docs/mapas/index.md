@@ -141,6 +141,7 @@ En 2027 cada mecanismo tiene su propia carpeta. Adentro, `Real` habla con los mo
 | Entender volts, amperes y ohms | [Lo básico](../electronica/basico/index.md) |
 | Conectar un motor o ver su límite | [Motores](../electronica/motores/index.md) |
 | Usar cilindros y aire a presión | [Neumática](../electronica/neumatica/index.md) |
+| Conectar el PDH, un CANcoder, el Pigeon o un Wago | [Componentes](../electronica/componentes/index.md) |
 | Escoger un sensor o poner LEDs | [Sensores y LEDs](../electronica/sensores/index.md) |
 | Conectar o configurar el radio | [Radio](../electronica/radio/index.md) |
 | Saber por qué no conecta el radio | [Radio: no conecta](../electronica/radio/index.md#no-conecta-contesta-una-pregunta-a-la-vez) |

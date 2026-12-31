@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 153 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 157 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -148,7 +148,7 @@
 
 ### [Electronics](docs/electronica/index.en.md)
 
-`docs/electronica/index.en.md` · 55 lines, 1 tables, 0 code blocks
+`docs/electronica/index.en.md` · 62 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -264,6 +264,40 @@
 | 2027 | What changes in 2027 | `#what-changes-in-2027` |
 | Next | Keep going | `#keep-going` |
 
+### [Pneumatics: moving things with air](docs/electronica/neumatica/index.en.md)
+
+`docs/electronica/neumatica/index.en.md` · 367 lines, 3 tables, 2 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Safety | First, don’t get hurt | `#first-dont-get-hurt` |
+| The air | Where the air goes | `#where-the-air-goes` |
+| Rules | What the rules ask for | `#what-the-rules-ask-for` |
+| Wiring | Wire the Pneumatic Hub | `#wire-the-pneumatic-hub` |
+| Fill and vent | Fill it and vent it safely | `#fill-it-and-vent-it-safely` |
+| Leaks | Find a leak | `#find-a-leak` |
+| Lights | What the PH light says | `#what-the-ph-light-says` |
+| 2027 | With Systemcore, in 2027 | `#with-systemcore-in-2027` |
+| Inspection | Inspection checklist | `#inspection-checklist` |
+| When? | Pneumatics or a motor? | `#pneumatics-or-a-motor` |
+| Next | Keep going | `#keep-going` |
+
+### [Components: what each part is and how to wire it](docs/electronica/componentes/index.en.md)
+
+`docs/electronica/componentes/index.en.md` · 351 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| PDH | PDH: shares out the current | `#pdh-shares-out-the-current` |
+| Breakers | Breakers and fuses | `#breakers-and-fuses` |
+| CANcoder | CANcoder: the angle of each wheel | `#cancoder-the-angle-of-each-wheel` |
+| Pigeon | Pigeon 2.0: which way the robot points | `#pigeon-20-which-way-the-robot-points` |
+| Through Bore | Through Bore Encoder: the angle of a shaft | `#through-bore-encoder-the-angle-of-a-shaft` |
+| Wago | Wago 221: joins wires with levers | `#wago-221-joins-wires-with-levers` |
+| LEDs | LEDs: with a WLED board or Systemcore | `#leds-with-a-wled-board-or-systemcore` |
+| Switch | Network switch | `#network-switch` |
+| Next | Keep going | `#keep-going` |
+
 ### [Sensors and LEDs: which to use and which no longer work](docs/electronica/sensores/index.en.md)
 
 `docs/electronica/sensores/index.en.md` · 123 lines, 3 tables, 0 code blocks
@@ -278,18 +312,36 @@
 | Do and don’t | Before you buy or mount | `#before-you-buy-or-mount` |
 | Next | Keep going | `#keep-going` |
 
-### [Radio and cameras: keep them on during the match](docs/electronica/radio/index.en.md)
+### [Radio: keep it on during the match](docs/electronica/radio/index.en.md)
 
-`docs/electronica/radio/index.en.md` · 114 lines, 3 tables, 0 code blocks
+`docs/electronica/radio/index.en.md` · 352 lines, 5 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
 | Which one | Which radio do you have | `#which-radio-do-you-have` |
-| Power | Give it direct power | `#give-it-direct-power` |
 | Ports | What goes in each port | `#what-goes-in-each-port` |
-| Cameras | What each device asks for | `#what-each-device-asks-for` |
+| Power | Give it direct power | `#give-it-direct-power` |
+| Lights | What its lights say | `#what-its-lights-say` |
+| Set it up | Set it up in the shop | `#set-it-up-in-the-shop` |
+| Event | At the event | `#at-the-event` |
+| Firmware | Check its version and update it | `#check-its-version-and-update-it` |
 | It restarts | The radio restarts: check in this order | `#the-radio-restarts-check-in-this-order` |
+| Won’t connect | It won’t connect: answer one question at a time | `#it-wont-connect-answer-one-question-at-a-time` |
+| Switch | Network switch: only if you run out of ports | `#network-switch-only-if-you-run-out-of-ports` |
 | Do and don’t | To make it last | `#to-make-it-last` |
+| Next | Keep going | `#keep-going` |
+
+### [Cameras: connect them without burning them](docs/electronica/camaras/index.en.md)
+
+`docs/electronica/camaras/index.en.md` · 118 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Voltage | What each device asks for | `#what-each-device-asks-for` |
+| Limelight | Connect a Limelight | `#connect-a-limelight` |
+| PhotonVision | Connect a computer running PhotonVision | `#connect-a-computer-running-photonvision` |
+| PoE | PoE: leave it off | `#poe-leave-it-off` |
+| Do and don’t | So they don’t fail | `#so-they-dont-fail` |
 | Next | Keep going | `#keep-going` |
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
@@ -404,7 +456,6 @@
 | `metro` | electronica/multimetro |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
-| `radio` | electronica/radio |
 | `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
 | `senal` | can |

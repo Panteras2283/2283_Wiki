@@ -42,6 +42,7 @@ PIEZAS = {n: f for f, ns in {
     "tornillos.js": "ficha medir metrico usos barreno llavefloja roscas confunde dedos cabezas largo suma aprietasi aprietano salemal",
     "neumatica.js": "limites circuito seguro valvulas pide prohibido hub cablea llenar vaciar fugas manguera teflon lucesph sintomas sceros cual inspecciona",
     "radio.js": "radio radiocual radiopuertos radiopuertos1 radiodip radioenergia radiopoe radionunca radioluces radioritmo radiocasa radiomodo radiopractica radioevento radioantes radiofirm radioreinicia radioswitch radioswitchmal radiosi radiono camaras camvolts camlime camorange campoe camsi camno",
+    "componentes.js": "indicepiezas pdhpartes pdhbajos pdherror tiposfusible meterbreaker luzcanal luzpdh cancodercable iman luzcancoder pigeoncable pigeonmide luzpigeon pigeonlugar tbepartes tbesenal tbeconecta tbeno wagotipos wagousa wagosi wagono led2026 led2027 ledno redpuertos",
 }.items() for n in ns.split()}
 FIGS |= PIEZAS.keys()
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma

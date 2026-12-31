@@ -141,6 +141,7 @@ In 2027 each mechanism has its own folder. Inside, `Real` talks to the motors, `
 | Understand volts, amps and ohms | [The basics](../electronica/basico/index.md) |
 | Wire a motor or see its limit | [Motors](../electronica/motores/index.md) |
 | Use cylinders and compressed air | [Pneumatics](../electronica/neumatica/index.md) |
+| Wire the PDH, a CANcoder, the Pigeon or a Wago | [Components](../electronica/componentes/index.md) |
 | Pick a sensor or add LEDs | [Sensors and LEDs](../electronica/sensores/index.md) |
 | Connect or set up the radio | [Radio](../electronica/radio/index.md) |
 | Find out why the radio won’t connect | [Radio: it won’t connect](../electronica/radio/index.md#it-wont-connect-answer-one-question-at-a-time) |

@@ -53,6 +53,7 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 | Distribution | Which breaker goes on each motor and how long it holds. Interactive |
 | [Motors](motores/index.md) | Kraken, NEO and SPARK: wiring, screws and current limits |
 | [Pneumatics](neumatica/index.md) | Compressed air: what the rules ask for, how to wire the Pneumatic Hub, fill, vent and find leaks. Interactive |
+| [Components](componentes/index.md) | PDH, breakers, CANcoder, Pigeon, Wago and more: how to wire each part and what its light says |
 | [Sensors and LEDs](sensores/index.md) | Which one to use and which work on Systemcore’s 3.3 V |
 | [Radio](radio/index.md) | What goes in each port, what its lights say and how to set it up. Interactive |
 | [Cameras](camaras/index.md) | What voltage each one takes and how to connect it without burning it |

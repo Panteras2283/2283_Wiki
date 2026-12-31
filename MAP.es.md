@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 153 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 157 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -148,7 +148,7 @@
 
 ### [Electrónica](docs/electronica/index.md)
 
-`docs/electronica/index.md` · 55 líneas, 1 tablas, 0 bloques de código
+`docs/electronica/index.md` · 62 líneas, 1 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -264,6 +264,40 @@
 | 2027 | Qué cambia en 2027 | `#que-cambia-en-2027` |
 | Sigue | Para seguir | `#para-seguir` |
 
+### [Neumática: mover cosas con aire](docs/electronica/neumatica/index.md)
+
+`docs/electronica/neumatica/index.md` · 367 líneas, 3 tablas, 2 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Seguridad | Primero, no te lastimes | `#primero-no-te-lastimes` |
+| El aire | Por dónde pasa el aire | `#por-donde-pasa-el-aire` |
+| Reglas | Qué pide el reglamento | `#que-pide-el-reglamento` |
+| Conectar | Conecta el Pneumatic Hub | `#conecta-el-pneumatic-hub` |
+| Llenar y vaciar | Llénalo y vacíalo sin riesgo | `#llenalo-y-vacialo-sin-riesgo` |
+| Fugas | Encuentra una fuga | `#encuentra-una-fuga` |
+| Luces | Qué dice la luz del PH | `#que-dice-la-luz-del-ph` |
+| 2027 | Con Systemcore, en 2027 | `#con-systemcore-en-2027` |
+| Inspección | Lista para inspección | `#lista-para-inspeccion` |
+| ¿Cuándo? | ¿Neumática o motor? | `#neumatica-o-motor` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Componentes: qué es cada pieza y cómo se conecta](docs/electronica/componentes/index.md)
+
+`docs/electronica/componentes/index.md` · 351 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| PDH | PDH: reparte la corriente | `#pdh-reparte-la-corriente` |
+| Breakers | Breakers y fusibles | `#breakers-y-fusibles` |
+| CANcoder | CANcoder: el ángulo de cada llanta | `#cancoder-el-angulo-de-cada-llanta` |
+| Pigeon | Pigeon 2.0: hacia dónde apunta el robot | `#pigeon-20-hacia-donde-apunta-el-robot` |
+| Through Bore | Through Bore Encoder: el ángulo de un eje | `#through-bore-encoder-el-angulo-de-un-eje` |
+| Wago | Wago 221: une cables con palancas | `#wago-221-une-cables-con-palancas` |
+| LEDs | LEDs: con placa WLED o con Systemcore | `#leds-con-placa-wled-o-con-systemcore` |
+| Switch | Switch de red | `#switch-de-red` |
+| Sigue | Para seguir | `#para-seguir` |
+
 ### [Sensores y LEDs: cuál usar y cuál ya no sirve](docs/electronica/sensores/index.md)
 
 `docs/electronica/sensores/index.md` · 123 líneas, 3 tablas, 0 bloques de código
@@ -278,18 +312,36 @@
 | Sí y no | Antes de comprar o montar | `#antes-de-comprar-o-montar` |
 | Sigue | Para seguir | `#para-seguir` |
 
-### [Radio y cámaras: que no se apaguen en el partido](docs/electronica/radio/index.md)
+### [Radio: que no se apague en el partido](docs/electronica/radio/index.md)
 
-`docs/electronica/radio/index.md` · 114 líneas, 3 tablas, 0 bloques de código
+`docs/electronica/radio/index.md` · 352 líneas, 5 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
 | Cuál es | Cuál radio tienes | `#cual-radio-tienes` |
-| Energía | Dale energía directa | `#dale-energia-directa` |
 | Puertos | Qué va en cada puerto | `#que-va-en-cada-puerto` |
-| Cámaras | Cuánto pide cada aparato | `#cuanto-pide-cada-aparato` |
+| Energía | Dale energía directa | `#dale-energia-directa` |
+| Luces | Qué dicen sus luces | `#que-dicen-sus-luces` |
+| Configurar | Configúralo en el taller | `#configuralo-en-el-taller` |
+| Evento | En el evento | `#en-el-evento` |
+| Firmware | Mira su versión y actualízalo | `#mira-su-version-y-actualizalo` |
 | Se reinicia | El radio se reinicia: revisa en este orden | `#el-radio-se-reinicia-revisa-en-este-orden` |
+| No conecta | No conecta: contesta una pregunta a la vez | `#no-conecta-contesta-una-pregunta-a-la-vez` |
+| Switch | Switch de red: solo si faltan puertos | `#switch-de-red-solo-si-faltan-puertos` |
 | Sí y no | Para que aguante | `#para-que-aguante` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Cámaras: conéctalas sin quemarlas](docs/electronica/camaras/index.md)
+
+`docs/electronica/camaras/index.md` · 118 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Voltaje | Cuánto pide cada aparato | `#cuanto-pide-cada-aparato` |
+| Limelight | Conecta una Limelight | `#conecta-una-limelight` |
+| PhotonVision | Conecta una computadora con PhotonVision | `#conecta-una-computadora-con-photonvision` |
+| PoE | PoE: déjalo apagado | `#poe-dejalo-apagado` |
+| Sí y no | Para que no fallen | `#para-que-no-fallen` |
 | Sigue | Para seguir | `#para-seguir` |
 
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
@@ -404,7 +456,6 @@
 | `metro` | electronica/multimetro |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
-| `radio` | electronica/radio |
 | `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
 | `senal` | can |

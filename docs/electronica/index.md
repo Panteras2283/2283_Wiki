@@ -53,6 +53,7 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 | Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
 | [Motores](motores/index.md) | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
 | [Neumática](neumatica/index.md) | Aire a presión: qué pide el reglamento, cómo conectar el Pneumatic Hub, llenar, vaciar y encontrar fugas. Interactiva |
+| [Componentes](componentes/index.md) | PDH, breakers, CANcoder, Pigeon, Wago y más: cómo se conecta cada pieza y qué dice su luz |
 | [Sensores y LEDs](sensores/index.md) | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
 | [Radio](radio/index.md) | Qué va en cada puerto, qué dicen sus luces y cómo configurarlo. Interactiva |
 | [Cámaras](camaras/index.md) | Cuánto voltaje acepta cada una y cómo conectarla sin quemarla |

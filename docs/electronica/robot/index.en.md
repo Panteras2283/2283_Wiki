@@ -23,7 +23,7 @@ Blue is an ID you see in Phoenix Tuner X, and red one from REV Hardware Client. 
 | Radio | VH-109. Links the robot to the field. Its version is still to confirm. | [Radio](../radio/index.md) |
 | Switch | Shares the network. Its model and what is plugged in are still to confirm. | [Radio](../radio/index.md#network-switch-only-if-you-run-out-of-ports) |
 | CANivore | A separate CAN bus, `Drivetrain`, only for the swerve. It goes to the roboRIO by USB. | [CAN](../../can/index.md) |
-| Pigeon 2 | The gyro, ID 22. It says which way the robot points. | [CAN](../../can/index.md) |
+| Pigeon 2 | The gyro, ID 22. It says which way the robot points. | [Components](../componentes/index.md#pigeon-20-which-way-the-robot-points) |
 | Swerve | Eight Talon FX motors, 10 to 17, and four CANcoders, 18 to 21. The code doesn’t say which are Kraken and which Falcon. | [Motors](../motores/index.md) |
 | Intake | Four Talon FX. 23 and 30 raise and lower it; 31 and 33 spin the rollers. | [Motors](../motores/index.md) |
 | Shooter | Two Talon FX, 27 and 29. | [Motors](../motores/index.md) |
@@ -54,7 +54,7 @@ This is a proposal. It follows [Systemcore_Playground](https://github.com/Panter
 | Systemcore | Replaces the roboRIO. It goes straight to the PDH, with no regulator. | [Systemcore](../../systemcore/index.md) |
 | Radio | It stays. Turn on **Enable SystemCore Mode**. On a V1.5 or V2, Systemcore goes in its RIO or ROBOT port. On a V1 with the green connector it goes in AUX2, and then there is no port left for both cameras. | [Radio](../radio/index.md) |
 | CANivore | It stays in 2027. FIRST said it can’t add buses from 2028 on. | [CAN](../../can/index.md) |
-| Pigeon 2 | It stays, with firmware 27. Systemcore also has a gyro inside. | [CAN](../../can/index.md) |
+| Pigeon 2 | It stays, with firmware 27. Systemcore also has a gyro inside. | [Components](../componentes/index.md#pigeon-20-which-way-the-robot-points) |
 | Swerve | It stays, with firmware 27 on motors and CANcoders. | [Motors](../motores/index.md) |
 | Intake | Same IDs, 23, 30, 31 and 33. Port S1. | [Motors](../motores/index.md) |
 | Shooter | Same IDs, 27 and 29. Port S3, with the turret. | [Motors](../motores/index.md) |

@@ -23,7 +23,7 @@ Azul es un ID que ves en Phoenix Tuner X y rojo uno de REV Hardware Client. El s
 | Radio | VH-109. Une al robot con la cancha. Falta confirmar qué versión es. | [Radio](../radio/index.md) |
 | Switch | Reparte la red. Falta confirmar el modelo y qué trae conectado. | [Radio](../radio/index.md#switch-de-red-solo-si-faltan-puertos) |
 | CANivore | Un bus CAN aparte, `Drivetrain`, solo para el swerve. Va por USB al roboRIO. | [CAN](../../can/index.md) |
-| Pigeon 2 | El giroscopio, ID 22. Dice hacia dónde apunta el robot. | [CAN](../../can/index.md) |
+| Pigeon 2 | El giroscopio, ID 22. Dice hacia dónde apunta el robot. | [Componentes](../componentes/index.md#pigeon-20-hacia-donde-apunta-el-robot) |
 | Swerve | Ocho motores Talon FX, del 10 al 17, y cuatro CANcoder, del 18 al 21. El código no dice cuáles son Kraken y cuáles Falcon. | [Motores](../motores/index.md) |
 | Intake | Cuatro Talon FX. 23 y 30 lo suben y bajan; 31 y 33 giran los rodillos. | [Motores](../motores/index.md) |
 | Shooter | Dos Talon FX, 27 y 29. | [Motores](../motores/index.md) |
@@ -54,7 +54,7 @@ Es una propuesta. Sigue a [Systemcore_Playground](https://github.com/Panteras228
 | Systemcore | Reemplaza al roboRIO. Va directo al PDH, sin regulador. | [Systemcore](../../systemcore/index.md) |
 | Radio | Se queda. Activa **Enable SystemCore Mode**. Con un V1.5 o V2, Systemcore va en su puerto RIO o ROBOT. Con un V1 en el conector verde va en AUX2, y ya no queda puerto para las dos cámaras. | [Radio](../radio/index.md) |
 | CANivore | Se queda en 2027. FIRST avisó que desde 2028 ya no podrá agregar buses. | [CAN](../../can/index.md) |
-| Pigeon 2 | Se queda, con firmware 27. Systemcore también trae un giroscopio adentro. | [CAN](../../can/index.md) |
+| Pigeon 2 | Se queda, con firmware 27. Systemcore también trae un giroscopio adentro. | [Componentes](../componentes/index.md#pigeon-20-hacia-donde-apunta-el-robot) |
 | Swerve | Se queda, con firmware 27 en motores y CANcoder. | [Motores](../motores/index.md) |
 | Intake | Mismos IDs, 23, 30, 31 y 33. Puerto S1. | [Motores](../motores/index.md) |
 | Shooter | Mismos IDs, 27 y 29. Puerto S3, con la torreta. | [Motores](../motores/index.md) |

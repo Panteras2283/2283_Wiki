@@ -35,6 +35,7 @@ nav:
     - Conectores: electronica/conectores/index.md
     - Motores: electronica/motores/index.md
     - Neumática: electronica/neumatica/index.md
+    - Componentes: electronica/componentes/index.md
     - Sensores y LEDs: electronica/sensores/index.md
     - Radio: electronica/radio/index.md
     - Cámaras: electronica/camaras/index.md
@@ -53,7 +54,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, El robot: The robot, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Neumática: Pneumatics, Sensores y LEDs: Sensors and LEDs, Cámaras: Cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, El robot: The robot, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Neumática: Pneumatics, Sensores y LEDs: Sensors and LEDs, Cámaras: Cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Componentes: Components, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables
