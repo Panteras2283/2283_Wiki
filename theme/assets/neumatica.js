@@ -50,19 +50,21 @@ FIG.presiones=['-8 -8 464 308',()=>fondo(464,308)+[[108,'Tanks',120,ALTA,'120 ps
 
 // el camino completo del aire
 const pz=(k,b)=>`<g class="pz" data-p="${k}">${b}</g>`,rot=(y,n,a,b)=>num(215,y-7,n)+T(240,y,a,19,C,'start',600)+T(240,y+22,b,15.5,'var(--mut)','start'),bl=(y,h)=>R(0,y,448,h,'#0000','none',8);
-FIG.circuito=['-8 -8 464 1146',()=>fondo(464,1146)+
-R(0,0,448,34,ALTA,'none',8)+t(224,23.5,'Tank air: 120 psi max',18,'#000')+
-tub('M90 212V520',ALTA)+tub('M90 640V694',ALTA)+tub('M90 716V914',AZ)+tub('M61 956V992H37V1030',AZ)+tub('M119 956V992H163V1030',GRIS)+R(0,752,448,34,'#2f66c4','none',8)+t(224,775.5,'Working air: 60 psi max',18)+
+const tanques=()=>R(0,0,448,34,ALTA,'none',8)+t(224,23.5,'Tank air: 120 psi max',18,'#000')+tub('M90 212V520',ALTA)+
 pz('compresor',bl(44,108)+lat(81,138,18,60)+comp(24,48)+rot(98,1,'Compressor','makes the air'))+
 pz('alivio',bl(168,64)+te(90,206,1)+alivio(105,206,1)+rot(202,2,'Relief valve','opens at 125 psi'))+
 pz('sensor',bl(240,70)+te(90,276)+cab('M177 276H190V306',NEG,5)+sensor(105,276)+rot(272,3,'Pressure sensor','tells the PH when to stop'))+
 pz('manalto',bl(316,86)+te(90,358)+lat(105,350,14,16)+man(153,358,37,100,120)+rot(354,4,'Tank gauge','120 psi or less'))+
-pz('purga',bl(408,82)+te(90,456)+purga(105,456,1.1)+rot(452,5,'Vent valve','you open it by hand'))+
-pz('tanque',bl(498,160)+lat(81,508,18,18)+lat(81,634,18,18)+tanque(58,520,64,120)+rot(576,6,'Tank','stores the air'))+
+pz('purga',bl(408,82)+te(90,456)+purga(105,456,1.1)+rot(452,5,'Vent valve','you open it by hand')),
+trabajo=()=>tub('M90 716V914',AZ)+tub('M61 956V992H37V1030',AZ)+tub('M119 956V992H163V1030',GRIS)+R(0,752,448,34,'#2f66c4','none',8)+t(224,775.5,'Working air: 60 psi max',18)+
 pz('regulador',bl(664,82)+regul(90,706,1,90)+rot(702,7,'Regulator','drops it to 60 psi'))+
 pz('manbajo',bl(794,88)+te(90,838)+lat(105,830,14,16)+man(153,838,37,45,60)+rot(834,8,'Working gauge','60 psi or less'))+
 pz('valvula',bl(890,76)+valv(5,912,1,2,1)+rot(930,9,'Solenoid valve','sends air to one side'))+
-pz('cilindro',bl(972,152)+cil(18,1038,1,.75,166)+fl('M288 1060H316',322,1060)+rot(1100,10,'Cylinder','pushes and pulls'))];
+pz('cilindro',bl(972,152)+cil(18,1038,1,.75,166)+fl('M288 1060H316',322,1060)+rot(1100,10,'Cylinder','pushes and pulls')),
+elTanque=()=>pz('tanque',bl(498,160)+lat(81,508,18,18)+lat(81,634,18,18)+tanque(58,520,64,120)+rot(576,6,'Tank','stores the air'));
+FIG.circuito=['-8 -8 464 1146',()=>fondo(464,1146)+tub('M90 640V694',ALTA)+tanques()+elTanque()+trabajo()];
+// en laptop, el aire de los tanques a la izquierda y el de trabajo a la derecha
+WIKI.forma('circuito',{lap:['-8 -8 980 704',()=>fondo(980,704)+tub('M90 640V676H482V14H606V130',ALTA)+tanques()+elTanque()+`<g transform="translate(516 -570)">${trabajo()}</g>`]});
 
 // seguridad
 WIKI.pasos('seguro',[
@@ -182,10 +184,10 @@ WIKI.pinta();
 // vista "circuito": al tocar una pieza del dibujo sale su renglón de la tabla, en el mismo orden
 const ORDEN=['compresor','alivio','sensor','manalto','purga','tanque','regulador','manbajo','valvula','cilindro'];
 vista('circuito',tb=>{const svg=tb.closest('section').querySelector('svg[data-fig=circuito]'),filas=cells(tb),hint=`<p class="mut">${EN?'Tap a part of the drawing.':'Toca una pieza del dibujo.'}</p>`,ficha=document.createElement('div');ficha.className='ficha';ficha.setAttribute('role','status');ficha.innerHTML=hint;svg.closest('figure').after(ficha);svg.setAttribute('role','group');
-const pzs=[...svg.querySelectorAll('.pz')],marca=k=>{for(const g of pzs){const s=g.dataset.p==k;g.classList.toggle('esta',s);g.setAttribute('aria-pressed',s)}};
-for(const g of pzs){const k=g.dataset.p,f=filas[ORDEN.indexOf(k)];if(!f)continue;g.setAttribute('role','button');g.tabIndex=0;g.setAttribute('aria-label',f[0].textContent);g.setAttribute('aria-pressed','false');
+const marca=k=>{for(const g of svg.querySelectorAll('.pz')){const s=g.dataset.p==k;g.classList.toggle('esta',s);g.setAttribute('aria-pressed',s)}};
+const prepara=()=>{for(const g of svg.querySelectorAll('.pz')){const k=g.dataset.p,f=filas[ORDEN.indexOf(k)];if(!f)continue;g.setAttribute('role','button');g.tabIndex=0;g.setAttribute('aria-label',f[0].textContent);g.setAttribute('aria-pressed','false');
 g.onclick=()=>{marca(k);ficha.classList.add('abre');ficha.innerHTML=`<button type="button" class="cierra" aria-label="${EN?'Close':'Cerrar'}">✕</button><h3>${f[0].textContent}</h3><p>${f[1].innerHTML}</p><p>${EN?'Rule':'Regla'}: ${f[2].innerHTML}</p>`};
-g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();g.onclick()}}}
+g.onkeydown=e=>{if(e.key=='Enter'||e.key==' '){e.preventDefault();g.onclick()}}}};prepara();svg.addEventListener('dibujado',()=>{prepara();ficha.classList.remove('abre');ficha.innerHTML=hint});
 ficha.onclick=e=>{if(!e.target.closest('.cierra'))return;const g=svg.querySelector('.esta');marca('');ficha.classList.remove('abre');ficha.innerHTML=hint;g?.focus({preventScroll:true})};
 const caja=document.createElement('details');caja.innerHTML=`<summary>${EN?'See everything in a table':'Ver todo en una tabla'}</summary><div class="scroll tabla"></div>`;tb.before(caja);caja.lastChild.append(tb)});
 }

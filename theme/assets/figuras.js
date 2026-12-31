@@ -264,7 +264,11 @@ T(100,250,ok?'Turret on its mark':'Turret turned',17)+L('M205 222H425',C,3)+R(29
 const decide=()=>{const B=(x,y,w,t,c='var(--bg)',f=C)=>R(x,y,w,70,c,C,8,3)+T(x+w/2,y+42,t,19,f,'middle',600);return fondo(936,296)+flechaP('M250 75H332',344,75)+flechaP('M135 110V182',135,194,90)+flechaP('M610 75H672',684,75)+flechaP('M477 110V182',477,194,90)+T(296,60,'Yes',18,C,'middle',600)+T(152,154,'No',18,C,'start',600)+T(644,60,'Yes',18,C,'middle',600)+T(494,154,'No',18,C,'start',600)+
 B(20,40,230,'Does it drive?')+B(344,40,266,'Time to fix and test it?')+B(20,196,230,'Fix that first','#cf2e22','#fff')+B(684,40,216,'Fix it and test it','#1f7a40','#fff')+B(324,196,306,'Turn it off, tie it down, play','#f0c63c','#000')};
 const FIG={agua:['-8 -8 464 336',agua],kraken:['-8 -8 464 316',kraken],barrera:['-8 -8 464 296',barrera],metro:['-8 -8 464 436',metrofig],canal:['-8 -8 464 206',canal],ponchado:['-8 -8 464 376',ponchado],soldadura:['-8 -8 464 226',soldadura],medirvolts:['-8 -8 480 584',()=>cuadro('medirvolts',4,1,0)],resistencia:['-8 -8 480 584',()=>cuadro('resistencia',4,1,0)],caida:['-8 -8 464 346',caida],mapa:['-8 -8 476 784',mapa],cualrepo:['-8 -8 576 326',cualrepo],robot:['-8 -8 576 630',robot],flujogit:['-8 -8 576 326',flujogit],dev:['-6 -6 862 462',dev],wire:['0 0 1240 620',wire],good:['0 0 560 210',good],bad:['0 0 560 210',bad],appmap:['0 0 560 300',appmap],hurakan:['-8 -8 876 436',hurakan],elevador:['-8 -8 576 376',elevador],camino:['-8 -8 976 196',camino],carrera:['-8 -8 916 266',carrera],envio:['-8 -8 876 276',envio],velocidad:['-8 -8 936 260',velocidad],posicion:['-8 -8 936 260',posicion],bus:['-8 -8 936 216',bus],senal:['-8 -8 876 316',senal],busca:['-8 -8 936 236',busca],medida:['-8 -8 936 316',medida],cadena:['-8 -8 936 366',cadena],voltaje:['-8 -8 936 256',voltaje],ciclo:['-8 -8 936 276',ciclo],levanta:['-8 -8 936 296',levanta],borne:['-8 -8 936 296',borne],vuelta:['-8 -8 936 216',vuelta],equipo:['-8 -8 936 296',equipo],cero:['-8 -8 936 276',cero],decide:['-8 -8 936 296',decide]};
-const draw=(e,n)=>{if(n=='mapa')e.setAttribute('role','group');e.setAttribute('viewBox',FIG[n][0]);e.innerHTML=FIG[n][1]();e.dataset.vivo=''};
+// el mismo dibujo acomodado para otro ancho: FORMA[nombre]={cel:[viewBox,función],lap:[viewBox,función]}. Sin forma se queda el de FIG
+const FORMA={},ANCHO={cel:matchMedia('(max-width:640px)'),lap:matchMedia('(min-width:1000px)')};
+const draw=(e,n,foto)=>{const k=foto?'':Object.keys(ANCHO).find(k=>ANCHO[k].matches&&FORMA[n]?.[k])||'',[vb,fn]=k?FORMA[n][k]:FIG[n],[,,w,h]=vb.split(' ');if(n=='mapa')e.setAttribute('role','group');e.setAttribute('viewBox',vb);e.innerHTML=fn();e.dataset.vivo='';e.dataset.forma=k;for(const x of[e,e.closest('figure')])x?.style.setProperty('--r',(w/h).toFixed(3));e.dispatchEvent(new CustomEvent('dibujado'))};
+const forma=(n,o)=>{FORMA[n]=o;document.querySelectorAll(`svg[data-fig="${n}"]`).forEach(e=>{if("vivo"in e.dataset)draw(e,n);const j=o.lap&&e.closest('.junto');if(j){j.querySelector('details').open=false;j.replaceWith(...j.childNodes)}})};
+for(const m of Object.values(ANCHO))m.addEventListener('change',()=>document.querySelectorAll('svg[data-fig][data-vivo]').forEach(e=>FORMA[e.dataset.fig]&&draw(e,e.dataset.fig)));
 // los de otros archivos se dibujan cuando ese archivo llama otra vez a pinta()
 const pinta=()=>document.querySelectorAll('svg[data-fig]:not([data-vivo])').forEach(e=>FIG[e.dataset.fig]&&draw(e,e.dataset.fig));pinta();
 const vista=(n,f)=>document.querySelectorAll(`[data-vista=${n}]`).forEach(f),el=(c,h='')=>{const d=document.createElement('div');d.className=c;d.innerHTML=h;d.dataset.vivo='';return d};
@@ -324,7 +328,9 @@ else{const hecho=ruta.slice(0,-1).filter(x=>x.r).map(x=>`<li>${paso[x.p][0].text
 d.innerHTML=h;window.WIKI?.diag?.();if(foco){const f=[...d.querySelectorAll('.preg,h3')].pop();f.tabIndex=-1;f.focus({preventScroll:true})}};
 d.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.ir)ruta=[{p:b.dataset.ir}];else if(b.dataset.r){const u=ruta.at(-1),c=paso[u.p][b.dataset.r],m=c.textContent.trim().match(/^→\s*([A-Z]\d)$/);u.r=b.textContent;ruta.push(m?{p:m[1]}:{fin:c.innerHTML,k:u.p+' sn'[b.dataset.r]})}else if(b.className=='nuevo')ruta=[];else{ruta.pop();if(ruta.length)delete ruta.at(-1).r}go(1);if(d.getBoundingClientRect().top<60)d.scrollIntoView()});go()});
 // tabla que repite un dibujo: se guarda y se abre al tocar
-vista('detalle',t=>guarda(document.createElement('i'),t,EN?'See it in a table':'Ver en una tabla'));
+vista('detalle',t=>{const fig=t.previousElementSibling,i=document.createElement('i');guarda(i,t,EN?'See it in a table':'Ver en una tabla');const d=i.nextElementSibling;
+// en laptop la tabla va abierta al lado de su dibujo
+if(fig?.matches('figure')){const j=document.createElement('div');j.className='junto';fig.before(j);j.append(fig,d);d.open=ANCHO.lap.matches}});
 vista('si',u=>u.classList.add('si'));vista('no',u=>u.classList.add('no'));
 // lista para palomear: se guarda en el navegador y es la misma en los dos idiomas
 {const us=[...document.querySelectorAll('[data-vista=lista]')];if(us.length){
@@ -340,7 +346,7 @@ addEventListener('storage',e=>{if(e.key==K){put(read());show()}});put(read());sh
 // tarjetas de la página de inicio; la foto es el dibujo principal del artículo
 const FOTO={electronica:'caida',systemcore:'dev',codigo:'hurakan','primer-dia':'carrera',ajuste:'posicion',can:'bus',tornillos:'medida',cables:'cadena',mapas:'cualrepo',comandos:'flujogit',baterias:'ciclo',pits:'equipo'};
 vista('articulos',u=>{u.className='tarjetas';for(const li of u.children){const a=li.querySelector('a'),k=a.getAttribute('href').split('/').filter(x=>x&&x!='..').pop(),t=a.textContent;a.remove();const d=li.innerHTML.replace(/^\s*:\s*/,'');
-li.innerHTML=`<a href="${a.getAttribute('href')}"><div class="foto">${FOTO[k]?'<svg aria-hidden="true"></svg>':document.querySelector('.wm .lp').outerHTML}</div><h3>${t}</h3><p>${d.charAt(0).toUpperCase()+d.slice(1)}</p></a>`;if(FOTO[k])draw(li.querySelector('.foto svg'),FOTO[k])}});
+li.innerHTML=`<a href="${a.getAttribute('href')}"><div class="foto">${FOTO[k]?'<svg aria-hidden="true"></svg>':document.querySelector('.wm .lp').outerHTML}</div><h3>${t}</h3><p>${d.charAt(0).toUpperCase()+d.slice(1)}</p></a>`;if(FOTO[k])draw(li.querySelector('.foto svg'),FOTO[k],1)}});
 // lo que usan piezas.js y los dibujos por tema
-window.WIKI={EN,ES,tr,R,T,L,F,C,fondo,FIG,draw,pinta,vista,el,cells};
+window.WIKI={EN,ES,tr,R,T,L,F,C,fondo,FIG,CURVA,forma,tw,box,draw,pinta,vista,el,cells};
 }

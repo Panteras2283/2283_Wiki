@@ -14,11 +14,15 @@ const Q=[[()=>P.principal(10,14,.46),'It won’t turn on?','SB50, main breaker|a
 [()=>`<path d="M38 10l22 12v24l-22 12-22-12V22z" fill="#8f8f8f" stroke="${C}" stroke-width="3"/>`+O(38,34,10,'var(--bg)',C,3),'The same thing|comes loose?','Locknut or|threadlocker','Screws','tornillos/']],
 base=()=>{const b=document.body.dataset.base||'.';return b+'/'+(WIKI.EN&&!/(^|\/)en\/?$/.test(b)?'en/':'')},
 ren=(x,y,s,z,c,w=600)=>tr(s).split('|').map((l,i,a)=>`<text x="${x}" y="${y+(i-(a.length-1)/2)*(z+4)+z*.35}" font-size="${z}" fill="${c}" font-weight="${w}">${l}</text>`).join('');
-FIG.flujofallas=['-8 -8 464 990',()=>{const H=112;let b=fondo(464,990);Q.forEach(([ic,q,a,g,u],i)=>{const y=6+H*i;
-b+=L(`M118 ${y+76}V${y+H}`,C,4)+`<path d="M110 ${y+H-12}l8 12 8-12z" fill="${C}"/>`+T(130,y+100,'No',17,C,'start',600)+L(`M236 ${y+38}H262`,'var(--red)',4)+`<path d="M258 ${y+30}l12 8-12 8z" fill="var(--red)"/>`+T(250,y+26,'Yes',16,'var(--red)','middle',600)+
+const H=112,pregunta=([ic,q,a,g,u],y,sigue=1)=>(sigue?L(`M118 ${y+76}V${y+H}`,C,4)+`<path d="M110 ${y+H-12}l8 12 8-12z" fill="${C}"/>`+T(130,y+100,'No',17,C,'start',600):'')+L(`M236 ${y+38}H262`,'var(--red)',4)+`<path d="M258 ${y+30}l12 8-12 8z" fill="var(--red)"/>`+T(250,y+26,'Yes',16,'var(--red)','middle',600)+
 R(0,y,236,76,'var(--bg)',C,12,3)+`<g transform="translate(2 ${y+4})">${ic()}</g>`+ren(80,y+38,q,18,C)+
-`<a href="${base()}${u}" aria-label="${tr(a).replace('|',' ')}: ${tr(g)}">${R(270,y,178,86,'var(--hero)','none',12)}${ren(281,y+30,a,16.5,'var(--heroink)',500)}<text x="281" y="${y+74}" font-size="17" font-weight="600" fill="var(--heroink)" text-decoration="underline">${tr(g)} ›</text></a>`});
-const y=6+H*8;return b+R(0,y,236,76,'var(--bg)',C,12,3)+ren(20,y+38,'None of these?',20,C)+L(`M236 ${y+38}H262`,C,4)+`<path d="M258 ${y+30}l12 8-12 8z" fill="${C}"/><a href="${base()}electronica/diagnostico/" aria-label="${tr('Diagnosis')}">${R(270,y,178,76,'#2f6fd6','none',12)}<text x="359" y="${y+45}" font-size="20" font-weight="600" fill="#fff" text-anchor="middle" text-decoration="underline">${tr('Diagnosis')} ›</text></a>`}];
+`<a href="${base()}${u}" aria-label="${tr(a).replace('|',' ')}: ${tr(g)}">${R(270,y,178,86,'var(--hero)','none',12)}${ren(281,y+30,a,16.5,'var(--heroink)',500)}<text x="281" y="${y+74}" font-size="17" font-weight="600" fill="var(--heroink)" text-decoration="underline">${tr(g)} ›</text></a>`,
+ninguna=y=>R(0,y,236,76,'var(--bg)',C,12,3)+ren(20,y+38,'None of these?',20,C)+L(`M236 ${y+38}H262`,C,4)+`<path d="M258 ${y+30}l12 8-12 8z" fill="${C}"/><a href="${base()}electronica/diagnostico/" aria-label="${tr('Diagnosis')}">${R(270,y,178,76,'#2f6fd6','none',12)}<text x="359" y="${y+45}" font-size="20" font-weight="600" fill="#fff" text-anchor="middle" text-decoration="underline">${tr('Diagnosis')} ›</text></a>`;
+FIG.flujofallas=['-8 -8 464 990',()=>fondo(464,990)+Q.map((q,i)=>pregunta(q,6+H*i)).join('')+ninguna(6+H*8)];
+// en laptop, cuatro preguntas a la izquierda y las demás a la derecha
+WIKI.forma('flujofallas',{lap:['-8 -8 1000 560',()=>fondo(1000,560)+Q.slice(0,4).map((q,i)=>pregunta(q,6+H*i,i<3)).join('')+
+L(`M118 ${6+H*3+76}V${H*4+34}H492V44H514`,C,4)+`<path d="M512 36l12 8-12 8z" fill="${C}"/>`+T(130,6+H*3+100,'No',17,C,'start',600)+
+`<g transform="translate(528)">${Q.slice(4).map((q,i)=>pregunta(q,6+H*i)).join('')+ninguna(6+H*4)}</g>`]});
 WIKI.pasos('regreso',[
 ()=>`<path d="M24 34H150Q162 34 162 46V96Q162 108 150 108H84L58 132V108H36Q24 108 24 96V46Q24 34 36 34z" fill="#fff" stroke="#333" stroke-width="4"/>`+t(93,86,'?',44,'#111')+R(188,96,92,36,ROJO,'#fff',5,3)+[206,262].map(x=>O(x,138,14,'#333','#111',3)).join(''),
 ()=>R(20,92,150,52,'#8f8f8f','#444',7,4)+[52,138].map(x=>O(x,150,19,'#333','#111',4)).join('')+P.mk(196,54,.5)+fl('M190 40Q150 24 112 62',106,72,122),

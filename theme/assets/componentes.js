@@ -29,7 +29,9 @@ const IND=[['pdh-shares-out-the-current','PDH',()=>[24,54].map(y=>cab(`M18 ${y}H
 ['wago-221-joins-wires-with-levers','Wago 221',()=>cab('M10 34H60',ROJO,9)+cab('M150 34H206',ROJO,9)+P.linea(50,21,1)+P.wago(70,62,3,.95)],
 ['leds-with-a-wled-board-or-systemcore','LEDs',()=>P.wled(16,24,1.1)+P.tira(94,36,5,1)+P.tira(30,86,8,.95)],
 ['network-switch','Network switch',()=>P.red5(28,40,1.2)]];
-FIG.indicepiezas=['-8 -8 464 652',()=>fondo(464,652)+IND.map(([id,n,d],i)=>{const x=i%2*226,y=(i>>1)*161;return`<a href="#${tr(id)}" aria-label="${tr(n)}">${R(x,y,220,152,'var(--bg)',C,11,2.5)}${G(x+3,y+3,1,d())}${T(x+110,y+142,n,20,C,'middle',600)}</a>`}).join('')];
+const indice=c=>IND.map(([id,n,d],i)=>{const x=i%c*226,y=(i/c|0)*161;return`<a href="#${tr(id)}" aria-label="${tr(n)}">${R(x,y,220,152,'var(--bg)',C,11,2.5)}${G(x+3,y+3,1,d())}${T(x+110,y+142,n,20,C,'middle',600)}</a>`}).join('');
+FIG.indicepiezas=['-8 -8 464 652',()=>fondo(464,652)+indice(2)];
+WIKI.forma('indicepiezas',{lap:['-8 -8 916 330',()=>fondo(916,330)+indice(4)]});
 // PDH con números
 FIG.pdhpartes=['-8 -8 464 712',()=>{const X=101,Y=[.093,.159,.226,.293,.359,.438,.505,.572,.638,.704].map(v=>v*500+4);let b=fondo(464,712);
 Y.forEach((c,i)=>{if(i%3==0)b+=cab(`M34 ${c-8.5}H${X}`,NEG,6)+cab(`M34 ${c+8.5}H${X}`,ROJO,6)+cab(`M${X+246} ${c-8.5}H414`,ROJO,6)+cab(`M${X+246} ${c+8.5}H414`,NEG,6)});

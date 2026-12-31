@@ -57,7 +57,7 @@ Install the software while you still have internet. Joining Systemcore's Wi-Fi t
 
 ## The whole robot on one page
 
-Power on the left, Systemcore in the middle, network below. Two CAN buses are shown, and you have five.
+Follow the power from the battery to Systemcore and the radio. Two CAN buses are shown, and you have five.
 
 ![Wiring diagram: battery to main breaker to power distribution, which feeds Systemcore and the radio; CAN runs from Systemcore through motor controllers to a terminator; Ethernet runs from Systemcore to the radio’s RIO port, or to AUX2 on a V1](img/wire-en.png)
 

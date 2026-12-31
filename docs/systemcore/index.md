@@ -57,7 +57,7 @@ Instala el software mientras todavía tienes internet. Al unirte al Wi-Fi de Sys
 
 ## Todo el robot en una página
 
-La energía a la izquierda, Systemcore al centro y la red abajo. Se muestran dos buses CAN, y tienes cinco.
+Sigue la energía desde la batería hasta Systemcore y el radio. Se muestran dos buses CAN, y tienes cinco.
 
 ![Diagrama de cableado: la batería pasa por el interruptor principal a la distribución, que alimenta Systemcore y el radio; CAN va de Systemcore por los controladores hasta una resistencia terminal; Ethernet va de Systemcore al puerto RIO del radio, o a AUX2 si es un V1](img/wire-es.png)
 

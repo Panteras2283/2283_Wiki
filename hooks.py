@@ -56,6 +56,8 @@ PIEZAS = {n: f for f, ns in _TEMAS.items() for n in ns.split()}
 if repetidos := [n for ns in _TEMAS.values() for n in ns.split() if n in FIGS or sum(n in x.split() for x in _TEMAS.values()) > 1]:
     raise ValueError(f"Drawing name used twice: {sorted(set(repetidos))}")
 FIGS |= PIEZAS.keys()
+# dibujos de figuras.js con otro acomodo en el celular (formas.js)
+FORMAS = set("levanta borne voltaje cero vuelta equipo decide camino carrera envio velocidad posicion senal hurakan dev wire cualrepo flujogit elevador robot good bad".split())
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
 # nombre en negritas -> (grupo, opción); el mismo comando para dos sistemas o dos controladores
@@ -188,7 +190,8 @@ def on_page_content(html, page, config, files):
             else: run.append(b)
         flush()
         out.append(box)
-    dib = {PIEZAS[e["data-fig"]] for e in out.select("svg[data-fig]") if e["data-fig"] in PIEZAS}
-    page.meta["dibujos"] = ["piezas.js", *sorted(dib)] if dib else []
+    figs = {e["data-fig"] for e in out.select("svg[data-fig]")}
+    dib = {PIEZAS[n] for n in figs if n in PIEZAS}
+    page.meta["dibujos"] = (["formas.js"] if figs & FORMAS else []) + (["piezas.js", *sorted(dib)] if dib else [])
     page.meta["secciones"] = [(s["id"], s["menu"]) for s in sections[1:]]
     return str(out)
