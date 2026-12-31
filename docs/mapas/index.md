@@ -140,6 +140,7 @@ En 2027 cada mecanismo tiene su propia carpeta. Adentro, `Real` habla con los mo
 | Encontrar una falla eléctrica | [Diagnóstico](../electronica/diagnostico/index.md) |
 | Entender volts, amperes y ohms | [Lo básico](../electronica/basico/index.md) |
 | Conectar un motor o ver su límite | [Motores](../electronica/motores/index.md) |
+| Usar cilindros y aire a presión | [Neumática](../electronica/neumatica/index.md) |
 | Escoger un sensor o poner LEDs | [Sensores y LEDs](../electronica/sensores/index.md) |
 | Alimentar el radio o una cámara | [Radio y cámaras](../electronica/radio/index.md) |
 | Medir voltaje o resistencia por primera vez | [Medir voltaje](../electronica/voltaje/index.md) y [Medir resistencia](../electronica/resistencia/index.md) |

@@ -20,6 +20,7 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | Multímetro | [Leer](docs/electronica/multimetro/index.md) | [Read](docs/electronica/multimetro/index.en.md) |
 | Conectores | [Leer](docs/electronica/conectores/index.md) | [Read](docs/electronica/conectores/index.en.md) |
 | Motores | [Leer](docs/electronica/motores/index.md) | [Read](docs/electronica/motores/index.en.md) |
+| Neumática | [Leer](docs/electronica/neumatica/index.md) | [Read](docs/electronica/neumatica/index.en.md) |
 | Sensores y LEDs | [Leer](docs/electronica/sensores/index.md) | [Read](docs/electronica/sensores/index.en.md) |
 | Radio y cámaras | [Leer](docs/electronica/radio/index.md) | [Read](docs/electronica/radio/index.en.md) |
 | Medir voltaje | [Leer](docs/electronica/voltaje/index.md) | [Read](docs/electronica/voltaje/index.en.md) |

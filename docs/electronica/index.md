@@ -48,6 +48,7 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 | [Brownout](brownout/index.md) | Por qué baja el voltaje y el robot da tirones. Interactiva |
 | Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
 | [Motores](motores/index.md) | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
+| [Neumática](neumatica/index.md) | Aire a presión: qué pide el reglamento, cómo conectar el Pneumatic Hub, llenar, vaciar y encontrar fugas. Interactiva |
 | [Sensores y LEDs](sensores/index.md) | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
 | [Radio y cámaras](radio/index.md) | Con qué se alimenta cada uno y por qué se reinicia |
 | [Diagnóstico](diagnostico/index.md) | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |

@@ -13,6 +13,7 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- vista: robot -->    hace que el dibujo de arriba muestre la tabla siguiente al tocar cada pieza
   <!-- vista: destaca --> antes de un ##, resalta la sección completa
   <!-- vista: tornillo --> botones para escoger un tornillo; su ficha lee las tablas de la página
+  <!-- vista: circuito --> lo mismo que robot, con las piezas de la neumática
   <!-- vista: detalle --> guarda la tabla siguiente, que repite un dibujo, y la abre al tocar
   <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
 Un bloque de código con su nombre en negritas arriba (ver PESTANAS) se junta con el
@@ -39,6 +40,7 @@ PIEZAS = {n: f for f, ns in {
     "baterias.js": "recorrido beak pantalla destino etiqueta levantar terminales fallabateria derrame batsi batno",
     "pits.js": "flujofallas regreso encero roto",
     "tornillos.js": "ficha medir metrico usos barreno llavefloja roscas confunde dedos cabezas largo suma aprietasi aprietano salemal",
+    "neumatica.js": "limites circuito seguro valvulas pide prohibido hub cablea llenar vaciar fugas manguera teflon lucesph sintomas sceros cual inspecciona",
 }.items() for n in ns.split()}
 FIGS |= PIEZAS.keys()
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma

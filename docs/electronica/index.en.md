@@ -48,6 +48,7 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 | [Brownout](brownout/index.md) | Why the voltage drops and the robot gets jerky. Interactive |
 | Distribution | Which breaker goes on each motor and how long it holds. Interactive |
 | [Motors](motores/index.md) | Kraken, NEO and SPARK: wiring, screws and current limits |
+| [Pneumatics](neumatica/index.md) | Compressed air: what the rules ask for, how to wire the Pneumatic Hub, fill, vent and find leaks. Interactive |
 | [Sensors and LEDs](sensores/index.md) | Which one to use and which work on Systemcore’s 3.3 V |
 | [Radio and cameras](radio/index.md) | What powers each one and why it restarts |
 | [Diagnosis](diagnostico/index.md) | What you see, what to check and what is next, step by step. Interactive |

@@ -64,7 +64,7 @@ This is a proposal. It follows [Systemcore_Playground](https://github.com/Panter
 | Limelight | Goes straight to the radio’s AUX1 port, with 2027 firmware. | [Radio and cameras](../radio/index.md) |
 | Arducam | Its computer goes straight to AUX2, if the radio is a V1.5 or V2. PhotonVision must be the same version as in the code. | [Radio and cameras](../radio/index.md) |
 | LEDs | No network board: the signal comes from Smart I/O and the power from a 5 V regulator. | [Sensors and LEDs](../sensores/index.md) |
-| Pneumatics | Hurakán has none. If the new robot does, REV’s Pneumatic Hub goes on S0, with the PDH. | [Systemcore](../../systemcore/index.md) |
+| Pneumatics | Hurakán has none. If the new robot does, REV’s Pneumatic Hub goes on S0, with the PDH. | [Pneumatics](../neumatica/index.md) |
 
 <!-- menu: Ports -->
 
