@@ -142,7 +142,7 @@ Write the team, year and number on it. Then you know which one always fails and 
 Look at the Systemcore STATUS light. Very fast red means a brownout or a CAN fault, and its screen says which. If everything went dark, start at step 2.
 
 1. **Swap the battery.** It is the fastest step and helps the most. Try again with one you know is good.
-2. **Look for a loose joint.** Open the main breaker and unplug the battery. Wiggle the lugs on the battery, main breaker and distribution. If one turns, tighten it. If it looks brown, replace it.
+2. **Look for a loose joint.** Turn off the main breaker and unplug the battery. Wiggle the lugs on the battery, main breaker and distribution. If one turns, tighten it. If it looks brown, replace it.
 3. **Move the mechanism by hand.** Still with no battery. If it is stiff, something is jammed and the motor pulls too much.
 4. **Lower the supply limit.** Ask programming. Start with the mechanism that was moving when it cut out.
 5. **Don’t move everything at once.** Keep the swerve from accelerating while the shooter spins up.
@@ -151,6 +151,8 @@ Look at the Systemcore STATUS light. Very fast red means a brownout or a CAN fau
 
 ## Keep going
 
+- [Multimeter](../multimetro/index.md): how to measure the battery and four more things.
+- [Diagnosis](../diagnostico/index.md): if it was not the battery, start here.
 - [Wiring](../../cables/index.md): why we use 4 AWG and how to check a lug.
 - [Systemcore](../../systemcore/index.md): what each light says and the voltage limits.
 - [Robot battery](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): voltages, resistance, lugs and tests, from WPILib.

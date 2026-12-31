@@ -12,6 +12,9 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | CAN | [Leer](docs/can/index.md) | [Read](docs/can/index.en.md) |
 | Cables | [Leer](docs/cables/index.md) | [Read](docs/cables/index.en.md) |
 | Electrónica | [Leer](docs/electronica/index.md) | [Read](docs/electronica/index.en.md) |
+| Diagnóstico | [Leer](docs/electronica/diagnostico/index.md) | [Read](docs/electronica/diagnostico/index.en.md) |
+| Multímetro | [Leer](docs/electronica/multimetro/index.md) | [Read](docs/electronica/multimetro/index.en.md) |
+| Conectores | [Leer](docs/electronica/conectores/index.md) | [Read](docs/electronica/conectores/index.en.md) |
 | Batería | [Leer](docs/electronica/bateria/index.md) | [Read](docs/electronica/bateria/index.en.md) |
 | Tornillos | [Leer](docs/tornillos/index.md) | [Read](docs/tornillos/index.en.md) |
 | Ajuste | [Leer](docs/ajuste/index.md) | [Read](docs/ajuste/index.en.md) |

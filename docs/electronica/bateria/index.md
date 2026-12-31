@@ -142,7 +142,7 @@ Escríbele equipo, año y número. Así sabes cuál falla siempre y cuál guarda
 Mira la luz STATUS de Systemcore. En rojo muy rápido es un brownout o una falla de CAN, y su pantalla dice cuál. Si se apagó todo, empieza en el paso 2.
 
 1. **Cambia la batería.** Es lo más rápido y lo que más ayuda. Prueba otra vez con una que ya sabes que está bien.
-2. **Busca una unión floja.** Abre el interruptor y desconecta la batería. Mueve las terminales de la batería, del interruptor y de la distribución. Si una gira, apriétala. Si se ve café, cámbiala.
+2. **Busca una unión floja.** Apaga el interruptor y desconecta la batería. Mueve las terminales de la batería, del interruptor y de la distribución. Si una gira, apriétala. Si se ve café, cámbiala.
 3. **Mueve el mecanismo a mano.** Todavía sin batería. Si está duro, algo está atorado y el motor jala de más.
 4. **Baja el límite de supply.** Pídelo a programación. Empieza por el mecanismo que se movía cuando se apagó.
 5. **No muevas todo a la vez.** Evita que el swerve acelere mientras arranca el shooter.
@@ -151,6 +151,8 @@ Mira la luz STATUS de Systemcore. En rojo muy rápido es un brownout o una falla
 
 ## Para seguir
 
+- [Multímetro](../multimetro/index.md): cómo medir la batería y cuatro cosas más.
+- [Diagnóstico](../diagnostico/index.md): si no era la batería, empieza aquí.
 - [Cables](../../cables/index.md): por qué usamos 4 AWG y cómo revisar una terminal.
 - [Systemcore](../../systemcore/index.md): qué dice cada luz y los límites de voltaje.
 - [Batería del robot](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): voltajes, resistencia, terminales y pruebas, de WPILib. En inglés.

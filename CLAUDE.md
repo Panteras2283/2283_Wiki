@@ -31,6 +31,8 @@ FRC team wiki, in Spanish and English. MkDocs with its own design. Every merge t
 | New article | Folder in `docs/` with both languages → `nav` and `nav_translations` in `mkdocs.yml` → list in `docs/index.md` and `docs/index.en.md` → `README.md` → `FOTO` in `figuras.js` for its card |
 | New page inside a section, like Electronics | `docs/electronica/<page>/`, both languages → under its section in `nav` → link it from the section’s own page and from its drawing `mapa` in `figuras.js` → `README.md` |
 | Battery calculator numbers | They are read from the table in `docs/electronica/bateria`: three batteries, two cables, and the rest is added up. Keep that order |
+| Multimeter ranges | They are read from the second table in `docs/electronica/multimetro`: `< 7 V`, `7 – 26 V`, `> 26 V`. The first row that fits wins. The first table says how to measure, and the names must match |
+| Diagnosis questions | They are read from the table in `docs/electronica/diagnostico`. A cell that starts with `→ A4` goes to that step; anything else is the fix |
 | New drawing | Function in `figuras.js`, its Spanish text in `ES`, its size in `FIG` → name in `FIGS` in `hooks.py` → PNG for both languages in the article's `img/`. 560 wide reads well on a phone |
 | Command that changes with the system | **Windows** in bold and its code block, then **Mac and Linux** and its own. Same with **roboRIO, 2026** and **Systemcore, 2027**. The names are in `PESTANAS` in `hooks.py` |
 | Hurakán's IDs | The code is the source, at the commit linked in `docs/codigo`. They appear in the table in `docs/can`, and in `robot` and `hurakan` in `figuras.js` |

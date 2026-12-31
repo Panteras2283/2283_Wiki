@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 142 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 145 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -122,9 +122,32 @@
 | Where to start | Where do I start | `#where-do-i-start` |
 | Guides | What each guide covers | `#what-each-guide-covers` |
 
+### [Diagnosis: something failed, what do I check?](docs/electronica/diagnostico/index.en.md)
+
+`docs/electronica/diagnostico/index.en.md` · 90 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| What’s wrong | What is the robot doing? | `#what-is-the-robot-doing` |
+| Lights | On the distribution, off is good | `#on-the-distribution-off-is-good` |
+| After | Once you fixed it | `#once-you-fixed-it` |
+| Next | Keep going | `#keep-going` |
+
+### [Multimeter: what to measure and what to expect](docs/electronica/multimetro/index.en.md)
+
+`docs/electronica/multimetro/index.en.md` · 106 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The dial | Three positions are enough | `#three-positions-are-enough` |
+| The leads | Black in COM, red in VΩ | `#black-in-com-red-in-v` |
+| Measure | Pick what you measure and type what it read | `#pick-what-you-measure-and-type-what-it-read` |
+| It can’t | What the multimeter doesn’t tell you | `#what-the-multimeter-doesnt-tell-you` |
+| Next | Keep going | `#keep-going` |
+
 ### [Battery: why the robot gets weak](docs/electronica/bateria/index.en.md)
 
-`docs/electronica/bateria/index.en.md` · 164 lines, 2 tables, 1 code blocks
+`docs/electronica/bateria/index.en.md` · 166 lines, 2 tables, 1 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -135,6 +158,20 @@
 | Charge | Charge it and rotate it | `#charge-it-and-rotate-it` |
 | Care | It weighs 13 pounds and can spark | `#it-weighs-13-pounds-and-can-spark` |
 | In the pit | The robot is jerky: check in this order | `#the-robot-is-jerky-check-in-this-order` |
+| Next | Keep going | `#keep-going` |
+
+### [Connectors: crimp, solder and test](docs/electronica/conectores/index.en.md)
+
+`docs/electronica/conectores/index.en.md` · 126 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | Which connector goes where | `#which-connector-goes-where` |
+| Crimp | Make a Powerpole step by step | `#make-a-powerpole-step-by-step` |
+| Systemcore | For Systemcore, buy the cables ready made | `#for-systemcore-buy-the-cables-ready-made` |
+| Solder | Solder only boards and sensors | `#solder-only-boards-and-sensors` |
+| Test | Test your crimp before you trust it | `#test-your-crimp-before-you-trust-it` |
+| Do and don’t | What makes the difference | `#what-makes-the-difference` |
 | Next | Keep going | `#keep-going` |
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
@@ -227,6 +264,7 @@
 | `caida` | electronica/bateria |
 | `calibres` | cables |
 | `camino` | primer-dia |
+| `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
 | `cualrepo` | mapas |
 | `dev` | systemcore |
@@ -238,10 +276,13 @@
 | `largo` | tornillos |
 | `mapa` | electronica |
 | `medida` | tornillos |
+| `metro` | electronica/multimetro |
 | `pelar` | cables |
+| `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `robot` | mapas, can |
 | `roscas` | tornillos |
 | `senal` | can |
+| `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |
 | `wire` | systemcore |

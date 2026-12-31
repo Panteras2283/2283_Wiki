@@ -31,6 +31,8 @@ Wiki del equipo de FRC, en español e inglés. MkDocs con diseño propio. Todo l
 | Artículo nuevo | Carpeta en `docs/` con los dos idiomas → `nav` y `nav_translations` en `mkdocs.yml` → lista de `docs/index.md` y `docs/index.en.md` → `README.md` → `FOTO` en `figuras.js` para su tarjeta |
 | Página nueva dentro de una sección, como Electrónica | `docs/electronica/<página>/`, los dos idiomas → bajo su sección en `nav` → enlázala desde la página de la sección y desde su dibujo `mapa` en `figuras.js` → `README.md` |
 | Los números de la calculadora de batería | Se leen de la tabla de `docs/electronica/bateria`: tres baterías, dos cables, y lo demás se suma. Conserva ese orden |
+| Los rangos del multímetro | Se leen de la segunda tabla de `docs/electronica/multimetro`: `< 7 V`, `7 – 26 V`, `> 26 V`. Gana la primera fila que cumple. La primera tabla dice cómo medir, y los nombres deben ser iguales |
+| Las preguntas del diagnóstico | Se leen de la tabla de `docs/electronica/diagnostico`. Una celda que empieza con `→ A4` manda a ese paso; lo demás es la solución |
 | Dibujo nuevo | Función en `figuras.js`, su texto en español en `ES`, su tamaño en `FIG` → nombre en `FIGS` en `hooks.py` → PNG de los dos idiomas en el `img/` del artículo. Con 560 de ancho se lee bien en un celular |
 | Comando que cambia con el sistema | **Windows** en negritas y su bloque de código, luego **Mac y Linux** y el suyo. Igual con **roboRIO, 2026** y **Systemcore, 2027**. Los nombres están en `PESTANAS`, en `hooks.py` |
 | IDs de Hurakán | La fuente es el código, en el commit que enlaza `docs/codigo`. Salen en la tabla de `docs/can`, y en `robot` y `hurakan` de `figuras.js` |

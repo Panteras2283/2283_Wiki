@@ -14,7 +14,7 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 ### Nunca he soldado
 
-Lo básico, Multímetro, Conectores y luego [Cables](../cables/index.md). Con eso ya puedes hacer un cable que no falla.
+[Multímetro](multimetro/index.md), [Conectores](conectores/index.md) y luego [Cables](../cables/index.md). Con eso ya puedes hacer un cable que no falla.
 
 ### Voy a armar el tablero
 
@@ -22,7 +22,7 @@ Lo básico, Multímetro, Conectores y luego [Cables](../cables/index.md). Con es
 
 ### Estoy en el pit y algo falló
 
-Si da tirones, [Batería](bateria/index.md). Si faltan motores, [CAN](../can/index.md). Si se apagó todo, [Cables](../cables/index.md).
+[Diagnóstico](diagnostico/index.md) te hace una pregunta a la vez hasta llegar a la falla.
 
 <!-- menu: Guías -->
 
@@ -31,12 +31,12 @@ Si da tirones, [Batería](bateria/index.md). Si faltan motores, [CAN](../can/ind
 | Guía | Para qué |
 |---|---|
 | Lo básico | Volts, amperes, ohms y cómo no lastimarte |
-| Multímetro | Seis mediciones y qué número esperar. Escribes lo que marcó y te dice qué sigue. Interactiva |
-| Conectores | Ponchar, poner terminales y soldar |
+| [Multímetro](multimetro/index.md) | Cinco mediciones y qué número esperar. Escribes lo que marcó y te dice qué sigue. Interactiva |
+| [Conectores](conectores/index.md) | Ponchar, poner terminales y soldar |
 | [Batería](bateria/index.md) | Medirla, cargarla y evitar brownouts. Interactiva |
 | Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
 | Motores | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
 | Sensores y LEDs | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
 | Radio y cámaras | Con qué se alimenta cada uno y por qué se reinicia |
-| Diagnóstico | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |
+| [Diagnóstico](diagnostico/index.md) | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |
 | Tablero e inspección | Dónde va cada cosa, primer encendido y lista para inspección. Interactiva |

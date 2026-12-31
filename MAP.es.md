@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 142 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 145 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -122,9 +122,32 @@
 | Por dónde | Por dónde empiezo | `#por-donde-empiezo` |
 | Guías | Qué trae cada guía | `#que-trae-cada-guia` |
 
+### [Diagnóstico: algo falló, ¿qué reviso?](docs/electronica/diagnostico/index.md)
+
+`docs/electronica/diagnostico/index.md` · 90 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué le pasa | ¿Qué le pasa al robot? | `#que-le-pasa-al-robot` |
+| Luces | En la distribución, apagado es bueno | `#en-la-distribucion-apagado-es-bueno` |
+| Después | Cuando ya lo arreglaste | `#cuando-ya-lo-arreglaste` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Multímetro: qué mides y qué número esperar](docs/electronica/multimetro/index.md)
+
+`docs/electronica/multimetro/index.md` · 106 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La perilla | Tres posiciones bastan | `#tres-posiciones-bastan` |
+| Los cables | El negro en COM, el rojo en VΩ | `#el-negro-en-com-el-rojo-en-v` |
+| Mide | Escoge qué mides y escribe lo que marcó | `#escoge-que-mides-y-escribe-lo-que-marco` |
+| No puede | Lo que el multímetro no te dice | `#lo-que-el-multimetro-no-te-dice` |
+| Sigue | Para seguir | `#para-seguir` |
+
 ### [Batería: por qué el robot pierde fuerza](docs/electronica/bateria/index.md)
 
-`docs/electronica/bateria/index.md` · 164 líneas, 2 tablas, 1 bloques de código
+`docs/electronica/bateria/index.md` · 166 líneas, 2 tablas, 1 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -135,6 +158,20 @@
 | Cárgala | Cárgala y rótala | `#cargala-y-rotala` |
 | Cuidado | Pesa seis kilos y puede sacar chispas | `#pesa-seis-kilos-y-puede-sacar-chispas` |
 | En el pit | El robot da tirones: revisa en este orden | `#el-robot-da-tirones-revisa-en-este-orden` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Conectores: ponchar, soldar y probar](docs/electronica/conectores/index.md)
+
+`docs/electronica/conectores/index.md` · 126 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál va | Qué conector va en cada lugar | `#que-conector-va-en-cada-lugar` |
+| Ponchar | Haz un Powerpole paso a paso | `#haz-un-powerpole-paso-a-paso` |
+| Systemcore | Para Systemcore, compra los cables hechos | `#para-systemcore-compra-los-cables-hechos` |
+| Soldar | Suelda solo placas y sensores | `#suelda-solo-placas-y-sensores` |
+| Probar | Prueba tu ponchado antes de confiar en él | `#prueba-tu-ponchado-antes-de-confiar-en-el` |
+| Sí y no | Lo que hace la diferencia | `#lo-que-hace-la-diferencia` |
 | Sigue | Para seguir | `#para-seguir` |
 
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
@@ -227,6 +264,7 @@
 | `caida` | electronica/bateria |
 | `calibres` | cables |
 | `camino` | primer-dia |
+| `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
 | `cualrepo` | mapas |
 | `dev` | systemcore |
@@ -238,10 +276,13 @@
 | `largo` | tornillos |
 | `mapa` | electronica |
 | `medida` | tornillos |
+| `metro` | electronica/multimetro |
 | `pelar` | cables |
+| `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `robot` | mapas, can |
 | `roscas` | tornillos |
 | `senal` | can |
+| `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |
 | `wire` | systemcore |

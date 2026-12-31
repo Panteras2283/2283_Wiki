@@ -14,7 +14,7 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 ### I have never soldered
 
-Basics, Multimeter, Connectors and then [Wiring](../cables/index.md). That is enough to make a cable that doesn’t fail.
+[Multimeter](multimetro/index.md), [Connectors](conectores/index.md) and then [Wiring](../cables/index.md). That is enough to make a cable that doesn’t fail.
 
 ### I’m building the board
 
@@ -22,7 +22,7 @@ Basics, Multimeter, Connectors and then [Wiring](../cables/index.md). That is en
 
 ### I’m in the pit and something failed
 
-If it is jerky, [Battery](bateria/index.md). If motors are missing, [CAN](../can/index.md). If everything went dark, [Wiring](../cables/index.md).
+[Diagnosis](diagnostico/index.md) asks you one question at a time until you reach the fault.
 
 <!-- menu: Guides -->
 
@@ -31,12 +31,12 @@ If it is jerky, [Battery](bateria/index.md). If motors are missing, [CAN](../can
 | Guide | What for |
 |---|---|
 | Basics | Volts, amps, ohms and how not to get hurt |
-| Multimeter | Six measurements and the number to expect. Type your reading and it tells you what is next. Interactive |
-| Connectors | Crimping, lugs and soldering |
+| [Multimeter](multimetro/index.md) | Five measurements and the number to expect. Type your reading and it tells you what is next. Interactive |
+| [Connectors](conectores/index.md) | Crimping, lugs and soldering |
 | [Battery](bateria/index.md) | Measure it, charge it and avoid brownouts. Interactive |
 | Distribution | Which breaker goes on each motor and how long it holds. Interactive |
 | Motors | Kraken, NEO and SPARK: wiring, screws and current limits |
 | Sensors and LEDs | Which one to use and which work on Systemcore’s 3.3 V |
 | Radio and cameras | What powers each one and why it restarts |
-| Diagnosis | What you see, what to check and what is next, step by step. Interactive |
+| [Diagnosis](diagnostico/index.md) | What you see, what to check and what is next, step by step. Interactive |
 | Board and inspection | Where everything goes, first power-on and inspection list. Interactive |
