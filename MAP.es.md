@@ -22,7 +22,7 @@
 
 ### [Wiki de Panteras 2283](docs/index.md)
 
-`docs/index.md` · 26 líneas, 0 tablas, 0 bloques de código
+`docs/index.md` · 28 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 150 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 152 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -113,9 +113,42 @@
 | Revisión | Antes de cada partido | `#antes-de-cada-partido` |
 | Sigue | Para seguir | `#para-seguir` |
 
+### [Lista de pits](docs/pits/index.md)
+
+`docs/pits/index.md` · 195 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Tiempo | Usa bien el tiempo | `#usa-bien-el-tiempo` |
+| Quién | Cada quien lo suyo | `#cada-quien-lo-suyo` |
+| Lista | Antes de cada partido | `#antes-de-cada-partido` |
+| Hurakán | Hurakán: acomódalo antes de encender | `#hurakan-acomodalo-antes-de-encender` |
+| Se rompió | Algo se rompió | `#algo-se-rompio` |
+| Fallas | Fallas comunes | `#fallas-comunes` |
+| Qué llevar | Qué llevar a los pits | `#que-llevar-a-los-pits` |
+| Bitácora | Anota cada falla | `#anota-cada-falla` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Baterías: carga, prueba y cuidado](docs/baterias/index.md)
+
+`docs/baterias/index.md` · 156 líneas, 4 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Ciclo | De un partido al siguiente | `#de-un-partido-al-siguiente` |
+| Voltaje | Qué te dice el voltaje | `#que-te-dice-el-voltaje` |
+| Salud | Cómo saber si es buena | `#como-saber-si-es-buena` |
+| Etiqueta | Etiqueta y registra cada una | `#etiqueta-y-registra-cada-una` |
+| Levantarla | Nunca la levantes de los cables | `#nunca-la-levantes-de-los-cables` |
+| Terminales | Conecta bien las terminales | `#conecta-bien-las-terminales` |
+| Fallas | Qué puede estar pasando | `#que-puede-estar-pasando` |
+| Seguridad | Si gotea o está rota | `#si-gotea-o-esta-rota` |
+| Lista | Lista rápida | `#lista-rapida` |
+| Sigue | Para seguir | `#para-seguir` |
+
 ### [Electrónica](docs/electronica/index.md)
 
-`docs/electronica/index.md` · 48 líneas, 1 tablas, 0 bloques de código
+`docs/electronica/index.md` · 50 líneas, 1 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -137,7 +170,7 @@
 
 ### [Diagnóstico: algo falló, ¿qué reviso?](docs/electronica/diagnostico/index.md)
 
-`docs/electronica/diagnostico/index.md` · 90 líneas, 2 tablas, 0 bloques de código
+`docs/electronica/diagnostico/index.md` · 91 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -178,18 +211,16 @@
 | Qué dice | Qué quiere decir el número | `#que-quiere-decir-el-numero` |
 | Sigue | Para seguir | `#para-seguir` |
 
-### [Batería: por qué el robot pierde fuerza](docs/electronica/bateria/index.md)
+### [Brownout: por qué el robot pierde fuerza](docs/electronica/brownout/index.md)
 
-`docs/electronica/bateria/index.md` · 166 líneas, 2 tablas, 1 bloques de código
+`docs/electronica/brownout/index.md` · 117 líneas, 1 tablas, 1 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
 | La idea | Casi todo se pierde dentro de la batería | `#casi-todo-se-pierde-dentro-de-la-bateria` |
 | Muévele | Muévele y mira cuánto queda | `#muevele-y-mira-cuanto-queda` |
 | Dos corrientes | El motor y la batería no ven la misma corriente | `#el-motor-y-la-bateria-no-ven-la-misma-corriente` |
-| Mídela | Mide tu batería con el multímetro | `#mide-tu-bateria-con-el-multimetro` |
-| Cárgala | Cárgala y rótala | `#cargala-y-rotala` |
-| Cuidado | Pesa seis kilos y puede sacar chispas | `#pesa-seis-kilos-y-puede-sacar-chispas` |
+| La batería | Primero descarta la batería | `#primero-descarta-la-bateria` |
 | En el pit | El robot da tirones: revisa en este orden | `#el-robot-da-tirones-revisa-en-este-orden` |
 | Sigue | Para seguir | `#para-seguir` |
 
@@ -315,7 +346,7 @@
 
 ### [Cómo contribuir](docs/contribuir.md)
 
-`docs/contribuir.md` · 41 líneas, 0 tablas, 0 bloques de código
+`docs/contribuir.md` · 42 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -333,26 +364,33 @@
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
 | `barrera` | electronica/sensores |
+| `borne` | baterias |
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
 | `cadena` | cables |
-| `caida` | electronica/bateria |
+| `caida` | electronica/brownout |
 | `calibres` | cables |
 | `camino` | primer-dia |
 | `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
+| `cero` | pits |
+| `ciclo` | baterias |
 | `cualrepo` | mapas |
+| `decide` | pits |
 | `dev` | systemcore |
 | `elevador` | codigo |
 | `envio` | primer-dia |
+| `equipo` | pits |
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
 | `kraken` | electronica/motores |
 | `largo` | tornillos |
+| `levanta` | baterias |
 | `mapa` | electronica |
 | `medida` | tornillos |
+| `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
 | `pelar` | cables |
 | `ponchado` | electronica/conectores |
@@ -364,5 +402,6 @@
 | `senal` | can |
 | `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |
-| `voltaje` | electronica/voltaje |
+| `voltaje` | baterias |
+| `vuelta` | pits |
 | `wire` | systemcore |

@@ -132,6 +132,9 @@ En 2027 cada mecanismo tiene su propia carpeta. Adentro, `Real` habla con los mo
 | Encontrar kP y kV | [Ajuste](../ajuste/index.md) |
 | Encender Systemcore por primera vez | [Systemcore: primer arranque](../systemcore/index.md#primer-arranque-de-la-caja-a-habilitado) |
 | Conectar la laptop al robot | [Systemcore: conexión](../systemcore/index.md#puedes-probar-sin-el-radio-del-robot) |
+| Revisar el robot entre partidos | [Lista de pits](../pits/index.md#antes-de-cada-partido) |
+| Saber qué hacer si algo se rompe | [Pits: algo se rompió](../pits/index.md#algo-se-rompio) |
+| Cargar o probar una batería | [Baterías](../baterias/index.md) |
 | Saber por qué el robot da tirones | [Brownout: el robot da tirones](../electronica/brownout/index.md#el-robot-da-tirones-revisa-en-este-orden) |
 | Encontrar una falla eléctrica | [Diagnóstico](../electronica/diagnostico/index.md) |
 | Entender volts, amperes y ohms | [Lo básico](../electronica/basico/index.md) |

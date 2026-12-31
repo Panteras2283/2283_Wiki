@@ -11,6 +11,8 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | Mapas | [Leer](docs/mapas/index.md) | [Read](docs/mapas/index.en.md) |
 | CAN | [Leer](docs/can/index.md) | [Read](docs/can/index.en.md) |
 | Cables | [Leer](docs/cables/index.md) | [Read](docs/cables/index.en.md) |
+| Lista de pits | [Leer](docs/pits/index.md) | [Read](docs/pits/index.en.md) |
+| Baterías | [Leer](docs/baterias/index.md) | [Read](docs/baterias/index.en.md) |
 | Electrónica | [Leer](docs/electronica/index.md) | [Read](docs/electronica/index.en.md) |
 | Lo básico | [Leer](docs/electronica/basico/index.md) | [Read](docs/electronica/basico/index.en.md) |
 | Diagnóstico | [Leer](docs/electronica/diagnostico/index.md) | [Read](docs/electronica/diagnostico/index.en.md) |
