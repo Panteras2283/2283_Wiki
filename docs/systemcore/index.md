@@ -59,7 +59,7 @@ Instala el software mientras todavía tienes internet. Al unirte al Wi-Fi de Sys
 
 La energía a la izquierda, Systemcore al centro y la red abajo. Se muestran dos buses CAN, y tienes cinco.
 
-![Diagrama de cableado: la batería pasa por el interruptor principal a la distribución, que alimenta Systemcore y el radio; CAN va de Systemcore por los controladores hasta una resistencia terminal; Ethernet va de Systemcore al radio](img/wire-es.png)
+![Diagrama de cableado: la batería pasa por el interruptor principal a la distribución, que alimenta Systemcore y el radio; CAN va de Systemcore por los controladores hasta una resistencia terminal; Ethernet va de Systemcore al puerto RIO del radio, o a AUX2 si es un V1](img/wire-es.png)
 
 No se muestra la energía de los motores ni de sus controladores para que sea más claro. La división de buses es un ejemplo. Elige la tuya por subsistema.
 
@@ -89,7 +89,7 @@ Extremos de los cables, con los hilos hacia arriba. Revisa las letras impresas j
 
 <!-- vista: plugs -->
 
-- **PWR/BRIDGE:** Pines 1 a 4: CAN L, CAN H, +, −. Micro-Fit+. Energía 18 AWG, CAN 20 AWG.
+- **PWR/BRIDGE:** Pines 1 a 4: CAN L, CAN H, +, −, en dos filas, como los ves en el puerto. Micro-Fit+. Energía 18 AWG, CAN 20 AWG.
 - **Bus CAN:** Pines 1 a 2: alto, bajo. Molex SL, par trenzado 22 AWG.
 - **Smart I/O:** Pines 1 a 3: −, 3.3 V, señal. Molex SL, 22 AWG. PWM, digital, analógico, LED, encoder.
 - **I2C:** Pines 1 a 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Orden Qwiic.

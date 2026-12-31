@@ -4,7 +4,7 @@
 
 Most faults are at the end of the wire, not in the middle. Here is how to make one that lasts the whole regional.
 
-![Three crimps. Right: the copper fills the barrel and shows a little. Wrong: strands outside. Wrong: it clamps the plastic](img/ponchado-en.png)
+![Three crimps. Right: the copper fills the barrel and goes no further. Wrong: strands outside. Wrong: it clamps the plastic](img/ponchado-en.png)
 
 Crimping is squeezing a metal terminal onto the copper with a special tool. Regular pliers don’t work.
 

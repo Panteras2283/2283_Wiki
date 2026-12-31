@@ -4,7 +4,7 @@
 
 La mayoría de las fallas están en la punta del cable, no en medio. Aquí está cómo hacer una que aguante todo el regional.
 
-![Tres ponchados. Bien: el cobre llena el barril y asoma un poco. Mal: hilos fuera. Mal: aprieta el plástico](img/ponchado-es.png)
+![Tres ponchados. Bien: el cobre llena el barril y no se pasa. Mal: hilos fuera. Mal: aprieta el plástico](img/ponchado-es.png)
 
 Ponchar es apretar una terminal de metal contra el cobre con una herramienta especial. Unas pinzas normales no sirven.
 

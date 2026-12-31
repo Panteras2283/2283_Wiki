@@ -24,7 +24,7 @@ Every battery always follows this path. Never skip a step.
 
 ## What the voltage tells you
 
-![Voltage scale: charged from 12.7 to 13.5 V, swap at 12.5 V, motors cut out at 6.3 V and the roboRIO restarts at 4.5 V](img/voltaje-en.png)
+![Voltage scale: charged from 12.7 to 13.5 V, swap at 12.5 V, motors cut out at 6.75 V and the roboRIO restarts at 4.5 V](img/voltaje-en.png)
 
 Voltage drops when the motors pull hard and recovers when they let go.
 
@@ -32,7 +32,7 @@ Voltage drops when the motors pull hard and recovers when they let go.
 |---|---|
 | 12.7 to 13.5 V, disconnected | Charged. |
 | 12.5 V or less, robot sitting still | Swap it before the match. |
-| Under 6.3 V, driving | The roboRIO cuts the motors until it’s back over 7.5 V. On Systemcore this happens at 6.75 V. |
+| Under 6.75 V, driving | The roboRIO 2 and Systemcore cut the motors until it’s back over 7.5 V. The [roboRIO 1](https://docs.wpilib.org/en/2026/docs/software/roborio-info/roborio-brownouts.html) cuts them at 6.3 V. |
 | Under 4.5 V | The controller may restart mid-match. |
 
 A bad battery can also read 13 V at rest. Voltage tells you whether it’s charged, not whether it’s healthy.
