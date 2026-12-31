@@ -54,7 +54,7 @@ _TEMAS = {
     "mapas.js": "",
     "ajuste.js": "",
     "codigo.js": "",
-    "systemcore.js": "",
+    "systemcore.js": "scseis scimagen sccablea sci2c sccadena sccanes scsinradio scapp4 scporque scescritorio scbrown scpantalla scflujo scfalla scsi scno scantes scfalta scyasabe",
     "contribuir.js": "",
     "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
 }
