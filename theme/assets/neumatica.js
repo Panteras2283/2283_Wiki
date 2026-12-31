@@ -46,7 +46,7 @@ taladro=(x,y)=>G(x,y,1,R(-19,-70,38,50,'#f0c63c','#111',7,3)+R(17,-62,46,20,'#33
 num=(x,y,n)=>O(x,y,15,'var(--hero)','var(--bg)',2)+T(x,y+6.5,n,19,'var(--heroink)','middle',700);
 
 // los dos límites
-FIG.limites=['-8 -8 464 308',()=>fondo(464,308)+[[108,'Tanks',120,ALTA,'120 psi max','rule R807'],[340,'Working',60,AZ,'60 psi max','rule R808']].map(([x,a,v,c,b,r])=>T(x,24,a,22,C,'middle',600)+R(x-34,32,68,7,c,'none',3)+man(x,140,90,v==120?95:38,v,1)+T(x,264,b,23,C,'middle',600)+T(x,287,r,16,'var(--mut)')).join('')];
+FIG.presiones=['-8 -8 464 308',()=>fondo(464,308)+[[108,'Tanks',120,ALTA,'120 psi max','rule R807'],[340,'Working',60,AZ,'60 psi max','rule R808']].map(([x,a,v,c,b,r])=>T(x,24,a,22,C,'middle',600)+R(x-34,32,68,7,c,'none',3)+man(x,140,90,v==120?95:38,v,1)+T(x,264,b,23,C,'middle',600)+T(x,287,r,16,'var(--mut)')).join('')];
 
 // el camino completo del aire
 const pz=(k,b)=>`<g class="pz" data-p="${k}">${b}</g>`,rot=(y,n,a,b)=>num(215,y-7,n)+T(240,y,a,19,C,'start',600)+T(240,y+22,b,15.5,'var(--mut)','start'),bl=(y,h)=>R(0,y,448,h,'#0000','none',8);
@@ -99,7 +99,7 @@ L('M71 100V68M121 100V34M236 100V68','var(--red)',3)+T(71,34,'Nason',17,C,'middl
 L('M79 288V318M121 288V356M236 288V318','var(--red)',3)+num(79,330,2)+T(2,366,'Compressor',17,C,'start',600)+num(121,362,1)+T(142,368,'Voltage',17,C,'start',600)+num(236,330,4)+T(258,336,'Valves 8 to 15',17,C,'start',600)+
 L('M432 68V156H424M432 352V212H424','var(--red)',3)+num(432,56,6)+T(446,32,'Power',17,C,'end',600)+num(432,362,5)+T(408,368,'CAN',17,C,'end',600)];
 const zoom=(x,y,s,o)=>rec(0,0,300,190,hub(x,y,s,o));
-WIKI.pasos('cablea',[
+WIKI.pasos('conectaph',[
 ()=>zoom(-192,-296,2.6)+R(68,24,122,134,'none','var(--red)',12,5),
 ()=>zoom(-42,-290,2.2)+cab('M99 88V170H186',ROJO,16)+cab('M147 88V146H186',NEG,16)+comp(178,104,.68),
 ()=>zoom(-190,60,2.4)+cab('M91 0V70',NEG,20)+R(72,54,36,44,'#1b1b1b','#fff',4,3)+ojo(91,96,40),
@@ -153,7 +153,7 @@ WIKI.pasos('teflon',[
 const NA='#ff8a1f',MG='#e23bd0',CI='#25c4dc',VD='#39c463',AZU='#2f6bff',BL='#ffffff',LUC=[[[VD],0,'Solid green','Talking to the robot. Good'],[[CI],0,'Solid cyan','Connected to the laptop'],[[MG],1,'Magenta, blinks','Hears no controller. Outputs off'],[[ROJO,NA],1,'Red and orange, take turns','Fail-safe. Outputs off'],[[NA,'#f3cb2e'],1,'Orange and yellow, take turns','CAN wiring fault'],[[NA,AZU],1,'Orange and blue, take turns','Low battery'],[[NA,CI],1,'Orange and cyan, take turns','Fault inside the hub'],[[NA,MG],1,'Orange and magenta, take turns','A valve draws too much'],[[NA,VD],1,'Orange and green, take turns','The compressor draws too much'],[[BL,AZU],1,'White and blue, take turns','Updating. Do not cut power'],[[AZU,BL],0,'Solid blue or white','Firmware stopped. Restart it'],[['#3a3a3a'],0,'Off','No power, or + and − swapped']];
 FIG.lucesph=['-8 -8 464 734',()=>fondo(464,734)+LUC.map(([c,k,a,b],i)=>{const y=34+60*i;return(i?L(`M0 ${y-30}H448`,'var(--line)',1.5):'')+c.map((q,j)=>luz(c.length>1?28+44*j:50,y,q,k?'fast':'',12).replace('class="fast"',`class="fast" style="animation-delay:${j?-.25:0}s"`)).join('')+T(108,y-3,a,19,C,'start',600)+T(108,y+19,b,16.5,'var(--mut)','start')}).join('')];
 
-WIKI.pasos('sintomas',[
+WIKI.pasos('fallasph',[
 ()=>rec(0,0,300,82,hub(-630,-44,2.5,{ch:[0]}))+valv(30,102,1.35,2,0)+T(276,148,'?',52,'var(--red)','middle',700),
 ()=>man(70,82,54,0,60)+T(70,168,'0',34,C,'middle',600)+cil(146,60,.9,.02,120,-1)+mal(262,140),
 ()=>rec(0,0,300,190,hub(-190,60,2.4))+cab('M50 0V70',NEG,20)+R(31,54,36,44,'#1b1b1b','#fff',4,3)+mal(50,120)],'');
@@ -164,7 +164,7 @@ return fondo(464,490)+rec(100,290,283,164,P.pdh(100,-124,1.15,{20:'#f0c63c'}))+c
 P.sc(116,34,.95)+can('M203 42V14H426V194H392')+R(214,1,46,26,'#1b7a3c','#fff',5,2)+t(237,20,'S0',18)+hub(160,148,.55)+can('M392 211H440V466H186V424')+
 T(150,196,'REV PH',19,C,'end',600)+T(150,218,'ID 1',18,'var(--mut)','end')+T(32,274,'20 A fuse',18,C,'start',600)+T(92,392,'PDH',19,C,'end',600)+T(92,414,'ID 1',18,'var(--mut)','end')+R(208,403,20,45,'none','var(--red)',4,4)}];
 // neumática o motor
-WIKI.pasos('cual',[
+WIKI.pasos('airemotor',[
 ()=>cil(20,34,1,.02,130)+cil(20,106,1,1,130)+T(150,178,'2 positions',21,C,'middle',600),
 ()=>`<g transform="translate(122 118)">${[-140,-95,-50].map((a,i)=>`<g transform="rotate(${a})" opacity="${i==1?1:.3}">${viga(0,-11,104,22)}</g>`).join('')}</g>`+P.neo(122,89,1)+O(122,118,13,'#55575a','#222',3)+T(150,178,'any position',21,C,'middle',600)],'',1);
 // inspección
