@@ -79,7 +79,7 @@
 
 ### [CAN: cómo funciona, cómo cablearlo y cómo repararlo](docs/can/index.md)
 
-`docs/can/index.md` · 228 líneas, 4 tablas, 2 bloques de código
+`docs/can/index.md` · 242 líneas, 1 tablas, 2 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -115,7 +115,7 @@
 
 ### [Lista de pits](docs/pits/index.md)
 
-`docs/pits/index.md` · 195 líneas, 2 tablas, 0 bloques de código
+`docs/pits/index.md` · 207 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -131,7 +131,7 @@
 
 ### [Baterías: carga, prueba y cuidado](docs/baterias/index.md)
 
-`docs/baterias/index.md` · 156 líneas, 4 tablas, 0 bloques de código
+`docs/baterias/index.md` · 201 líneas, 3 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -377,8 +377,8 @@
 | `bad` | can, systemcore |
 | `barrera` | electronica/sensores |
 | `borne` | baterias |
-| `bus` | can |
-| `busca` | can |
+| `bus` | - |
+| `busca` | - |
 | `cabezas` | tornillos |
 | `cadena` | - |
 | `caida` | electronica/brownout |
@@ -386,7 +386,7 @@
 | `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
 | `cero` | pits |
-| `ciclo` | baterias |
+| `ciclo` | - |
 | `cualrepo` | mapas |
 | `decide` | pits |
 | `dev` | systemcore |

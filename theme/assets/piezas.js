@@ -61,7 +61,7 @@ WIKI.P=P;
 // pasos(nombre, [función,...], marca): cada función dibuja en 300 x 190. marca: 'n' número, 'si' palomita, 'no' tache, '' nada.
 // En el celular el dibujo va chico junto al texto: letras de 26 o más, o pon grande=1 para que ocupe todo el ancho.
 WIKI.pasos=(n,fs,m='n',grande=0)=>{const g=12,f=Math.ceil(fs.length/2),mk=i=>m=='n'?O(22,22,16,'var(--hero)')+T(22,28.5,i+1,19,'var(--heroink)','middle',600):m=='si'?P.bien(24,24):m=='no'?P.mal(24,24):'';
-WIKI.FIG[n]=[`-8 -8 628 ${f*202+4}`,()=>R(-8,-8,628,f*202+4,'var(--soft)','none',12)+fs.map((d,i)=>`<g transform="translate(${i%2*(300+g)} ${(i>>1)*202})">${R(0,0,300,190,'var(--bg)','var(--line)',10,2)}${d()}${mk(i)}</g>`).join('')];
+WIKI.FIG[n]=[`-8 -8 628 ${f*202+4}`,()=>R(-8,-8,628,f*202+4,'var(--soft)','none',12)+fs.map((d,i)=>`<svg x="${i%2*(300+g)}" y="${(i>>1)*202}" width="300" height="190" viewBox="0 0 300 190">${R(1,1,298,188,'var(--bg)','var(--line)',10,2)}${d()}${mk(i)}</svg>`).join('')];
 const v=document.querySelector(`svg[data-fig="${n}"]`);if(!v)return;const fig=v.closest('figure'),l=fig.nextElementSibling;if(!l?.matches('ol,ul,.g')||l.children.length!=fs.length)return;const h=[...l.children];
 if(l.matches('ul'))l.classList.add('dibujos');h.forEach((x,i)=>{const s=document.createElementNS('http://www.w3.org/2000/svg','svg');s.setAttribute('viewBox','0 0 300 190');s.setAttribute('aria-hidden','true');s.setAttribute('class',grande?'paso grande':'paso');s.innerHTML=fs[i]()+(m=='si'||m=='no'?mk(i):'');x.prepend(s)});fig.remove()};
 }

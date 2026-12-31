@@ -8,14 +8,14 @@ How to always have a battery ready, know which ones are good, and avoid hurting 
 
 ## From one match to the next
 
-![The battery goes from the robot to cooling, charging, testing and ready with a flag](img/ciclo-en.png)
-
 Every battery always follows this path. Never skip a step.
+
+![Swap it, let it cool, charge it at 6 A or less, test it and flag it](img/recorrido-en.png)
 
 1. **Swap it.** Put a charged one in the robot before every match, even if the last one seems fine.
 2. **Let it cool.** About 15 minutes. The case shouldn’t feel warm.
 3. **Charge it.** Use a 12 V lead-acid charger rated 6 A or less.
-4. **Test it.** Measure its voltage and internal resistance.
+4. **Test it.** With the Battery Beak, as explained below.
 5. **Flag it.** Put a flag in the connector. A flag means charged, no flag means not charged.
 
 > At 6 A, putting back half the charge takes at least an hour and a half. Playoffs leave less time between matches, so arrive with every battery charged.
@@ -41,7 +41,38 @@ A bad battery can also read 13 V at rest. Voltage tells you whether it’s charg
 
 ## How to know if it’s good
 
-Measure internal resistance with a battery tester. The higher it is, the more voltage is lost inside the battery.
+With the **Battery Beak** from CTR Electronics. It has no battery inside: it runs on the one it tests.
+
+![Rest 15 minutes, plug in the SB50, press the button, press it again, read the screen and unplug](img/beak-en.png)
+
+1. **Let it rest.** Charged and unused, about 15 minutes. Right off the charger almost all of them read 130%.
+2. **Plug it in.** Push its SB50 into the bottom. Black goes on the − side and red on the + side. The screen stays off.
+3. **Press the green button.** Let go when the name shows up.
+4. **Press it again.** It runs the test in less than a second.
+5. **Read the two yellow lines.** Status says if it is healthy. Charge says if it is full.
+6. **Unplug it.** If you leave it, it turns off by itself in a minute. Wait 5 seconds before you repeat the test.
+
+### What each line says
+
+![Sample screen: Status Good, Charge 130%, V0 13.456 at 0 A, V1 13.443 at 1 A, V2 13.153 at 18 A and Rint 0.017 ohms](img/pantalla-en.png)
+
+This is WPILib’s sample. Status comes from the internal resistance, and Charge from the voltage at rest.
+
+### What you do with it
+
+![Good with 110% goes to a match, Good with less goes to charge, Fair to practice, Charge Battery to charge and Bad twice is retired](img/destino-en.png)
+
+- **Good and 110% or more:** matches.
+- **Good with less than 110%:** healthy, but it needs charge. Charge it, let it rest and repeat.
+- **Fair:** practice only. Its resistance is already higher than normal.
+- **Charge Battery:** almost empty. Charge it and repeat.
+- **Bad:** check its lugs and SB50, charge it and repeat. If it reads Bad again, retire it and recycle it.
+
+### The resistance numbers
+
+Write down each battery’s Rint when it is new, and always compare with the same Beak. It also measures the wire and the connector, so other teams see 0.017 or 0.018 Ω on a healthy MK. CTRE doesn’t publish its limits. These are ours:
+
+<!-- vista: detalle -->
 
 | Resistance | Lost at 200 A | Use it for |
 |---|---|---|
@@ -50,13 +81,15 @@ Measure internal resistance with a battery tester. The higher it is, the more vo
 | 0.015 to 0.020 Ω | 3 to 4 V | Practice |
 | Over 0.020 Ω | Over 4 V | Shop testing, or retire it |
 
-Once a year, run a capacity test with a battery analyzer at 7.5 A. It takes about two hours. A competition battery should give at least 11.5 Ah.
+Once a year, run a capacity test with a battery analyzer at 7.5 A. It takes about two hours. A competition battery should give at least 11.5 Ah. The Beak doesn’t do this test.
 
 <!-- menu: Labels -->
 
 ## Label and log every one
 
 Write this on the battery, in permanent marker:
+
+![Label with the team, the year and the battery’s name](img/etiqueta-en.png)
 
 - **Team:** 2283
 - **Year:** when it was bought
@@ -79,6 +112,8 @@ If one’s resistance climbs between tests, move it to practice before it fails 
 
 Pulling the wires damages the joint inside, even if you can’t see it.
 
+![A strap under it, unplug by pulling the SB50, and set aside one that was dropped](img/levantar-en.png)
+
 - **Lift it** with both hands underneath or with a strap.
 - **Unplug it** by pulling the SB50 connector, not the wire.
 - **If it’s dropped**, set it aside. It may have a crack you can’t see and leak later.
@@ -90,6 +125,8 @@ Pulling the wires damages the joint inside, even if you can’t see it.
 ![Right: lug flat against the tab, with a star washer and locknut. Wrong: a washer between them](img/borne-en.png)
 
 The lug touches the tab directly. The washer goes on the nut side.
+
+![One terminal at a time, copper to copper, star washer and nut, heat shrink, and check polarity](img/terminales-en.png)
 
 1. **One terminal at a time.** Keep the other one covered so a wrench can’t bridge them.
 2. **Put copper on copper.** Use a #10 or M5 bolt, with nothing in between.
@@ -103,19 +140,21 @@ We use 4 AWG wire and an SB50 with 4 AWG contacts. The [wiring guide](../cables/
 
 ## What might be going on
 
-| What you see | What to check |
-|---|---|
-| The robot restarts after a hit | Loose lugs at the battery or main breaker. |
-| Motors cut out when accelerating | A low or worn battery. Try another, then limit motor current. |
-| It reads 13 V but drops very fast | High internal resistance. Measure it. |
-| A hot lug or connector | A bad crimp or loose joint. Redo it. |
-| The charger never finishes | A damaged battery or bad connection. Try another battery. |
+![Loose lugs, low battery, voltage that drops, hot lug and a charger that never finishes](img/fallabateria-en.png)
+
+- **The robot restarts after a hit:** loose lugs at the battery or main breaker.
+- **Motors cut out when accelerating:** A low or worn battery. Try another, then limit motor current.
+- **It reads 13 V but drops very fast:** high internal resistance. Measure it.
+- **A hot lug or connector:** A bad crimp or loose joint. Redo it.
+- **The charger never finishes:** A damaged battery or bad connection. Try another battery.
 
 <!-- menu: Safety -->
 
 ## If it leaks or is broken
 
 > The battery contains sulfuric acid. If it touches you, rinse right away with plenty of water and get medical care.
+
+![Tell someone, glasses and gloves, baking soda, plastic container and recycle](img/derrame-en.png)
 
 1. **Tell a mentor.** Don’t move or use it. At an event, tell Pit Admin too.
 2. **Protect yourself.** Safety glasses and acid-resistant gloves.
@@ -129,12 +168,16 @@ Always keep these by the charger: baking soda, gloves, glasses and the container
 
 ## Quick checklist
 
+![Ventilated place, stored charged, recharged every month and well secured](img/batsi-en.png)
+
 <!-- vista: si -->
 
 - Charge somewhere ventilated, clean and tidy.
 - Store them charged, away from heat and cold.
 - Top them up over the holidays. They lose about 0.1 V a month.
 - Secure it so it stays in the robot even upside down.
+
+![Empty, with tools on top, opened with a screwdriver and on a 10 A charger](img/batno-en.png)
 
 <!-- vista: no -->
 
@@ -149,6 +192,8 @@ Always keep these by the charger: baking soda, gloves, glasses and the container
 
 ## Keep going
 
+- [Battery Beak manual](https://ctre.download/files/user-manual/Beak-User-Manual.pdf): button, screen and when to retire a battery, from CTRE.
+- [MK ES17-12 battery](https://revrobotics.com/content/docs/ES17-12_User_Guide.pdf): size and charging, from the maker.
 - [Robot battery](https://docs.wpilib.org/en/2026/docs/hardware/hardware-basics/robot-battery.html): the official WPILib guide, where most of these numbers come from.
 - [FIRST safety manual](https://www.firstinspires.org/hubfs/web/program/all/safety-manual.pdf): section 3.5, batteries and spills.
 - [roboRIO brownouts](https://docs.wpilib.org/en/2026/docs/software/roborio-info/roborio-brownouts.html): what shuts off and how to budget current.

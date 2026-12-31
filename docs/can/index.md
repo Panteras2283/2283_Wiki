@@ -8,7 +8,7 @@ Dos cables conectan el controlador del robot con todos los motores y sensores. S
 
 ## Todos escuchan, uno responde
 
-![El controlador manda un mensaje para el ID 27; todos los dispositivos lo reciben y solo el 27 lo usa](img/bus-es.png)
+![El controlador manda un mensaje para el ID 27; todos lo reciben y solo el 27 lo usa](img/escuchan-es.png)
 
 Todos los dispositivos comparten los mismos dos cables. Cada mensaje lleva un número, el ID, y solo el dispositivo con ese ID le hace caso.
 
@@ -46,6 +46,8 @@ Los motores generan mucho ruido eléctrico. Como los cables van torcidos, el rui
 
 ### Paso a paso
 
+![Planear el orden, poner el ID en la mesa, hacer conectores, conectar en línea, poner el terminador y medir 60 ohms](img/cablea-es.png)
+
 1. **Planea el orden.** Dibuja el recorrido más corto que pase por todos los dispositivos, sin ramas.
 2. **Asigna los IDs en la mesa.** Conecta un dispositivo a la vez, ponle su ID, actualiza su firmware y pégale una etiqueta.
 3. **Haz los conectores.** Usa par torcido de 22 AWG y jala cada cable por separado. Si se sale, vuelve a poncharlo.
@@ -59,19 +61,21 @@ Los motores generan mucho ruido eléctrico. Como los cables van torcidos, el rui
 
 ## Dónde está cada terminador
 
-| Dispositivo | Terminador | Dónde ponerlo |
-|---|---|---|
-| Systemcore | Dentro de cada puerto, siempre activo | En una punta |
-| roboRIO | Integrado, siempre activo | En una punta |
-| REV Power Distribution Hub | Integrado, se activa o desactiva | Activo si es la otra punta, apagado si va en medio |
-| CANivore | Integrado, se activa por software | Activo si es una punta |
-| Cualquier otro final | No tiene | Agrega una resistencia de 120 Ω o un terminador comprado |
+![Systemcore y roboRIO lo traen adentro, el PDH con un interruptor, la CANivore por software, y los demás con una resistencia](img/terminador-es.png)
+
+- **Systemcore:** dentro de cada puerto, siempre activo. En una punta.
+- **roboRIO:** integrado, siempre activo. En una punta.
+- **REV Power Distribution Hub:** integrado, se activa o desactiva. Activo si es la otra punta, apagado si va en medio.
+- **CANivore:** integrado, se activa por software. Activo si es una punta.
+- **Cualquier otro final:** no tiene. Agrega una resistencia de 120 Ω o un terminador comprado.
 
 <!-- menu: Medir -->
 
 ## El multímetro te dice qué pasa
 
 Apaga el robot, ponlo en ohms y mide entre amarillo y verde en cualquier punto del bus.
+
+![60 ohms: dos terminadores. 120: falta uno. 40: sobra uno. 0: corto. OL: abierto](img/ohms-es.png)
 
 ### 60 Ω | Bien
 
@@ -97,11 +101,13 @@ No ves ningún terminador. Revisa que tus puntas estén tocando el bus.
 
 ## Encuentra la falla
 
-![Los dispositivos antes del corte responden y los de después no; la falla está entre el último que responde y el primero que falta](img/busca-es.png)
+![Los ID 1, 2 y 3 responden y el 4 y el 5 faltan: el corte está entre el 3 y el 4](img/corte-es.png)
 
 Un cable roto suele dejar fuera a todo lo que está después. Busca entre el último que responde y el primero que falta.
 
-1. **Mira las luces.** Anota cuáles dispositivos marcan error de CAN. La tabla de abajo dice qué significa cada una.
+![Mirar luces, hacer la lista, revisar corriente, medir 60 ohms, partir el bus y mover los cables](img/busqueda-es.png)
+
+1. **Mira las luces.** Anota cuáles dispositivos marcan error de CAN. Abajo está dibujado qué significa cada una.
 2. **Haz la lista.** Abre Phoenix Tuner X para lo de CTRE y REV Hardware Client 2 para lo de REV. Compara con tu lista de IDs.
 3. **Descarta la corriente.** Si falta uno solo y está apagado, revisa su breaker y sus cables rojo y negro.
 4. **Mide.** Apaga y busca los 60 Ω.
@@ -112,26 +118,28 @@ Un cable roto suele dejar fuera a todo lo que está después. Busca entre el úl
 
 ## Qué ves y qué significa
 
-| Qué ves | Lo más probable |
-|---|---|
-| No aparece nada | Un corto, amarillo y verde cruzados, o el bus desconectado del controlador. |
-| Falta todo desde cierto punto | Un cable o conector roto justo ahí. |
-| Falta uno solo | No tiene corriente, su conector está flojo o tiene otro ID. |
-| Hay dos y solo aparece uno | Tienen el mismo ID. Conéctalos de uno en uno y cambia uno. |
-| Falla cuando el robot choca | Un conector flojo o un mal ponchado. |
-| Aparece en la herramienta pero no en el código | El código tiene otro ID u otro bus. |
-| Todo está, pero hay errores a ratos | Falta un terminador, o el bus está muy lleno. |
+![El bus dibujado en siete casos, con un círculo rojo en donde está la falla](img/sintomascan-es.png)
+
+- **No aparece nada:** un corto, amarillo y verde cruzados, o el bus desconectado del controlador.
+- **Falta todo desde cierto punto:** un cable o conector roto justo ahí.
+- **Falta uno solo:** no tiene corriente, su conector está flojo o tiene otro ID.
+- **Hay dos y solo aparece uno:** tienen el mismo ID. Conéctalos de uno en uno y cambia uno.
+- **Falla cuando el robot choca:** un conector flojo o un mal ponchado.
+- **Aparece en la herramienta pero no en el código:** el código tiene otro ID u otro bus.
+- **Todo está, pero hay errores a ratos:** falta un terminador, o el bus está muy lleno.
 
 ### Qué dicen las luces
 
-| Dispositivo | Luz | Significa |
-|---|---|---|
-| Kraken, Falcon | Rojo alternado | No recibe CAN |
-| Kraken, Falcon | Naranja alternado | Hay CAN, pero no ve un programa con Phoenix |
-| Kraken, Falcon | Las dos naranjas a la vez | Todo bien, robot deshabilitado |
-| CANcoder | Rojo lento y brillante | Perdió el CAN |
-| SPARK MAX | Rojo y amarillo, un segundo cada uno | Falla de CAN, el motor se detuvo |
-| REV Power Distribution Hub | Naranja y amarillo | Falla de CAN |
+Los cuadros de abajo de cada dibujo son el ritmo: así cambia la luz con el tiempo.
+
+![Luces de Kraken y Falcon, CANcoder, SPARK MAX y PDH con su color y su ritmo](img/lucescan-es.png)
+
+- **Kraken, Falcon. Rojo alternado:** no recibe CAN.
+- **Kraken, Falcon. Naranja alternado:** hay CAN, pero no ve un programa con Phoenix.
+- **Kraken, Falcon. Las dos naranjas a la vez:** todo bien, robot deshabilitado.
+- **CANcoder. Rojo lento y brillante:** perdió el CAN.
+- **SPARK MAX, SPARK Flex. Rojo y amarillo, un segundo cada uno:** falla de CAN, el motor se detuvo.
+- **REV Power Distribution Hub. Naranja y amarillo:** falla de CAN.
 
 <!-- menu: Tráfico -->
 
@@ -202,7 +210,11 @@ Los IDs son los mismos. En [Systemcore_Playground](https://github.com/Panteras22
 
 <!-- menu: Reglas -->
 
+<!-- vista: destaca -->
+
 ## Para que no falle en competencia
+
+![Etiqueta, cincho cerca del conector, 60 ohms con la lista, y caja de repuestos](img/compsi-es.png)
 
 <!-- vista: si -->
 
@@ -210,6 +222,8 @@ Los IDs son los mismos. En [Systemcore_Playground](https://github.com/Panteras22
 - Sujeta los cables cerca de cada conector para que no jalen.
 - Mide los 60 Ω y revisa la lista de dispositivos al llegar y después de cada reparación.
 - Lleva un terminador y cables de repuesto ya hechos.
+
+![ID 0, CAN pegado a cables de motor, y un SPARK en un bus CAN FD](img/compno-es.png)
 
 <!-- vista: no -->
 

@@ -11,6 +11,7 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- vista: multimetro --> pregunta lo que marcó el multímetro y contesta con la tabla siguiente
   <!-- vista: diagnostico --> hace las preguntas de la tabla siguiente, una a la vez
   <!-- vista: robot -->    hace que el dibujo de arriba muestre la tabla siguiente al tocar cada pieza
+  <!-- vista: destaca --> antes de un ##, resalta la sección completa
   <!-- vista: detalle --> guarda la tabla siguiente, que repite un dibujo, y la abre al tocar
   <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
 Un bloque de código con su nombre en negritas arriba (ver PESTANAS) se junta con el
@@ -33,6 +34,9 @@ FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino",
 PIEZAS = {n: f for f, ns in {
     "robot.js": "robot2026 robot2027",
     "cables.js": "jalon planea grosor cuatro colores mueve sujetar sujetasi sujetano largos pelado repara rapida cansi canno fallacable antes",
+    "can.js": "escuchan corte cablea terminador ohms busqueda sintomascan lucescan compsi compno",
+    "baterias.js": "recorrido beak pantalla destino etiqueta levantar terminales fallabateria derrame batsi batno",
+    "pits.js": "flujofallas regreso encero roto",
 }.items() for n in ns.split()}
 FIGS |= PIEZAS.keys()
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma

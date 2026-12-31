@@ -79,7 +79,7 @@
 
 ### [CAN: how it works, how to wire it, how to fix it](docs/can/index.en.md)
 
-`docs/can/index.en.md` · 228 lines, 4 tables, 2 code blocks
+`docs/can/index.en.md` · 242 lines, 1 tables, 2 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -115,7 +115,7 @@
 
 ### [Pit checklist](docs/pits/index.en.md)
 
-`docs/pits/index.en.md` · 195 lines, 2 tables, 0 code blocks
+`docs/pits/index.en.md` · 207 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -131,7 +131,7 @@
 
 ### [Batteries: charging, testing and care](docs/baterias/index.en.md)
 
-`docs/baterias/index.en.md` · 156 lines, 4 tables, 0 code blocks
+`docs/baterias/index.en.md` · 201 lines, 3 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -377,8 +377,8 @@
 | `bad` | can, systemcore |
 | `barrera` | electronica/sensores |
 | `borne` | baterias |
-| `bus` | can |
-| `busca` | can |
+| `bus` | - |
+| `busca` | - |
 | `cabezas` | tornillos |
 | `cadena` | - |
 | `caida` | electronica/brownout |
@@ -386,7 +386,7 @@
 | `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
 | `cero` | pits |
-| `ciclo` | baterias |
+| `ciclo` | - |
 | `cualrepo` | mapas |
 | `decide` | pits |
 | `dev` | systemcore |
