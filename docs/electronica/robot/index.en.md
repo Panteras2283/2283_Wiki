@@ -52,7 +52,7 @@ This is a proposal. It follows [Systemcore_Playground](https://github.com/Panter
 | Main breaker | Nothing. | [Wiring](../../cables/index.md) |
 | PDH | It stays. The code now also says which CAN port it is on. | [Wiring](../../cables/index.md) |
 | Systemcore | Replaces the roboRIO. It goes straight to the PDH, with no regulator. | [Systemcore](../../systemcore/index.md) |
-| Radio | It stays. Turn on **Enable SystemCore Mode**. If it is a V1 on the green connector, Systemcore goes in AUX2. | [Radio](../radio/index.md) |
+| Radio | It stays. Turn on **Enable SystemCore Mode**. On a V1.5 or V2, Systemcore goes in its RIO or ROBOT port. On a V1 with the green connector it goes in AUX2, and then there is no port left for both cameras. | [Radio](../radio/index.md) |
 | CANivore | It stays in 2027. FIRST said it can’t add buses from 2028 on. | [CAN](../../can/index.md) |
 | Pigeon 2 | It stays, with firmware 27. Systemcore also has a gyro inside. | [CAN](../../can/index.md) |
 | Swerve | It stays, with firmware 27 on motors and CANcoders. | [Motors](../motores/index.md) |
@@ -62,7 +62,7 @@ This is a proposal. It follows [Systemcore_Playground](https://github.com/Panter
 | Turret | Same ID. Moves to port S1. | [Motors](../motores/index.md) |
 | Spindexer | Same ID. Moves to port S1. The SPARK Flex needs firmware 27.0.1. | [Motors](../motores/index.md) |
 | Limelight | Goes straight to the radio’s AUX1 port, with 2027 firmware. | [Radio and cameras](../radio/index.md) |
-| Arducam | Its computer goes straight to AUX2. PhotonVision must be the same version as in the code. | [Radio and cameras](../radio/index.md) |
+| Arducam | Its computer goes straight to AUX2, if the radio is a V1.5 or V2. PhotonVision must be the same version as in the code. | [Radio and cameras](../radio/index.md) |
 | LEDs | No network board: the signal comes from Smart I/O and the power from a 5 V regulator. | [Sensors and LEDs](../sensores/index.md) |
 | Pneumatics | Hurakán has none. If the new robot does, REV’s Pneumatic Hub connects over CAN. | [Systemcore](../../systemcore/index.md) |
 
@@ -80,7 +80,9 @@ The roboRIO for Systemcore, the firmware on everything from CTRE and on the SPAR
 
 ### Can go
 
-The switch. With two devices, AUX1 and AUX2 are enough, and the radio’s maker [advises against one](https://frc-radio.vivid-hosting.net/overview/support/frequently-asked-questions).
+The switch, only if the radio is a V1.5 or V2: Systemcore uses its own port and the two cameras use AUX1 and AUX2. The radio’s maker [advises against one](https://frc-radio.vivid-hosting.net/overview/support/frequently-asked-questions).
+
+On a V1 with the green connector there aren’t enough ports: Systemcore takes AUX2, because the RIO port [feeds 12 V back](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html). Keep the switch, or power the radio with a PoE injector, which leaves AUX1 and AUX2 free. **We don’t know yet which version we have:** look at the label.
 
 ### 18 | Motors, and that is the limit
 

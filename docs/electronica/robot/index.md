@@ -52,7 +52,7 @@ Es una propuesta. Sigue a [Systemcore_Playground](https://github.com/Panteras228
 | Interruptor principal | Nada. | [Cables](../../cables/index.md) |
 | PDH | Se queda. En el código ahora también se dice en qué puerto CAN está. | [Cables](../../cables/index.md) |
 | Systemcore | Reemplaza al roboRIO. Va directo al PDH, sin regulador. | [Systemcore](../../systemcore/index.md) |
-| Radio | Se queda. Activa **Enable SystemCore Mode**. Si es V1 con el conector verde, Systemcore va en AUX2. | [Radio](../radio/index.md) |
+| Radio | Se queda. Activa **Enable SystemCore Mode**. Con un V1.5 o V2, Systemcore va en su puerto RIO o ROBOT. Con un V1 en el conector verde va en AUX2, y ya no queda puerto para las dos cámaras. | [Radio](../radio/index.md) |
 | CANivore | Se queda en 2027. FIRST avisó que desde 2028 ya no podrá agregar buses. | [CAN](../../can/index.md) |
 | Pigeon 2 | Se queda, con firmware 27. Systemcore también trae un giroscopio adentro. | [CAN](../../can/index.md) |
 | Swerve | Se queda, con firmware 27 en motores y CANcoder. | [Motores](../motores/index.md) |
@@ -62,7 +62,7 @@ Es una propuesta. Sigue a [Systemcore_Playground](https://github.com/Panteras228
 | Torreta | Mismo ID. Pasa al puerto S1. | [Motores](../motores/index.md) |
 | Spindexer | Mismo ID. Pasa al puerto S1. El SPARK Flex pide firmware 27.0.1. | [Motores](../motores/index.md) |
 | Limelight | Va directo al puerto AUX1 del radio, con firmware 2027. | [Radio y cámaras](../radio/index.md) |
-| Arducam | Su computadora va directo a AUX2. PhotonVision debe ser la misma versión que en el código. | [Radio y cámaras](../radio/index.md) |
+| Arducam | Su computadora va directo a AUX2, si el radio es V1.5 o V2. PhotonVision debe ser la misma versión que en el código. | [Radio y cámaras](../radio/index.md) |
 | LEDs | Sin placa de red: la señal sale de Smart I/O y la energía de un regulador de 5 V. | [Sensores y LEDs](../sensores/index.md) |
 | Neumática | Hurakán no usa. Si el robot nuevo sí, el Pneumatic Hub de REV se conecta por CAN. | [Systemcore](../../systemcore/index.md) |
 
@@ -80,7 +80,9 @@ El roboRIO por Systemcore, el firmware de todo lo de CTRE y los SPARK, y cómo s
 
 ### Se puede quitar
 
-El switch. Con dos aparatos bastan AUX1 y AUX2, y el fabricante del radio [recomienda no usar uno](https://frc-radio.vivid-hosting.net/overview/support/frequently-asked-questions).
+El switch, solo si el radio es V1.5 o V2: Systemcore usa su propio puerto y las dos cámaras usan AUX1 y AUX2. El fabricante del radio [recomienda no usar uno](https://frc-radio.vivid-hosting.net/overview/support/frequently-asked-questions).
+
+Con un V1 en el conector verde no alcanzan los puertos: Systemcore ocupa AUX2, porque por el puerto RIO [regresan 12 V](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-1/intro-to-frc-robot-wiring.html). Conserva el switch o aliméntalo con un inyector PoE, que deja libres AUX1 y AUX2. **Todavía no sabemos qué versión tenemos:** mira la etiqueta.
 
 ### 18 | Motores, y es el límite
 

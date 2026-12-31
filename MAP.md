@@ -157,7 +157,7 @@
 
 ### [The whole robot: 2026 and 2027](docs/electronica/robot/index.en.md)
 
-`docs/electronica/robot/index.en.md` · 114 lines, 2 tables, 0 code blocks
+`docs/electronica/robot/index.en.md` · 116 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
