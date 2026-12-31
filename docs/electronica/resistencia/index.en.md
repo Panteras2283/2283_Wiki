@@ -10,11 +10,20 @@ It doesn’t matter which tip goes where.
 
 <!-- vista: peligro -->
 
-> **Never measure Ω with the battery plugged in.** The number comes out wrong and you can damage the meter.
+> **Never measure Ω with the battery plugged in, or on the battery itself.** The number comes out wrong, and you can damage the meter and get hurt.
+
+![Wrong: measuring Ω with the battery plugged into the robot, and measuring Ω on the battery’s terminals](img/ohmnunca-en.png)
+
+<!-- vista: no -->
+
+- With the battery plugged into the robot.
+- With the probes on the battery itself.
 
 <!-- menu: Steps -->
 
 ## Now you do it
+
+![Turn off and unplug, dial on Ω 200, tips together, one tip on each end, 0.3 whole, OL broken](img/ohmhazlo-en.png)
 
 1. **Unplug the battery.** Turn off the main breaker, then pull the connector apart.
 2. **Turn the dial to Ω.** If it has numbers, pick 200. The leads stay in COM and VΩ.
@@ -26,6 +35,12 @@ It doesn’t matter which tip goes where.
 <!-- menu: What it says -->
 
 ## What the number means
+
+For the chassis, leave the main breaker on and measure from red, then from black. Turn it off before you plug the battery back in.
+
+![A wire: 1 Ω or less is good. CAN: about 60 Ω. Chassis: more than 120 Ω](img/ohmdice-en.png)
+
+<!-- vista: detalle -->
 
 | You measure, battery out | Good | Bad |
 |---|---|---|

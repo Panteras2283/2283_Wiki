@@ -12,6 +12,8 @@ Ejemplo calculado: el robot pide 165 A con una batería usada y cable 4 AWG.
 
 ## Casi todo se pierde dentro de la batería
 
+![Barra de voltaje: llena, debajo de 6.75 V con los motores apagados, y de regreso en 7.5 V con los motores prendidos](img/umbrales-es.png)
+
 ### 12.7 V | Llena y en reposo
 
 Cargada, sin nada conectado, marca de 12.7 a 13.5 V.
@@ -45,11 +47,15 @@ Escoge una batería, cuántos motores empujan y cuántos amperes jala cada uno.
 
 La cuenta es voltaje = 12.7 − amperes × mΩ ÷ 1000. Un mΩ es una milésima de ohm. Suma 5 A para Systemcore, radio y luces, que es una suposición.
 
+![Resistencia de cada pieza en barras: la batería, de 11 a 30 mΩ, pesa mucho más que cables, conector, interruptor y terminales](img/caminoohm-es.png)
+
 > Es el mejor de los casos y todavía no lo comparamos con un robot nuestro. Una terminal floja o varios segundos de esfuerzo bajan más el voltaje. WPILib avisa que 240 A por más de uno o dos segundos probablemente den problemas, aun con batería nueva.
 
 <!-- menu: Dos corrientes -->
 
 ## El motor y la batería no ven la misma corriente
+
+![Stator en el motor, supply de la batería, y con 50 % de salida 80 A en el motor son 40 A de la batería](img/corrientes-es.png)
 
 ### Stator | La del motor
 
@@ -75,9 +81,13 @@ motor.getConfigurator().apply(config);
 
 El 40 es un ejemplo. Prueba con el tuyo y revisa que el mecanismo todavía cumpla.
 
+![Límite de supply de fábrica: 70 A, y 40 A después de un segundo en el límite. El ejemplo del código es 40 A siempre](img/fabrica-es.png)
+
 <!-- menu: La batería -->
 
 ## Primero descarta la batería
+
+![Mide el voltaje, prueba la resistencia y carga con la corriente que pide](img/descarta-es.png)
 
 - **¿Está cargada?** [Mide su voltaje](../voltaje/index.md) y compáralo con [lo que te dice el número](../../baterias/index.md#que-te-dice-el-voltaje).
 - **¿Está sana?** Eso lo dice su resistencia interna. El multímetro no la mide: usa un probador y la tabla de [Baterías](../../baterias/index.md#como-saber-si-es-buena). Sus 0.015 Ω son los 15 mΩ de aquí.
@@ -85,11 +95,17 @@ El 40 es un ejemplo. Prueba con el tuyo y revisa que el mecanismo todavía cumpl
 
 > ¿Gotea o está rota? Avisa a un adulto y sigue [estos pasos](../../baterias/index.md#si-gotea-o-esta-rota). Si el ácido cae en los ojos, enjuaga 15 minutos sin parar, también bajo los párpados, y busca atención médica de inmediato.
 
+![Ácido en los ojos: enjuaga, 15 minutos sin parar, y médico de inmediato](img/ojos-es.png)
+
 <!-- menu: En el pit -->
 
 ## El robot da tirones: revisa en este orden
 
-Mira la luz STATUS de Systemcore. En rojo muy rápido es un brownout o una falla de CAN, y su pantalla dice cuál. Si se apagó todo, empieza en el paso 2.
+Mira la luz STATUS de Systemcore. En rojo rápido es un brownout o una falla de CAN. A simple vista se parecen: su pantalla dice cuál. Si se apagó todo, empieza en el paso 2.
+
+![Luz STATUS: parpadeo muy rápido es brownout, rápido es falla de CAN](img/statusluz-es.png)
+
+![Cambia la batería, busca una terminal que gire, mueve el mecanismo a mano, baja el límite y no muevas todo a la vez](img/tirones-es.png)
 
 1. **Cambia la batería.** Es lo más rápido y lo que más ayuda. Prueba otra vez con una que ya sabes que está bien.
 2. **Busca una unión floja.** Apaga el interruptor y desconecta la batería. Mueve las terminales de la batería, del interruptor y de la distribución. Si una gira, apriétala. Si se ve café, cámbiala.

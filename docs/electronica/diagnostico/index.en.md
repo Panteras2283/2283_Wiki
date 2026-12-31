@@ -8,11 +8,15 @@ Answer one question at a time and get to the fault. It is for Systemcore and the
 
 > **Smoke, sparks or a burning smell?** Turn off the main breaker with its red button, unplug the battery and step back. Don’t turn it on again to see what happens. If you can’t reach the breaker safely, call an adult.
 
+![Turn it off with the red button, unplug the battery and step back](img/humo-en.png)
+
 <!-- menu: What’s wrong -->
 
 ## What is the robot doing?
 
 Look at the lights first. Before you touch a wire, turn off the main breaker and unplug the battery.
+
+![Seven symptoms: nothing turns on, it turns off and on, it is jerky, one motor doesn’t move, several motors don’t answer, the Driver Station doesn’t connect, and a breaker trips](img/sintomas-en.png)
 
 | What you see | Start at |
 |---|---|
@@ -43,8 +47,8 @@ Look at the lights first. Before you touch a wire, turn off the main breaker and
 | C4 | With no battery, move the mechanism by hand. Is it stiff? | Something is jammed. Fix it before you touch the code. | The motors ask for too much. Lower their [supply limit](../brownout/index.md#the-motor-and-the-battery-dont-see-the-same-current). |
 | D1 | Is the light of its channel on the distribution solid red? | No voltage reaches it. With no battery, push its breaker all the way in. If it trips again, start over and pick “A breaker trips”. | → D2 |
 | D2 | Does the motor controller have any light on? | → D3 | It is cut along the way. With no battery, check continuity on red and then on black, from the distribution to the motor. If both beep, check that they aren’t swapped. If they are right, replace the controller. |
-| D3 | Does the light show a CAN fault? Kraken: its two red lights take turns. SPARK MAX: red and yellow. | → E1 | → D4 |
-| D4 | With the robot on blocks and hands clear, enable it and tell the motor to move. Does its whole light blink or stay green or red, with no other color? | It does get the order. Look for something mechanical: a screw, a belt, a gear or something jammed. | If it alternates with orange or lights on one side only, look that pattern up in the light tables below: it can be heat, damage or a limit. If not, the code isn’t talking to it: check its ID and bus in [Maps](../../mapas/index.md#which-motor-is-each-id). |
+| D3 | Does the light show a CAN fault? Kraken: its two red lights take turns. SPARK MAX and SPARK Flex: red and yellow. | → E1 | → D4 |
+| D4 | With the robot on blocks and hands clear, enable it and tell the motor to move. Does its whole light blink or stay green or red, with no other color? | It does get the order. Look for something mechanical: a screw, a belt, a gear or something jammed. | If it alternates with orange or lights on one side only, look that pattern up in the [Kraken lights](https://v6.docs.ctr-electronics.com/en/stable/docs/hardware-reference/talonfx/) or the [SPARK lights](https://docs.revrobotics.com/brushless/spark-max/status-led): it can be heat, damage or a limit. If not, the code isn’t talking to it: check its ID and bus in [Maps](../../mapas/index.md#which-motor-is-each-id). |
 | E1 | Do the failing motors have any light on? | → E2 | It is the power, not CAN. Check their channels on the distribution. |
 | E2 | Did every device on one CAN port stop answering? | → E3 | If all are missing past one point, the wire is broken there: follow [Find the fault](../../can/index.md#find-the-fault). If not, check each one’s connector and ID. Compare them with [Maps](../../mapas/index.md#which-motor-is-each-id). |
 | E3 | With no battery, measure between yellow and green. Does it read about 60 Ω? | The bus is whole. Check that yellow and green aren’t swapped, the port in the code, and that no two share an ID. | A wire is broken, or there is one terminator too many or too few. Follow [Find the fault](../../can/index.md#find-the-fault). |
@@ -62,15 +66,17 @@ Look at the lights first. Before you touch a wire, turn off the main breaker and
 
 ![Three channels of the distribution: light off, there is voltage; solid red, no voltage; blinking red, it failed earlier](img/canal-en.png)
 
-Each PDH channel has its own light. The rest of the lights are in [Systemcore](../../systemcore/index.md#read-the-lights-first) and [CAN](../../can/index.md#what-you-see-and-what-it-means).
+Each PDH channel has its own light. The rest of the lights are in [Systemcore](../../systemcore/index.md#read-the-lights-first) and the motor ones in [Motors](../motores/index.md#what-the-motors-light-says).
 
 <!-- menu: After -->
 
 ## Once you fixed it
 
+![Test on blocks, shake the wire, write it down and read the log](img/arreglado-en.png)
+
 1. **Test it.** Enable on blocks, hands clear, and repeat what it was doing when it failed.
 2. **Move it.** With the robot disabled, gently shake the wire you fixed and watch that the lights don’t change.
-3. **Write it down.** What you saw, what it was and what you changed. Faults come back.
+3. **Write it down.** What you saw, what it was and what you changed. Faults come back: use the [pit log](../../pits/index.md#write-down-every-problem).
 4. **Read the log.** If it happened in a match, [open it in AdvantageScope](../../comandos/index.md#see-what-happened-in-advantagescope) before the next one.
 
 <!-- menu: Next -->
@@ -84,6 +90,7 @@ Each PDH channel has its own light. The rest of the lights are in [Systemcore](.
 - [Wiring](../../cables/index.md): how to repair one.
 - [PDH lights](https://docs.revrobotics.com/ion-control/pdh/status-led): every color, from REV.
 - [Kraken and Falcon lights](https://v6.docs.ctr-electronics.com/en/stable/docs/hardware-reference/talonfx/): every pattern, from CTRE.
+- [SPARK MAX lights](https://docs.revrobotics.com/brushless/spark-max/status-led): every pattern, from REV.
 - [Systemcore brownouts](https://docs.wpilib.org/en/latest/docs/software/systemcore-info/systemcore-brownouts.html): from WPILib.
 - [Network faults](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html): step by step, from WPILib.
 - [FIRST safety manual](https://www.firstinspires.org/hubfs/web/program/all/safety-manual.pdf): how to cut the power before you work.

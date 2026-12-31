@@ -14,13 +14,17 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | Lista de pits | [Leer](docs/pits/index.md) | [Read](docs/pits/index.en.md) |
 | Baterías | [Leer](docs/baterias/index.md) | [Read](docs/baterias/index.en.md) |
 | Electrónica | [Leer](docs/electronica/index.md) | [Read](docs/electronica/index.en.md) |
+| El robot completo | [Leer](docs/electronica/robot/index.md) | [Read](docs/electronica/robot/index.en.md) |
 | Lo básico | [Leer](docs/electronica/basico/index.md) | [Read](docs/electronica/basico/index.en.md) |
 | Diagnóstico | [Leer](docs/electronica/diagnostico/index.md) | [Read](docs/electronica/diagnostico/index.en.md) |
 | Multímetro | [Leer](docs/electronica/multimetro/index.md) | [Read](docs/electronica/multimetro/index.en.md) |
 | Conectores | [Leer](docs/electronica/conectores/index.md) | [Read](docs/electronica/conectores/index.en.md) |
 | Motores | [Leer](docs/electronica/motores/index.md) | [Read](docs/electronica/motores/index.en.md) |
+| Neumática | [Leer](docs/electronica/neumatica/index.md) | [Read](docs/electronica/neumatica/index.en.md) |
+| Componentes | [Leer](docs/electronica/componentes/index.md) | [Read](docs/electronica/componentes/index.en.md) |
 | Sensores y LEDs | [Leer](docs/electronica/sensores/index.md) | [Read](docs/electronica/sensores/index.en.md) |
-| Radio y cámaras | [Leer](docs/electronica/radio/index.md) | [Read](docs/electronica/radio/index.en.md) |
+| Radio | [Leer](docs/electronica/radio/index.md) | [Read](docs/electronica/radio/index.en.md) |
+| Cámaras | [Leer](docs/electronica/camaras/index.md) | [Read](docs/electronica/camaras/index.en.md) |
 | Medir voltaje | [Leer](docs/electronica/voltaje/index.md) | [Read](docs/electronica/voltaje/index.en.md) |
 | Medir resistencia | [Leer](docs/electronica/resistencia/index.md) | [Read](docs/electronica/resistencia/index.en.md) |
 | Brownout | [Leer](docs/electronica/brownout/index.md) | [Read](docs/electronica/brownout/index.en.md) |

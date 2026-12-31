@@ -12,6 +12,8 @@ Qué revisar entre partidos, quién lo hace y qué hacer cuando algo se rompe. �
 
 Un ejemplo con 20 minutos entre partidos. Si tienes menos, recorta la reparación, nunca la prueba.
 
+![Preguntar al driver, cambiar la batería, revisar, reparar y probar en bloques](img/regreso-es.png)
+
 1. **Pregunta.** Al regresar, el driver cuenta qué se sintió raro en la cancha.
 2. **Cambia la batería.** Siempre, antes que cualquier otra cosa.
 3. **Revisa.** Cada área hace su lista al mismo tiempo.
@@ -103,6 +105,8 @@ Las marcas se guardan en tu celular. No se comparten con los demás.
 
 Los dos toman como cero el lugar donde están cuando arranca el código.
 
+![Torreta en su marca, intake abajo y luego encender](img/encero-es.png)
+
 1. **Centra la torreta.** Alinéala con su marca. Si no tiene, pónganle una.
 2. **Baja el intake.** En el código, cero es la posición de recoger.
 3. **Enciende.** Luego sube el intake con el control, si lo necesitas arriba.
@@ -116,6 +120,8 @@ Haz lo mismo cada vez que subas código o lo reinicies. Si no, la torreta apunta
 ![Si no se mueve, repara eso primero. Si hay tiempo, repara y prueba. Si no, apágalo, amárralo y juega](img/decide-es.png)
 
 Un robot que solo maneja sigue ayudando a su alianza. Uno que se queda en pits, no.
+
+![Avisar a la alianza, pedir la pieza en Pit Admin y volver a inspección](img/roto-es.png)
 
 ### Avisa a tu alianza
 
@@ -132,6 +138,12 @@ Sí, si agregaste o cambiaste algo que no pasó la inspección. Cambiar tornillo
 <!-- menu: Fallas -->
 
 ## Fallas comunes
+
+Empieza arriba y baja hasta que contestes que sí. Toca la respuesta para abrir su guía.
+
+![Ocho preguntas, de no enciende a se afloja lo mismo; cada sí dice qué revisar primero y abre su guía](img/flujofallas-es.png)
+
+<!-- vista: detalle -->
 
 | Qué pasa | Revisa primero | Guía |
 |---|---|---|

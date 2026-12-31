@@ -6,6 +6,10 @@ const q=$('quieto'),lab=()=>q.textContent=H.classList.contains('quieto')?q.datas
 if(matchMedia('(prefers-reduced-motion:reduce)').matches)q.hidden=true;lab();q.onclick=()=>{save('quieto',H.classList.toggle('quieto')?'1':'');lab()};
 // en el celular, la página actual queda a la vista en la barra de la sección
 {const a=document.querySelector('.hermanas [aria-current]');if(a)a.parentNode.scrollLeft+=a.getBoundingClientRect().left-a.parentNode.getBoundingClientRect().left-60}
+// lo que se recorre de lado se desvanece en el borde mientras falte algo por ver
+{const cajas=[...document.querySelectorAll('.scroll,.hermanas,.secciones')],mira=e=>e.toggleAttribute('data-mas',e.scrollWidth-e.clientWidth-e.scrollLeft>6),ojo=new ResizeObserver(es=>es.forEach(e=>mira(e.target)));for(const e of cajas){ojo.observe(e);e.addEventListener('scroll',()=>mira(e),{passive:true})}}
+// los nombres largos de repositorio se parten en los guiones bajos
+document.querySelectorAll('main li>a:only-child,main li>a:first-child').forEach(a=>{if(!a.children.length&&/_\w+_/.test(a.textContent))a.innerHTML=a.innerHTML.replace(/_/g,'_<wbr>')});
 // las animaciones solo corren cuando se ven
 const io=new IntersectionObserver(es=>es.forEach(e=>e.target.classList.toggle('visible',e.isIntersecting)));
 document.querySelectorAll('[data-vivo]').forEach(e=>io.observe(e));

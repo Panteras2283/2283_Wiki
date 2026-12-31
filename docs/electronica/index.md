@@ -12,6 +12,10 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 ## Por dónde empiezo
 
+### Quiero ver el robot entero
+
+[El robot completo](robot/index.md): toca cada pieza y ve la energía, el CAN o la red por separado.
+
 ### Empiezo de cero
 
 [Lo básico](basico/index.md) y luego dos tutoriales animados de seis pasos: [mide voltaje](voltaje/index.md) y [mide resistencia](resistencia/index.md).
@@ -28,12 +32,17 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 [Diagnóstico](diagnostico/index.md) te hace una pregunta a la vez hasta llegar a la falla. Entre partidos, palomea la [Lista de pits](../pits/index.md).
 
+### El robot no conecta
+
+[Radio](radio/index.md): qué dicen sus luces, una pregunta a la vez hasta la falla y cómo configurarlo. Para una cámara, ve a [Cámaras](camaras/index.md).
+
 <!-- menu: Guías -->
 
 ## Qué trae cada guía
 
 | Guía | Para qué |
 |---|---|
+| [El robot completo](robot/index.md) | Todo lo que trae Hurakán, cómo se conecta y cómo quedaría en 2027. Interactiva |
 | [Lo básico](basico/index.md) | Volts, amperes, ohms y cómo no lastimarte |
 | [Multímetro](multimetro/index.md) | Cinco mediciones y qué número esperar. Escribes lo que marcó y te dice qué sigue. Interactiva |
 | [Medir voltaje](voltaje/index.md) | Tutorial animado: ¿está llena la batería? |
@@ -43,8 +52,11 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 | [Brownout](brownout/index.md) | Por qué baja el voltaje y el robot da tirones. Interactiva |
 | Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
 | [Motores](motores/index.md) | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
+| [Neumática](neumatica/index.md) | Aire a presión: qué pide el reglamento, cómo conectar el Pneumatic Hub, llenar, vaciar y encontrar fugas. Interactiva |
+| [Componentes](componentes/index.md) | PDH, breakers, CANcoder, Pigeon, Wago y más: cómo se conecta cada pieza y qué dice su luz |
 | [Sensores y LEDs](sensores/index.md) | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
-| [Radio y cámaras](radio/index.md) | Con qué se alimenta cada uno y por qué se reinicia |
+| [Radio](radio/index.md) | Qué va en cada puerto, qué dicen sus luces y cómo configurarlo. Interactiva |
+| [Cámaras](camaras/index.md) | Cuánto voltaje acepta cada una y cómo conectarla sin quemarla |
 | [Diagnóstico](diagnostico/index.md) | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |
 | Tablero e inspección | Dónde va cada cosa, primer encendido y lista para inspección. Interactiva |
 | [Lista de pits](../pits/index.md) | Qué revisar entre partidos. Se palomea en el celular |

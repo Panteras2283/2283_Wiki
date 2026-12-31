@@ -57,9 +57,9 @@ Install the software while you still have internet. Joining Systemcore's Wi-Fi t
 
 ## The whole robot on one page
 
-Power on the left, Systemcore in the middle, network below. Two CAN buses are shown, and you have five.
+Follow the power from the battery to Systemcore and the radio. Two CAN buses are shown, and you have five.
 
-![Wiring diagram: battery to main breaker to power distribution, which feeds Systemcore and the radio; CAN runs from Systemcore through motor controllers to a terminator; Ethernet runs from Systemcore to the radio](img/wire-en.png)
+![Wiring diagram: battery to main breaker to power distribution, which feeds Systemcore and the radio; CAN runs from Systemcore through motor controllers to a terminator; Ethernet runs from Systemcore to the radio’s RIO port, or to AUX2 on a V1](img/wire-en.png)
 
 Motor and motor controller power is left out for clarity. The bus split is an example. Pick your own by subsystem.
 
@@ -69,7 +69,7 @@ Motor and motor controller power is left out for clarity. The bus split is an ex
 
 ### Radio power
 
-On a [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), use 12 V into the green connector, passive PoE into the RIO port, or both from the same source and voltage. A [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) puts out 18 V, so **never combine it with the 12 V input**. In 2026, REV says it is only legal with the previous radio, the OM5P. A VH-109 V1 needs one more precaution: it is in [Radio and cameras](../electronica/radio/index.md).
+On a [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), use 12 V into its connector, passive PoE into the RIO port, or both from the same source and voltage. A [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) puts out 18 V, so **never combine it with the 12 V input**. In 2026, REV says it is only legal with the previous radio, the OM5P. A VH-109 V1 needs one more precaution: it is in [Radio](../electronica/radio/index.md).
 
 ### Robot signal light
 
@@ -89,7 +89,7 @@ Cable ends, wire side up. Check the pin letters printed beside each port before 
 
 <!-- vista: plugs -->
 
-- **PWR/BRIDGE:** Pins 1 to 4: CAN L, CAN H, +, −. Micro-Fit+. Power 18 AWG, CAN 20 AWG.
+- **PWR/BRIDGE:** Pins 1 to 4: CAN L, CAN H, +, −, in two rows, as you see them on the port. Micro-Fit+. Power 18 AWG, CAN 20 AWG.
 - **CAN bus:** Pins 1 to 2: High, Low. Molex SL, 22 AWG twisted pair.
 - **Smart I/O:** Pins 1 to 3: −, 3.3 V, Signal. Molex SL, 22 AWG. PWM, digital, analog, LED, encoder.
 - **I2C:** Pins 1 to 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Qwiic order.
@@ -162,7 +162,7 @@ Put the robot on blocks for the first enable. Keep someone's hand by the spaceba
 
 ### Setting up the radio
 
-Plug Systemcore into the port marked RIO. If your VH-109 is a V1 and uses the green connector, plug it into AUX2 with its PoE off. In the [VH-109 setup page](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), turn on **Enable SystemCore Mode** so `robot.local` gets the right address.
+Plug Systemcore into the port marked RIO. If your VH-109 is a V1 and uses the 12 V connector, plug it into AUX2 with its PoE off. In the [VH-109 setup page](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), turn on **Enable SystemCore Mode** so `robot.local` gets the right address.
 
 <!-- menu: Apps -->
 

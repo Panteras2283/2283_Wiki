@@ -136,11 +136,16 @@ En 2027 cada mecanismo tiene su propia carpeta. Adentro, `Real` habla con los mo
 | Saber qué hacer si algo se rompe | [Pits: algo se rompió](../pits/index.md#algo-se-rompio) |
 | Cargar o probar una batería | [Baterías](../baterias/index.md) |
 | Saber por qué el robot da tirones | [Brownout: el robot da tirones](../electronica/brownout/index.md#el-robot-da-tirones-revisa-en-este-orden) |
+| Ver todo lo que trae el robot | [El robot completo](../electronica/robot/index.md) |
 | Encontrar una falla eléctrica | [Diagnóstico](../electronica/diagnostico/index.md) |
 | Entender volts, amperes y ohms | [Lo básico](../electronica/basico/index.md) |
 | Conectar un motor o ver su límite | [Motores](../electronica/motores/index.md) |
+| Usar cilindros y aire a presión | [Neumática](../electronica/neumatica/index.md) |
+| Conectar el PDH, un CANcoder, el Pigeon o un Wago | [Componentes](../electronica/componentes/index.md) |
 | Escoger un sensor o poner LEDs | [Sensores y LEDs](../electronica/sensores/index.md) |
-| Alimentar el radio o una cámara | [Radio y cámaras](../electronica/radio/index.md) |
+| Conectar o configurar el radio | [Radio](../electronica/radio/index.md) |
+| Saber por qué no conecta el radio | [Radio: no conecta](../electronica/radio/index.md#no-conecta-contesta-una-pregunta-a-la-vez) |
+| Alimentar una cámara | [Cámaras](../electronica/camaras/index.md) |
 | Medir voltaje o resistencia por primera vez | [Medir voltaje](../electronica/voltaje/index.md) y [Medir resistencia](../electronica/resistencia/index.md) |
 | Usar el multímetro | [Multímetro](../electronica/multimetro/index.md) |
 | Ponchar o soldar un cable | [Conectores](../electronica/conectores/index.md) |

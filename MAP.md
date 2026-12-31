@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 152 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 157 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -79,7 +79,7 @@
 
 ### [CAN: how it works, how to wire it, how to fix it](docs/can/index.en.md)
 
-`docs/can/index.en.md` · 228 lines, 4 tables, 2 code blocks
+`docs/can/index.en.md` · 242 lines, 1 tables, 2 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -98,7 +98,7 @@
 
 ### [Wiring: routing, securing and repair](docs/cables/index.en.md)
 
-`docs/cables/index.en.md` · 188 lines, 4 tables, 0 code blocks
+`docs/cables/index.en.md` · 229 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -115,7 +115,7 @@
 
 ### [Pit checklist](docs/pits/index.en.md)
 
-`docs/pits/index.en.md` · 195 lines, 2 tables, 0 code blocks
+`docs/pits/index.en.md` · 207 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -131,7 +131,7 @@
 
 ### [Batteries: charging, testing and care](docs/baterias/index.en.md)
 
-`docs/baterias/index.en.md` · 156 lines, 4 tables, 0 code blocks
+`docs/baterias/index.en.md` · 201 lines, 3 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -148,16 +148,29 @@
 
 ### [Electronics](docs/electronica/index.en.md)
 
-`docs/electronica/index.en.md` · 50 lines, 1 tables, 0 code blocks
+`docs/electronica/index.en.md` · 62 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
 | Where to start | Where do I start | `#where-do-i-start` |
 | Guides | What each guide covers | `#what-each-guide-covers` |
 
+### [The whole robot: 2026 and 2027](docs/electronica/robot/index.en.md)
+
+`docs/electronica/robot/index.en.md` · 150 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| 2026 | Hurakán, with a roboRIO | `#hurakan-with-a-roborio` |
+| 2027 | How it would look in 2027, with Systemcore | `#how-it-would-look-in-2027-with-systemcore` |
+| Ports | One CAN port for each job | `#one-can-port-for-each-job` |
+| The change | What stays and what changes | `#what-stays-and-what-changes` |
+| Missing | Help us confirm it | `#help-us-confirm-it` |
+| Next | Keep going | `#keep-going` |
+
 ### [The basics: volts, amps and ohms](docs/electronica/basico/index.en.md)
 
-`docs/electronica/basico/index.en.md` · 93 lines, 0 tables, 0 code blocks
+`docs/electronica/basico/index.en.md` · 126 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -170,7 +183,7 @@
 
 ### [Diagnosis: something failed, what do I check?](docs/electronica/diagnostico/index.en.md)
 
-`docs/electronica/diagnostico/index.en.md` · 91 lines, 2 tables, 0 code blocks
+`docs/electronica/diagnostico/index.en.md` · 98 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -181,7 +194,7 @@
 
 ### [Multimeter: what to measure and what to expect](docs/electronica/multimetro/index.en.md)
 
-`docs/electronica/multimetro/index.en.md` · 108 lines, 2 tables, 0 code blocks
+`docs/electronica/multimetro/index.en.md` · 126 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -193,7 +206,7 @@
 
 ### [Measure voltage: is the battery full?](docs/electronica/voltaje/index.en.md)
 
-`docs/electronica/voltaje/index.en.md` · 43 lines, 1 tables, 0 code blocks
+`docs/electronica/voltaje/index.en.md` · 53 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -203,7 +216,7 @@
 
 ### [Measure resistance: is this wire broken?](docs/electronica/resistencia/index.en.md)
 
-`docs/electronica/resistencia/index.en.md` · 47 lines, 1 tables, 0 code blocks
+`docs/electronica/resistencia/index.en.md` · 62 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -213,7 +226,7 @@
 
 ### [Brownout: why the robot gets weak](docs/electronica/brownout/index.en.md)
 
-`docs/electronica/brownout/index.en.md` · 117 lines, 1 tables, 1 code blocks
+`docs/electronica/brownout/index.en.md` · 133 lines, 1 tables, 1 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -226,7 +239,7 @@
 
 ### [Connectors: crimp, solder and test](docs/electronica/conectores/index.en.md)
 
-`docs/electronica/conectores/index.en.md` · 126 lines, 2 tables, 0 code blocks
+`docs/electronica/conectores/index.en.md` · 185 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -240,20 +253,55 @@
 
 ### [Motors: which one it is, how to wire it and what it can take](docs/electronica/motores/index.en.md)
 
-`docs/electronica/motores/index.en.md` · 103 lines, 2 tables, 0 code blocks
+`docs/electronica/motores/index.en.md` · 198 lines, 4 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
 | Which one | Which motor is which | `#which-motor-is-which` |
 | Kraken | Wire a Kraken | `#wire-a-kraken` |
 | SPARK | Wire a SPARK MAX | `#wire-a-spark-max` |
+| Lights | What the motor’s light says | `#what-the-motors-light-says` |
 | Limits | The limits Hurakán has | `#the-limits-hurakan-has` |
 | 2027 | What changes in 2027 | `#what-changes-in-2027` |
 | Next | Keep going | `#keep-going` |
 
+### [Pneumatics: moving things with air](docs/electronica/neumatica/index.en.md)
+
+`docs/electronica/neumatica/index.en.md` · 367 lines, 3 tables, 2 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Safety | First, don’t get hurt | `#first-dont-get-hurt` |
+| The air | Where the air goes | `#where-the-air-goes` |
+| Rules | What the rules ask for | `#what-the-rules-ask-for` |
+| Wiring | Wire the Pneumatic Hub | `#wire-the-pneumatic-hub` |
+| Fill and vent | Fill it and vent it safely | `#fill-it-and-vent-it-safely` |
+| Leaks | Find a leak | `#find-a-leak` |
+| Lights | What the PH light says | `#what-the-ph-light-says` |
+| 2027 | With Systemcore, in 2027 | `#with-systemcore-in-2027` |
+| Inspection | Inspection checklist | `#inspection-checklist` |
+| When? | Pneumatics or a motor? | `#pneumatics-or-a-motor` |
+| Next | Keep going | `#keep-going` |
+
+### [Components: what each part is and how to wire it](docs/electronica/componentes/index.en.md)
+
+`docs/electronica/componentes/index.en.md` · 351 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| PDH | PDH: shares out the current | `#pdh-shares-out-the-current` |
+| Breakers | Breakers and fuses | `#breakers-and-fuses` |
+| CANcoder | CANcoder: the angle of each wheel | `#cancoder-the-angle-of-each-wheel` |
+| Pigeon | Pigeon 2.0: which way the robot points | `#pigeon-20-which-way-the-robot-points` |
+| Through Bore | Through Bore Encoder: the angle of a shaft | `#through-bore-encoder-the-angle-of-a-shaft` |
+| Wago | Wago 221: joins wires with levers | `#wago-221-joins-wires-with-levers` |
+| LEDs | LEDs: with a WLED board or Systemcore | `#leds-with-a-wled-board-or-systemcore` |
+| Switch | Network switch | `#network-switch` |
+| Next | Keep going | `#keep-going` |
+
 ### [Sensors and LEDs: which to use and which no longer work](docs/electronica/sensores/index.en.md)
 
-`docs/electronica/sensores/index.en.md` · 123 lines, 3 tables, 0 code blocks
+`docs/electronica/sensores/index.en.md` · 154 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -265,26 +313,45 @@
 | Do and don’t | Before you buy or mount | `#before-you-buy-or-mount` |
 | Next | Keep going | `#keep-going` |
 
-### [Radio and cameras: keep them on during the match](docs/electronica/radio/index.en.md)
+### [Radio: keep it on during the match](docs/electronica/radio/index.en.md)
 
-`docs/electronica/radio/index.en.md` · 114 lines, 3 tables, 0 code blocks
+`docs/electronica/radio/index.en.md` · 352 lines, 5 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
 | Which one | Which radio do you have | `#which-radio-do-you-have` |
-| Power | Give it direct power | `#give-it-direct-power` |
 | Ports | What goes in each port | `#what-goes-in-each-port` |
-| Cameras | What each device asks for | `#what-each-device-asks-for` |
+| Power | Give it direct power | `#give-it-direct-power` |
+| Lights | What its lights say | `#what-its-lights-say` |
+| Set it up | Set it up in the shop | `#set-it-up-in-the-shop` |
+| Event | At the event | `#at-the-event` |
+| Firmware | Check its version and update it | `#check-its-version-and-update-it` |
 | It restarts | The radio restarts: check in this order | `#the-radio-restarts-check-in-this-order` |
+| Won’t connect | It won’t connect: answer one question at a time | `#it-wont-connect-answer-one-question-at-a-time` |
+| Switch | Network switch: only if you run out of ports | `#network-switch-only-if-you-run-out-of-ports` |
 | Do and don’t | To make it last | `#to-make-it-last` |
+| Next | Keep going | `#keep-going` |
+
+### [Cameras: connect them without burning them](docs/electronica/camaras/index.en.md)
+
+`docs/electronica/camaras/index.en.md` · 118 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Voltage | What each device asks for | `#what-each-device-asks-for` |
+| Limelight | Connect a Limelight | `#connect-a-limelight` |
+| PhotonVision | Connect a computer running PhotonVision | `#connect-a-computer-running-photonvision` |
+| PoE | PoE: leave it off | `#poe-leave-it-off` |
+| Do and don’t | So they don’t fail | `#so-they-dont-fail` |
 | Next | Keep going | `#keep-going` |
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
 
-`docs/tornillos/index.en.md` · 170 lines, 4 tables, 0 code blocks
+`docs/tornillos/index.en.md` · 213 lines, 3 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
+| Quick look | Quick reference | `#quick-reference` |
 | Read a size | What #10-32 × 1" means | `#what-10-32-1-means` |
 | Which to use | The sizes you will run into | `#the-sizes-you-will-run-into` |
 | Drills | Which drill to use | `#which-drill-to-use` |
@@ -360,22 +427,19 @@
 | Name | Used in |
 |---|---|
 | `agua` | electronica/basico |
-| `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
 | `barrera` | electronica/sensores |
 | `borne` | baterias |
-| `bus` | can |
-| `busca` | can |
-| `cabezas` | tornillos |
-| `cadena` | cables |
+| `bus` | - |
+| `busca` | - |
+| `cadena` | - |
 | `caida` | electronica/brownout |
-| `calibres` | cables |
 | `camino` | primer-dia |
 | `canal` | electronica/diagnostico |
 | `carrera` | primer-dia |
 | `cero` | pits |
-| `ciclo` | baterias |
+| `ciclo` | - |
 | `cualrepo` | mapas |
 | `decide` | pits |
 | `dev` | systemcore |
@@ -385,20 +449,16 @@
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
-| `kraken` | electronica/motores |
-| `largo` | tornillos |
+| `kraken` | electronica/conectores, electronica/motores |
 | `levanta` | baterias |
 | `mapa` | electronica |
-| `medida` | tornillos |
+| `medida` | - |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
-| `pelar` | cables |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
-| `radio` | electronica/radio |
 | `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
-| `roscas` | tornillos |
 | `senal` | can |
 | `soldadura` | electronica/conectores |
 | `velocidad` | ajuste |

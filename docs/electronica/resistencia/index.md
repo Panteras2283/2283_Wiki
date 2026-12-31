@@ -10,11 +10,20 @@ El orden de las puntas no importa.
 
 <!-- vista: peligro -->
 
-> **Nunca midas Ω con la batería conectada.** El número sale mal y puedes dañar el multímetro.
+> **Nunca midas Ω con la batería conectada, ni en la batería misma.** El número sale mal, puedes dañar el multímetro y lastimarte.
+
+![Mal: medir Ω con la batería conectada al robot, y medir Ω en los bornes de la batería](img/ohmnunca-es.png)
+
+<!-- vista: no -->
+
+- Con la batería conectada al robot.
+- Con las puntas en la batería misma.
 
 <!-- menu: Pasos -->
 
 ## Hazlo tú
+
+![Apaga y desconecta, perilla en Ω 200, junta las puntas, una punta en cada lado, 0.3 entero, OL roto](img/ohmhazlo-es.png)
 
 1. **Desconecta la batería.** Apaga el interruptor y luego separa el conector.
 2. **Gira la perilla a Ω.** Si tiene números, escoge 200. Los cables se quedan en COM y VΩ.
@@ -26,6 +35,12 @@ El orden de las puntas no importa.
 <!-- menu: Qué dice -->
 
 ## Qué quiere decir el número
+
+Para el chasis, deja el interruptor encendido y mide desde el rojo y luego desde el negro. Apágalo antes de volver a conectar la batería.
+
+![Un cable: 1 Ω o menos está bien. CAN: cerca de 60 Ω. Chasis: más de 120 Ω](img/ohmdice-es.png)
+
+<!-- vista: detalle -->
 
 | Mides, sin batería | Bien | Mal |
 |---|---|---|

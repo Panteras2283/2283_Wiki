@@ -8,11 +8,15 @@ Contesta una pregunta a la vez y llega a la falla. Sirve con Systemcore y la dis
 
 > **¿Humo, chispas u olor a quemado?** Apaga el interruptor principal con su botón rojo, desconecta la batería y aléjate. No lo vuelvas a encender para ver qué pasa. Si no llegas al interruptor sin peligro, llama a un adulto.
 
+![Apaga con el botón rojo, desconecta la batería y aléjate](img/humo-es.png)
+
 <!-- menu: Qué le pasa -->
 
 ## ¿Qué le pasa al robot?
 
 Primero mira las luces. Antes de tocar un cable, apaga el interruptor y desconecta la batería.
+
+![Siete síntomas: no prende, se apaga y vuelve, da tirones, un motor no se mueve, varios motores no responden, la Driver Station no conecta y un breaker se bota](img/sintomas-es.png)
 
 | Qué ves | Empieza en |
 |---|---|
@@ -43,8 +47,8 @@ Primero mira las luces. Antes de tocar un cable, apaga el interruptor y desconec
 | C4 | Sin batería, mueve el mecanismo con la mano. ¿Está duro? | Algo está atorado. Arréglalo antes de tocar el código. | Los motores piden demasiado. Baja su [límite de supply](../brownout/index.md#el-motor-y-la-bateria-no-ven-la-misma-corriente). |
 | D1 | ¿La luz de su canal en la distribución está roja fija? | No le llega voltaje. Sin batería, mete su breaker hasta el fondo. Si se vuelve a botar, empieza de nuevo y escoge “Un breaker se bota”. | → D2 |
 | D2 | ¿El controlador del motor tiene alguna luz? | → D3 | Está cortado en el camino. Sin batería, mide continuidad del rojo y luego del negro, de la distribución al motor. Si los dos pitan, revisa que no estén invertidos. Si están bien, cambia el controlador. |
-| D3 | ¿La luz marca falla de CAN? Kraken: sus dos luces rojas se turnan. SPARK MAX: rojo y amarillo. | → E1 | → D4 |
-| D4 | Con el robot en bloques y las manos fuera, habilita y manda mover el motor. ¿Toda su luz parpadea o queda fija en verde o en rojo, sin otro color? | Sí recibe la orden. Busca lo mecánico: un tornillo, una banda, un engrane o algo atorado. | Si alterna con naranja o prende de un solo lado, busca ese patrón en las tablas de luces de abajo: puede ser calor, daño o un límite. Si no, el código no le habla: revisa su ID y su bus en [Mapas](../../mapas/index.md#que-motor-es-cada-id). |
+| D3 | ¿La luz marca falla de CAN? Kraken: sus dos luces rojas se turnan. SPARK MAX y SPARK Flex: rojo y amarillo. | → E1 | → D4 |
+| D4 | Con el robot en bloques y las manos fuera, habilita y manda mover el motor. ¿Toda su luz parpadea o queda fija en verde o en rojo, sin otro color? | Sí recibe la orden. Busca lo mecánico: un tornillo, una banda, un engrane o algo atorado. | Si alterna con naranja o prende de un solo lado, busca ese patrón en las [luces de Kraken](https://v6.docs.ctr-electronics.com/en/stable/docs/hardware-reference/talonfx/) o en las [luces de SPARK](https://docs.revrobotics.com/brushless/spark-max/status-led): puede ser calor, daño o un límite. Si no, el código no le habla: revisa su ID y su bus en [Mapas](../../mapas/index.md#que-motor-es-cada-id). |
 | E1 | ¿Los motores que fallan tienen alguna luz prendida? | → E2 | Es la energía, no el CAN. Revisa sus canales en la distribución. |
 | E2 | ¿Dejaron de responder todos los de un mismo puerto CAN? | → E3 | Si faltan todos desde cierto punto, el cable está roto ahí: sigue [Encuentra la falla](../../can/index.md#encuentra-la-falla). Si no, revisa el conector y el ID de cada uno. Compáralos con [Mapas](../../mapas/index.md#que-motor-es-cada-id). |
 | E3 | Sin batería, mide entre amarillo y verde. ¿Marca cerca de 60 Ω? | El bus está completo. Revisa que amarillo y verde no estén cruzados, el puerto en el código y que no haya dos con el mismo ID. | Hay un cable roto o un terminador de más o de menos. Sigue [Encuentra la falla](../../can/index.md#encuentra-la-falla). |
@@ -62,11 +66,13 @@ Primero mira las luces. Antes de tocar un cable, apaga el interruptor y desconec
 
 ![Tres canales de la distribución: luz apagada, hay voltaje; luz roja fija, no hay voltaje; luz roja parpadeando, falló antes](img/canal-es.png)
 
-Cada canal del PDH tiene su luz. Las demás luces están en [Systemcore](../../systemcore/index.md#primero-mira-las-luces) y en [CAN](../../can/index.md#que-ves-y-que-significa).
+Cada canal del PDH tiene su luz. Las demás luces están en [Systemcore](../../systemcore/index.md#primero-mira-las-luces) y las de los motores en [Motores](../motores/index.md#que-dice-la-luz-del-motor).
 
 <!-- menu: Después -->
 
 ## Cuando ya lo arreglaste
+
+![Prueba en bloques, sacude el cable, apúntalo y lee el registro](img/arreglado-es.png)
 
 1. **Pruébalo.** Habilita en bloques, con las manos fuera, y repite lo que hacía cuando falló.
 2. **Muévelo.** Con el robot deshabilitado, sacude suave el cable que arreglaste y mira que las luces no cambien.
@@ -84,6 +90,7 @@ Cada canal del PDH tiene su luz. Las demás luces están en [Systemcore](../../s
 - [Cables](../../cables/index.md): cómo reparar uno.
 - [Luces del PDH](https://docs.revrobotics.com/ion-control/pdh/status-led): todos los colores, de REV. En inglés.
 - [Luces de Kraken y Falcon](https://v6.docs.ctr-electronics.com/en/stable/docs/hardware-reference/talonfx/): todos los patrones, de CTRE. En inglés.
+- [Luces de SPARK MAX](https://docs.revrobotics.com/brushless/spark-max/status-led): todos los patrones, de REV. En inglés.
 - [Brownouts en Systemcore](https://docs.wpilib.org/en/latest/docs/software/systemcore-info/systemcore-brownouts.html): de WPILib. En inglés.
 - [Fallas de red](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html): paso a paso, de WPILib. En inglés.
 - [Manual de seguridad de FIRST](https://www.firstinspires.org/hubfs/web/program/all/safety-manual.pdf): cómo cortar la energía antes de trabajar. En inglés.

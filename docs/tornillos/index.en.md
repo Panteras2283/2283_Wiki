@@ -2,23 +2,37 @@
 
 [Leer esta página en español](https://panteras2283.github.io/2283_Wiki/tornillos/)
 
-How to read a size, which drill to use and how to pick the right length. The tables are meant to be open while you work in the shop.
+Tap the size of your screw to see which drill and which key it takes. Further down: how to read a size and pick the length.
+
+<!-- menu: Quick look -->
+
+## Quick reference
+
+<!-- vista: tornillo -->
+
+![Card for #10-32: 4.83 mm wide with a 0.79 mm pitch. Drill #21 to tap, #9 for a close fit and #7 for a free fit. 5/32 key for a socket cap, 1/8 for a button head and 3/8 for the nut. Don’t mix it up with M5 or #10-24](img/ficha-en.png)
+
+Every screw is drawn at the same scale. The dashed circles are M3 and 1/4-20, to compare. Every size is further down: [drills](#which-drill-to-use) and [keys](#which-key-fits).
 
 <!-- menu: Read a size -->
 
 ## What #10-32 × 1" means
 
-![Number 10 is the diameter, 32 is the threads per inch and 1 inch is the length, measured from under the head](img/medida-en.png)
+![Number 10 is the diameter, 32 is the threads per inch and 1 inch is the length, measured from under the head](img/medir-en.png)
 
 In inch sizes, the second number is how many threads fit in one inch: bigger means finer. The # is a chart number, not a measurement.
 
 ### Metric works the other way
 
-**M5 × 0.8 × 20** is 5 mm in diameter, 0.8 mm from one thread to the next, and 20 mm long. Here smaller means finer. If the pitch isn’t written, it is the standard one.
+![M5 is 5 mm in diameter, 0.8 mm is the distance from one thread to the next and 20 mm is the length](img/metrico-en.png)
+
+Smaller means finer. If the pitch isn’t written, it is the standard one.
 
 <!-- menu: Which to use -->
 
 ## The sizes you will run into
+
+![#10-32 on the face of a Kraken, 1/4-20 in a bumper and M3 on a 550 motor](img/usos-en.png)
 
 ### #10-32 | Most of the robot
 
@@ -38,7 +52,12 @@ Bumpers and joints that carry a lot.
 
 ## Which drill to use
 
-There are two kinds of hole. A **tap** hole is smaller, because you cut threads into it. A **clearance** hole is bigger, so the screw passes through without grabbing.
+There are two kinds of hole.
+
+![Tap: the threads grab. Clearance: the screw slides through](img/barreno-en.png)
+
+- A **tap** hole is smaller, because you cut threads into it.
+- A **clearance** hole is bigger, so the screw passes through without grabbing.
 
 | Screw | Tap | Close fit | Free fit | Diameter | Pitch |
 |---|---|---|---|---|---|
@@ -64,6 +83,8 @@ There are two kinds of hole. A **tap** hole is smaller, because you cut threads 
 | M5 | 4 mm | 3 mm | 8 mm |
 | M6 | 5 mm | 4 mm | 10 mm |
 
+![A 1/8 key fills the socket. A 3 mm key leaves gaps in the corners](img/llavefloja-en.png)
+
 > Don’t use a 3 mm key in a 1/8" screw. It goes in, but it is loose and will strip the head.
 
 <!-- menu: Don’t mix -->
@@ -72,7 +93,16 @@ There are two kinds of hole. A **tap** hole is smaller, because you cut threads 
 
 ![Four threads to scale: #10-24, #10-32, M5 and 1/4-20](img/roscas-en.png)
 
-Ten millimeters of each thread, at the same scale. You can barely tell #10-32 and M5 apart by eye.
+Ten millimeters of each thread, at the same scale, with its pitch below. You can barely tell #10-32 and M5 apart by eye.
+
+![M5 in a #10-32 thread: it jams, and the other way around it is loose. #10-24 in #10-32: one turn and it jams. M4 in #8-32: it jams. M6 in 1/4-20: it damages the thread](img/confunde-en.png)
+
+- **#10-32 and M5:** the M5 is thicker and jams. The other way around, it goes in loose and pulls out.
+- **#10-32 and #10-24:** same diameter, different pitch.
+- **#8-32 and M4:** similar diameters, different pitch.
+- **1/4-20 and M6:** the M6 is thinner. It starts, then damages the thread.
+
+<!-- vista: detalle -->
 
 | Easy to mix up | What happens |
 |---|---|
@@ -81,15 +111,18 @@ Ten millimeters of each thread, at the same scale. You can barely tell #10-32 an
 | #8-32 and M4 | Similar diameters, different pitch. It jams. |
 | 1/4-20 and M6 | M6 is thinner with a different pitch. It starts, then damages the thread. |
 
-**Try it with your fingers.** The right screw goes in several turns without a tool. If it doesn’t, take it out and check. Never force it with a drill.
+![Good: the screw goes in when you turn it with your fingers. Wrong: forcing it with a drill](img/dedos-en.png)
+
+- **Try it with your fingers.** The right screw goes in several turns without a tool. If it doesn’t, take it out and check.
+- **Never force it with a drill.**
 
 <!-- menu: Heads -->
 
 ## Head types
 
-![Socket cap, button, flat and hex heads; length is measured from under the head, except on flat heads](img/cabezas-en.png)
-
 The red line is the length printed on the bag. On a flat head, it includes the head.
+
+![Socket cap, button, flat and hex heads; length is measured from under the head, except on flat heads](img/cabezas-en.png)
 
 ### Socket cap
 
@@ -113,11 +146,15 @@ Tightened with a wrench or socket. Good for 1/4-20 and up.
 
 ![Right: the screw sticks out of the nut a little. Short: it doesn’t reach the nylon. Long: it bottoms out and the head doesn’t clamp](img/largo-en.png)
 
-A screw that is too long for a blind hole feels tight but holds nothing.
+- **Right:** it goes past the nylon with two threads to spare.
+- **Too short:** the nylon can’t grab it and it comes loose.
+- **Too long:** it hits the bottom of a blind hole. It feels tight but holds nothing.
+
+![With a nut: 1/4 plus 11/64 plus 1/16 is almost 1/2 inch. In aluminum it goes in 1.5 times the diameter, in steel one time. In a Kraken, the screw depends on how thick the plate is](img/suma-en.png)
 
 ### With a nut
 
-Add the material, the nut and two threads. For two 1/8" plates with a #10-32 lock nut: 1/4 + 11/64 + 1/16 ≈ 1/2".
+Add the material, the nut and two threads. For two 1/8" plates with REV’s low-profile #10-32 lock nut: 1/4 + 11/64 + 1/16 ≈ 1/2". A regular one is taller, 15/64": use the next length.
 
 ### In tapped aluminum
 
@@ -133,6 +170,8 @@ The holes are only 1/4" deep. WCP recommends 1/4" screws for a 1/16" plate, 3/8"
 
 ## So they don’t come loose
 
+![Good: the screw goes past the nylon, a new nut, a drop of blue threadlocker and a marker line](img/aprietasi-en.png)
+
 <!-- vista: si -->
 
 - Use nylon lock nuts whenever you can. The screw must go all the way through the nylon.
@@ -140,9 +179,11 @@ The holes are only 1/4" deep. WCP recommends 1/4" screws for a 1/16" plate, 3/8"
 - In tapped metal holes, use a drop of blue (medium) threadlocker.
 - Draw a marker line from the screw to the part. If it moves, you see it right away.
 
+![Wrong: red threadlocker, threadlocker near polycarbonate and overtightening with a drill](img/aprietano-en.png)
+
 <!-- vista: no -->
 
-- Don’t use red threadlocker. It takes heat to remove.
+- Don’t use red threadlocker. It takes heat to remove, and a mentor does that, away from the battery and plastic.
 - Don’t put liquid threadlocker near polycarbonate, because it can crack it.
 - Don’t overtighten with a drill. Finish by hand.
 
@@ -150,15 +191,15 @@ The holes are only 1/4" deep. WCP recommends 1/4" screws for a 1/16" plate, 3/8"
 
 ## When something goes wrong
 
-| What happened | What to do |
-|---|---|
-| The head is stripped | Tap in a slightly larger Torx bit. If that fails, cut a slot and use a flat screwdriver. |
-| The thread is stripped | Drill through and use a nut, add a threaded insert, or tap to the next size up. |
-| The nut and screw spin together | Hold one with a wrench and turn the other. |
-| It broke off inside | If some sticks out, turn it with pliers. If not, ask a mentor. |
-| It loosens every match | It needs a lock nut or threadlocker, or the joint is moving and needs more screws. |
-
 > Wear safety glasses whenever you drill, cut or remove a damaged screw.
+
+![Stripped head: Torx or a slot. Stripped thread: a nut. They spin together: hold the nut. It broke: pliers. It loosens: more screws or a lock nut](img/salemal-en.png)
+
+- **The head is stripped:** tap in a slightly larger Torx bit. If that fails, cut a slot and use a flat screwdriver.
+- **The thread is stripped:** drill through and use a nut, add a threaded insert, or tap to the next size up. Never drill a motor or a controller: ask a mentor.
+- **The nut and screw spin together:** hold one with a wrench and turn the other.
+- **It broke off inside:** if some sticks out, turn it with pliers. If not, ask a mentor.
+- **It loosens every match:** it needs a lock nut or threadlocker, or the joint is moving and needs more screws.
 
 <!-- menu: Next -->
 
@@ -166,5 +207,7 @@ The holes are only 1/4" deep. WCP recommends 1/4" screws for a 1/16" plate, 3/8"
 
 - [Wiring: routing, securing and repair](../cables/index.md): how to run wires so they don’t snag or come loose.
 - [Full drill chart](https://medesign.seas.upenn.edu/index.php/Guides.TapDrillChart): more inch and metric sizes, from the University of Pennsylvania.
+- [Hex key chart](https://www.eugenefast.com/home/page/resources/socket-screw-torque-hex-key-chart): which key each screw takes, from Eugene Fastener.
+- [Blue threadlocker, Loctite 242](https://datasheets.tdx.henkel.com/LOCTITE-THREADLOCKER-BLUE-242-en_US.pdf): where to use it and why not on plastics, from Henkel.
 - [REV ION hardware](https://docs.revrobotics.com/ion-build-system/structure/hardware): available lengths and tips for using them.
 - [Mounting a Kraken X60](https://docs.wcproducts.com/welcome/electronics/kraken-x60/kraken-x60-motor/how-to-articles/mounting-kraken-x60): hole pattern and screw length.

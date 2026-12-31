@@ -12,6 +12,8 @@ What to check between matches, who does it and what to do when something breaks.
 
 An example with 20 minutes between matches. If you have less, cut the fixing, never the testing.
 
+![Ask the driver, swap the battery, check, repair and test on blocks](img/regreso-en.png)
+
 1. **Ask.** When the robot returns, the driver says what felt wrong on the field.
 2. **Swap the battery.** Always, before anything else.
 3. **Check.** Each area does its list at the same time.
@@ -103,6 +105,8 @@ Your ticks are saved on your phone. They aren’t shared with anyone else.
 
 Both take wherever they are as zero when the code starts.
 
+![Turret on its mark, intake down, then turn it on](img/encero-en.png)
+
 1. **Center the turret.** Line it up with its mark. If it has none, add one.
 2. **Lower the intake.** In the code, zero is the collecting position.
 3. **Turn it on.** Then raise the intake with the controller, if you need it up.
@@ -116,6 +120,8 @@ Do the same every time you deploy or restart the code. Otherwise the turret aims
 ![If it doesn’t drive, fix that first. If there is time, fix and test. If not, turn it off, tie it down and play](img/decide-en.png)
 
 A robot that only drives still helps its alliance. One that stays in the pit doesn’t.
+
+![Tell the alliance, ask Pit Admin for the part and go back to inspection](img/roto-en.png)
 
 ### Tell your alliance
 
@@ -132,6 +138,12 @@ Yes, if you added or changed something that wasn’t inspected. Changing screws 
 <!-- menu: Problems -->
 
 ## Common problems
+
+Start at the top and go down until you answer yes. Tap the answer to open its guide.
+
+![Eight questions, from it won’t turn on to the same thing comes loose; each yes says what to check first and opens its guide](img/flujofallas-en.png)
+
+<!-- vista: detalle -->
 
 | What happens | Check first | Guide |
 |---|---|---|

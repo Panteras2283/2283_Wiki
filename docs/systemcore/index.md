@@ -57,9 +57,9 @@ Instala el software mientras todavía tienes internet. Al unirte al Wi-Fi de Sys
 
 ## Todo el robot en una página
 
-La energía a la izquierda, Systemcore al centro y la red abajo. Se muestran dos buses CAN, y tienes cinco.
+Sigue la energía desde la batería hasta Systemcore y el radio. Se muestran dos buses CAN, y tienes cinco.
 
-![Diagrama de cableado: la batería pasa por el interruptor principal a la distribución, que alimenta Systemcore y el radio; CAN va de Systemcore por los controladores hasta una resistencia terminal; Ethernet va de Systemcore al radio](img/wire-es.png)
+![Diagrama de cableado: la batería pasa por el interruptor principal a la distribución, que alimenta Systemcore y el radio; CAN va de Systemcore por los controladores hasta una resistencia terminal; Ethernet va de Systemcore al puerto RIO del radio, o a AUX2 si es un V1](img/wire-es.png)
 
 No se muestra la energía de los motores ni de sus controladores para que sea más claro. La división de buses es un ejemplo. Elige la tuya por subsistema.
 
@@ -69,7 +69,7 @@ Cable 18 AWG a PWR/BRIDGE, rojo a + y negro a −. La entrada está protegida co
 
 ### Energía del radio
 
-En un [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), usa 12 V en el conector verde, PoE pasivo en el puerto RIO, o ambos con la misma fuente y voltaje. Un [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) entrega 18 V, así que **nunca lo combines con la entrada de 12 V**. En 2026, REV dice que solo es legal con el radio anterior, el OM5P. Con un VH-109 V1 hay un cuidado más: está en [Radio y cámaras](../electronica/radio/index.md).
+En un [VH-109](https://frc-radio.vivid-hosting.net/overview/wiring-your-radio), usa 12 V en su conector, PoE pasivo en el puerto RIO, o ambos con la misma fuente y voltaje. Un [REV Radio Power Module](https://www.revrobotics.com/rev-11-1856/) entrega 18 V, así que **nunca lo combines con la entrada de 12 V**. En 2026, REV dice que solo es legal con el radio anterior, el OM5P. Con un VH-109 V1 hay un cuidado más: está en [Radio](../electronica/radio/index.md).
 
 ### Luz de señal del robot
 
@@ -89,7 +89,7 @@ Extremos de los cables, con los hilos hacia arriba. Revisa las letras impresas j
 
 <!-- vista: plugs -->
 
-- **PWR/BRIDGE:** Pines 1 a 4: CAN L, CAN H, +, −. Micro-Fit+. Energía 18 AWG, CAN 20 AWG.
+- **PWR/BRIDGE:** Pines 1 a 4: CAN L, CAN H, +, −, en dos filas, como los ves en el puerto. Micro-Fit+. Energía 18 AWG, CAN 20 AWG.
 - **Bus CAN:** Pines 1 a 2: alto, bajo. Molex SL, par trenzado 22 AWG.
 - **Smart I/O:** Pines 1 a 3: −, 3.3 V, señal. Molex SL, 22 AWG. PWM, digital, analógico, LED, encoder.
 - **I2C:** Pines 1 a 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Orden Qwiic.
@@ -162,7 +162,7 @@ Sube el robot a bloques la primera vez que lo habilites. Que alguien tenga la ma
 
 ### Cómo configurar el radio
 
-Conecta Systemcore al puerto marcado RIO. Si tu VH-109 es V1 y usa el conector verde, conéctalo a AUX2 con su PoE apagado. En la [página de configuración del VH-109](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), activa **Enable SystemCore Mode** para que `robot.local` tenga la dirección correcta.
+Conecta Systemcore al puerto marcado RIO. Si tu VH-109 es V1 y usa el conector de 12 V, conéctalo a AUX2 con su PoE apagado. En la [página de configuración del VH-109](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), activa **Enable SystemCore Mode** para que `robot.local` tenga la dirección correcta.
 
 <!-- menu: Apps -->
 

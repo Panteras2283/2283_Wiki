@@ -14,9 +14,11 @@ El tuyo puede tener los símbolos en otro orden. Busca los mismos tres.
 
 ## Tres posiciones bastan
 
+![La perilla en V⎓ para una batería, en Ω para un cable y en ))) para que pite](img/perilla-es.png)
+
 ### V⎓ | Voltaje
 
-Cuánta fuerza trae la batería o llega a un enchufe. Se mide con la batería conectada. Es la V con una raya y puntos debajo, o dice DCV. La V con una onda, V~, es para la pared: no la uses.
+Cuánta fuerza trae la batería o llega a un enchufe. Se mide con energía. A veces dice DCV. La V con una onda, V~, es para la pared: no la uses.
 
 ### Ω | Resistencia
 
@@ -24,33 +26,39 @@ Qué tanto se opone un camino a la corriente. **Siempre sin corriente**, con la 
 
 ### ))) | Continuidad
 
-Pita si las dos puntas están conectadas entre sí. Es la forma rápida de saber si un cable está roto. También va sin corriente.
+Pita si el cable está entero. También va sin corriente.
 
 <!-- menu: Los cables -->
 
 ## El negro en COM, el rojo en VΩ
 
+![Bien: negro en COM y rojo en VΩ, escalas de 20 en volts y 200 en Ω, y las puntas juntas marcan casi 0](img/metrosi-es.png)
+
 <!-- vista: si -->
 
-- Deja los cables siempre ahí. Para las cinco mediciones no hay que moverlos.
+- Deja los cables siempre ahí, para las cinco mediciones.
 - Si tu multímetro tiene números en la perilla, escoge 20 en V⎓ y 200 en Ω.
 - Junta las puntas antes de medir Ω. Debe marcar casi 0. Si no, revisa los cables del multímetro.
+
+![Mal: el rojo en 10A, medir Ω en una batería y que las puntas se toquen](img/metrono-es.png)
 
 <!-- vista: no -->
 
 - No pongas el rojo en A o 10A. Ahí la corriente pasa como por un cable suelto, y con la batería puede sacar chispas.
-- No midas Ω ni continuidad con la batería conectada.
+- No midas Ω ni continuidad con la batería conectada, y nunca en la batería misma.
 - No dejes que las puntas se toquen mientras mides voltaje.
 
 <!-- menu: Mide -->
 
 ## Escoge qué mides y escribe lo que marcó
 
+![Dónde van las puntas: 1 batería sola, 2 energía de Systemcore, 3 chasis, 4 un cable, 5 bus CAN](img/medidas-es.png)
+
 | Qué mides | Perilla | Dónde van las puntas | Antes |
 |---|---|---|---|
 | Batería sola | V⎓ | Roja con el rojo y negra con el negro, dentro de su conector | Desconéctala. Espera 30 minutos si la usaste, o 4 horas si la cargaste |
 | Energía de Systemcore | V⎓ | En el enchufe de energía: roja en +, negra en − | Saca el enchufe de Systemcore y luego enciende el robot |
-| Chasis | Ω | Una en el rojo del conector del robot y otra en metal sin pintura. Repite con el negro | Desconecta la batería y deja el interruptor encendido |
+| Chasis | Ω | Una en el rojo del conector del robot y otra en metal sin pintura. Repite con el negro | Desconecta la batería y deja el interruptor encendido. Apágalo antes de volver a conectarla |
 | Un cable | Ω | Una en cada punta del mismo cable | Desconecta la batería y suelta las dos puntas |
 | Bus CAN | Ω | Una en el amarillo y otra en el verde | Desconecta la batería |
 
@@ -80,13 +88,23 @@ Pita si las dos puntas están conectadas entre sí. Es la forma rápida de saber
 | Bus CAN | 110 – 130 Ω | Mal | Falta un terminador, o hay un cable roto en medio. |
 | Bus CAN | > 130 Ω | Mal | No ves ningún terminador. Revisa que tus puntas toquen bien. |
 
-**OL** quiere decir que no hay camino, o que el número no cabe en esa escala. Algunos multímetros muestran un 1 solo a la izquierda en vez de OL. Una k son miles: 100 k son 100000 Ω.
+![Rangos de las cinco mediciones, con palomita en lo que está bien](img/rangos-es.png)
+
+En cada barra busca dónde cae tu número. ✓ está bien, ! es ojo y ✕ está mal.
+
+![Tres pantallas: OL, un 1 solo a la izquierda y 100k](img/ol-es.png)
+
+- **OL:** no hay camino, o el número no cabe en esa escala.
+- **Un 1 solo a la izquierda:** en algunos multímetros es lo mismo que OL.
+- **k son miles:** 100 k son 100000 Ω.
 
 > El límite de 1 Ω para un cable es cálculo nuestro: diez metros del más delgado que usamos, 22 AWG, tienen 0.5 Ω. Los rangos de CAN también son nuestros, alrededor de los 40, 60 y 120 Ω de la [guía de CAN](../../can/index.md#el-multimetro-te-dice-que-pasa).
 
 <!-- menu: No puede -->
 
 ## Lo que el multímetro no te dice
+
+![Una batería marca 12.7 pero se cae con carga; la corriente del motor se ve en la laptop; el número brinca al mover el cable](img/nopuede-es.png)
 
 - **Si la batería aguanta.** Una mala puede marcar 12.7 V y caerse en cuanto los motores jalan. Para eso mide su [resistencia interna](../../baterias/index.md#como-saber-si-es-buena) con un probador.
 - **Cuánta corriente jala un motor.** No la midas con el multímetro. Mírala en Phoenix Tuner X, en REV Hardware Client 2 o en el registro del robot.

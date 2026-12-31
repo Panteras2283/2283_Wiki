@@ -8,7 +8,7 @@ Two wires connect the robot controller to every motor and sensor. If one fails, 
 
 ## Everyone listens, one acts
 
-![The controller sends a message for ID 27; every device receives it and only 27 uses it](img/bus-en.png)
+![The controller sends a message for ID 27; everyone gets it and only 27 uses it](img/escuchan-en.png)
 
 Every device shares the same two wires. Each message carries a number, the ID, and only the device with that ID acts on it.
 
@@ -46,6 +46,8 @@ Motors make a lot of electrical noise. Because the wires are twisted, noise hits
 
 ### Step by step
 
+![Plan the order, set the ID on the bench, make connectors, connect in a line, add the terminator and measure 60 ohms](img/cablea-en.png)
+
 1. **Plan the order.** Draw the shortest path that passes through every device, with no branches.
 2. **Set IDs on the bench.** Connect one device at a time, set its ID, update its firmware and put a label on it.
 3. **Make the connectors.** Use 22 AWG twisted pair and tug each wire on its own. If it comes out, crimp it again.
@@ -59,19 +61,21 @@ Motors make a lot of electrical noise. Because the wires are twisted, noise hits
 
 ## Where each terminator is
 
-| Device | Terminator | Where it goes |
-|---|---|---|
-| Systemcore | Inside every port, always on | At one end |
-| roboRIO | Built in, always on | At one end |
-| REV Power Distribution Hub | Built in, can be switched on or off | On if it is the other end, off if in the middle |
-| CANivore | Built in, set in software | On if it is an end |
-| Any other ending | None | Add a 120 Ω resistor or a ready-made terminator |
+![Systemcore and roboRIO have it inside, the PDH has a switch, the CANivore uses software, and the rest need a resistor](img/terminador-en.png)
+
+- **Systemcore:** inside every port, always on. At one end.
+- **roboRIO:** built in, always on. At one end.
+- **REV Power Distribution Hub:** built in, can be switched on or off. On if it is the other end, off if in the middle.
+- **CANivore:** built in, set in software. On if it is an end.
+- **Any other ending:** none. Add a 120 Ω resistor or a ready-made terminator.
 
 <!-- menu: Measure -->
 
 ## The meter tells you what’s wrong
 
 Turn the robot off, set the meter to ohms and measure between yellow and green anywhere on the bus.
+
+![60 ohms: two terminators. 120: one missing. 40: one too many. 0: short. OL: open](img/ohms-en.png)
 
 ### 60 Ω | Good
 
@@ -97,11 +101,13 @@ You see no terminator at all. Check that your probes are touching the bus.
 
 ## Find the fault
 
-![Devices before the break answer and those after it don’t; the fault is between the last one that answers and the first one missing](img/busca-en.png)
+![IDs 1, 2 and 3 answer and 4 and 5 are missing: the break is between 3 and 4](img/corte-en.png)
 
 A broken wire usually takes out everything after it. Look between the last device that answers and the first one missing.
 
-1. **Look at the lights.** Note which devices show a CAN error. The table below says what each one means.
+![Look at the lights, list devices, check power, measure 60 ohms, split the bus and wiggle the wires](img/busqueda-en.png)
+
+1. **Look at the lights.** Note which devices show a CAN error. Below you can see what each one means.
 2. **List the devices.** Open Phoenix Tuner X for CTRE devices and REV Hardware Client 2 for REV ones. Compare with your ID list.
 3. **Rule out power.** If only one is missing and it is dark, check its breaker and its red and black wires.
 4. **Measure.** Power off and look for 60 Ω.
@@ -112,26 +118,28 @@ A broken wire usually takes out everything after it. Look between the last devic
 
 ## What you see and what it means
 
-| What you see | Most likely |
-|---|---|
-| Nothing shows up | A short, yellow and green swapped, or the bus is unplugged from the controller. |
-| Everything is missing past one point | A broken wire or connector right there. |
-| Only one is missing | It has no power, its connector is loose, or it has a different ID. |
-| You have two but see only one | They have the same ID. Connect them one at a time and change one. |
-| It fails when the robot gets hit | A loose connector or a bad crimp. |
-| It shows in the tool but not in code | The code has a different ID or bus. |
-| Everything is there, with errors now and then | A missing terminator, or the bus is too full. |
+![The bus drawn in seven cases, with a red circle where the fault is](img/sintomascan-en.png)
+
+- **Nothing shows up:** a short, yellow and green swapped, or the bus is unplugged from the controller.
+- **Everything is missing past one point:** a broken wire or connector right there.
+- **Only one is missing:** it has no power, its connector is loose, or it has a different ID.
+- **You have two but see only one:** they have the same ID. Connect them one at a time and change one.
+- **It fails when the robot gets hit:** a loose connector or a bad crimp.
+- **It shows in the tool but not in code:** the code has a different ID or bus.
+- **Everything is there, with errors now and then:** a missing terminator, or the bus is too full.
 
 ### What the lights say
 
-| Device | Light | Meaning |
-|---|---|---|
-| Kraken, Falcon | Alternating red | No CAN signal |
-| Kraken, Falcon | Alternating orange | CAN is there, but no program using Phoenix |
-| Kraken, Falcon | Both orange together | All good, robot disabled |
-| CANcoder | Slow, bright red | Lost CAN |
-| SPARK MAX | Red and yellow, one second each | CAN fault, the motor stopped |
-| REV Power Distribution Hub | Orange and yellow | CAN fault |
+The boxes under each drawing are the rhythm: that is how the light changes over time.
+
+![Lights on Kraken and Falcon, CANcoder, SPARK MAX and PDH with their color and rhythm](img/lucescan-en.png)
+
+- **Kraken, Falcon. Alternating red:** no CAN signal.
+- **Kraken, Falcon. Alternating orange:** CAN is there, but no program using Phoenix.
+- **Kraken, Falcon. Both orange together:** all good, robot disabled.
+- **CANcoder. Slow, bright red:** lost CAN.
+- **SPARK MAX, SPARK Flex. Red and yellow, one second each:** CAN fault, the motor stopped.
+- **REV Power Distribution Hub. Orange and yellow:** CAN fault.
 
 <!-- menu: Traffic -->
 
@@ -198,11 +206,15 @@ SPARKs show up in REV Hardware Client 2 and everything else in Phoenix Tuner X. 
 
 ### On Systemcore
 
-The IDs are the same. In [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft, the swerve stays on the CANivore and the mechanisms move from the roboRIO to port S1. That port still has to be confirmed against the wiring.
+The IDs are the same. In [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft, the swerve stays on the CANivore and the mechanisms are split across three ports, by job: S1, S3 and S4. It is drawn in [the whole robot](../electronica/robot/index.md). It still has to be confirmed against the wiring.
 
 <!-- menu: Rules -->
 
+<!-- vista: destaca -->
+
 ## Keep it working at events
+
+![Label, zip tie near the connector, 60 ohms with the list, and a spares box](img/compsi-en.png)
 
 <!-- vista: si -->
 
@@ -210,6 +222,8 @@ The IDs are the same. In [Systemcore_Playground](https://github.com/Panteras2283
 - Secure the wires near each connector so nothing pulls on it.
 - Check for 60 Ω and go through the device list when you arrive and after every repair.
 - Bring a spare terminator and ready-made cables.
+
+![ID 0, CAN next to motor wires, and a SPARK on a CAN FD bus](img/compno-en.png)
 
 <!-- vista: no -->
 

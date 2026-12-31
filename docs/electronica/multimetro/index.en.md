@@ -14,9 +14,11 @@ Yours may have the symbols in another order. Look for the same three.
 
 ## Three positions are enough
 
+![The dial on V⎓ for a battery, on Ω for a wire and on ))) to hear a beep](img/perilla-en.png)
+
 ### V⎓ | Voltage
 
-How hard the battery pushes, or what reaches a plug. You measure it with the battery plugged in. It is the V with a line and dots under it, or it says DCV. The V with a wave, V~, is for wall outlets: don’t use it.
+How hard the battery pushes, or what reaches a plug. You measure it with power. Sometimes it says DCV. The V with a wave, V~, is for wall outlets: don’t use it.
 
 ### Ω | Resistance
 
@@ -24,33 +26,39 @@ How much a path resists the current. **Always without power**, with the battery 
 
 ### ))) | Continuity
 
-It beeps if the two probes are connected to each other. It is the quick way to know if a wire is broken. Also without power.
+It beeps if the wire is whole. Also without power.
 
 <!-- menu: The leads -->
 
 ## Black in COM, red in VΩ
 
+![Right: black in COM and red in VΩ, scales of 20 on volts and 200 on Ω, and the tips together read almost 0](img/metrosi-en.png)
+
 <!-- vista: si -->
 
-- Leave the leads there. You don’t have to move them for any of the five measurements.
+- Leave the leads there, for all five measurements.
 - If your multimeter has numbers on the dial, pick 20 on V⎓ and 200 on Ω.
 - Touch the probes together before measuring Ω. It should read almost 0. If not, check the meter’s own leads.
+
+![Wrong: red in 10A, measuring Ω on a battery, and letting the tips touch](img/metrono-en.png)
 
 <!-- vista: no -->
 
 - Don’t put red in A or 10A. There the meter acts like a bare wire, and with the battery it can spark.
-- Don’t measure Ω or continuity with the battery plugged in.
+- Don’t measure Ω or continuity with the battery plugged in, and never on the battery itself.
 - Don’t let the probes touch each other while you measure voltage.
 
 <!-- menu: Measure -->
 
 ## Pick what you measure and type what it read
 
+![Where the probes go: 1 battery alone, 2 Systemcore power, 3 chassis, 4 one wire, 5 CAN bus](img/medidas-en.png)
+
 | What you measure | Dial | Where the probes go | First |
 |---|---|---|---|
 | Battery alone | V⎓ | Red to red and black to black, inside its connector | Unplug it. Wait 30 minutes after use, or 4 hours after charging |
 | Systemcore power | V⎓ | In the power plug: red on +, black on − | Take the plug out of Systemcore, then turn the robot on |
-| Chassis | Ω | One on the red of the robot’s connector and one on bare metal. Repeat with black | Unplug the battery and leave the main breaker on |
+| Chassis | Ω | One on the red of the robot’s connector and one on bare metal. Repeat with black | Unplug the battery and leave the main breaker on. Turn it off before you plug the battery back in |
 | One wire | Ω | One on each end of the same wire | Unplug the battery and free both ends |
 | CAN bus | Ω | One on yellow and one on green | Unplug the battery |
 
@@ -80,13 +88,23 @@ It beeps if the two probes are connected to each other. It is the quick way to k
 | CAN bus | 110 – 130 Ω | Bad | A terminator is missing, or a wire is broken in the middle. |
 | CAN bus | > 130 Ω | Bad | You don’t see any terminator. Check that your probes touch well. |
 
-**OL** means there is no path, or the number doesn’t fit on that scale. Some meters show a single 1 on the left instead of OL. A k means thousands: 100 k is 100000 Ω.
+![Ranges for the five measurements, with a check mark on the good one](img/rangos-en.png)
+
+Find where your number falls on each bar. ✓ is good, ! means careful and ✕ is bad.
+
+![Three screens: OL, a single 1 on the left, and 100k](img/ol-en.png)
+
+- **OL:** there is no path, or the number doesn’t fit on that scale.
+- **A single 1 on the left:** on some meters it is the same as OL.
+- **k means thousands:** 100 k is 100000 Ω.
 
 > The 1 Ω limit for a wire is our own calculation: ten meters of the thinnest we use, 22 AWG, have 0.5 Ω. The CAN ranges are ours too, around the 40, 60 and 120 Ω in the [CAN guide](../../can/index.md#the-meter-tells-you-whats-wrong).
 
 <!-- menu: It can’t -->
 
 ## What the multimeter doesn’t tell you
+
+![A battery reads 12.7 but drops under load; motor current shows on the laptop; the number jumps when the wire moves](img/nopuede-en.png)
 
 - **Whether the battery holds up.** A bad one can read 12.7 V and drop as soon as the motors pull. For that, measure its [internal resistance](../../baterias/index.md#how-to-know-if-its-good) with a tester.
 - **How much current a motor pulls.** Don’t measure it with the multimeter. See it in Phoenix Tuner X, REV Hardware Client 2 or the robot’s log.
