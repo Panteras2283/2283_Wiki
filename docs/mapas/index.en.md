@@ -134,6 +134,10 @@ In 2027 each mechanism has its own folder. Inside, `Real` talks to the motors, `
 | Connect the laptop to the robot | [Systemcore: connect](../systemcore/index.md#you-can-test-without-a-robot-radio) |
 | Know why the robot is jerky | [Battery: jerky robot](../electronica/bateria/index.md#the-robot-is-jerky-check-in-this-order) |
 | Find an electrical fault | [Diagnosis](../electronica/diagnostico/index.md) |
+| Understand volts, amps and ohms | [The basics](../electronica/basico/index.md) |
+| Wire a motor or see its limit | [Motors](../electronica/motores/index.md) |
+| Pick a sensor or add LEDs | [Sensors and LEDs](../electronica/sensores/index.md) |
+| Power the radio or a camera | [Radio and cameras](../electronica/radio/index.md) |
 | Measure voltage or resistance for the first time | [Measure voltage](../electronica/voltaje/index.md) and [Measure resistance](../electronica/resistencia/index.md) |
 | Use the multimeter | [Multimeter](../electronica/multimetro/index.md) |
 | Crimp or solder a wire | [Connectors](../electronica/conectores/index.md) |

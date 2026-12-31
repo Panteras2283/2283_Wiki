@@ -12,9 +12,9 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 ## Where do I start
 
-### I have never used a multimeter
+### I am starting from zero
 
-[Measure voltage](voltaje/index.md) and [measure resistance](resistencia/index.md), two animated tutorials of six steps.
+[The basics](basico/index.md) and then two animated tutorials of six steps: [measure voltage](voltaje/index.md) and [measure resistance](resistencia/index.md).
 
 ### I have never soldered
 
@@ -34,15 +34,15 @@ Solid outlines are ready to open. Dashed ones are still to be written. The yello
 
 | Guide | What for |
 |---|---|
-| Basics | Volts, amps, ohms and how not to get hurt |
+| [Basics](basico/index.md) | Volts, amps, ohms and how not to get hurt |
 | [Multimeter](multimetro/index.md) | Five measurements and the number to expect. Type your reading and it tells you what is next. Interactive |
 | [Measure voltage](voltaje/index.md) | Animated tutorial: is the battery full? |
 | [Measure resistance](resistencia/index.md) | Animated tutorial: is this wire broken? |
 | [Connectors](conectores/index.md) | Crimping, lugs and soldering |
 | [Battery](bateria/index.md) | Measure it, charge it and avoid brownouts. Interactive |
 | Distribution | Which breaker goes on each motor and how long it holds. Interactive |
-| Motors | Kraken, NEO and SPARK: wiring, screws and current limits |
-| Sensors and LEDs | Which one to use and which work on Systemcore’s 3.3 V |
-| Radio and cameras | What powers each one and why it restarts |
+| [Motors](motores/index.md) | Kraken, NEO and SPARK: wiring, screws and current limits |
+| [Sensors and LEDs](sensores/index.md) | Which one to use and which work on Systemcore’s 3.3 V |
+| [Radio and cameras](radio/index.md) | What powers each one and why it restarts |
 | [Diagnosis](diagnostico/index.md) | What you see, what to check and what is next, step by step. Interactive |
 | Board and inspection | Where everything goes, first power-on and inspection list. Interactive |

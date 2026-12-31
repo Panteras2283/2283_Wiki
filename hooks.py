@@ -20,7 +20,8 @@ from pathlib import Path
 from bs4 import BeautifulSoup, Comment, NavigableString
 
 FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca",
-        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar", "cualrepo", "robot", "flujogit", "caida", "mapa", "metro", "canal", "ponchado", "soldadura", "voltaje", "resistencia"}
+        "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar", "cualrepo", "robot", "flujogit", "caida", "mapa", "metro", "canal", "ponchado", "soldadura", "voltaje", "resistencia",
+        "agua", "kraken", "barrera", "radio"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
 # nombre en negritas -> (grupo, opción); el mismo comando para dos sistemas o dos controladores

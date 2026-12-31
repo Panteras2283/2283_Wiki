@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 146 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 150 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -121,6 +121,19 @@
 |---|---|---|
 | Por dónde | Por dónde empiezo | `#por-donde-empiezo` |
 | Guías | Qué trae cada guía | `#que-trae-cada-guia` |
+
+### [Lo básico: volts, amperes y ohms](docs/electronica/basico/index.md)
+
+`docs/electronica/basico/index.md` · 93 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Palabras | Tres palabras y una cuenta | `#tres-palabras-y-una-cuenta` |
+| El camino | Por dónde pasa la corriente | `#por-donde-pasa-la-corriente` |
+| Dos cables | Dos tipos de cable | `#dos-tipos-de-cable` |
+| Corto | Qué es un corto | `#que-es-un-corto` |
+| Cuídate | Cómo no lastimarte | `#como-no-lastimarte` |
+| Sigue | Para seguir | `#para-seguir` |
 
 ### [Diagnóstico: algo falló, ¿qué reviso?](docs/electronica/diagnostico/index.md)
 
@@ -192,6 +205,47 @@
 | Soldar | Suelda solo placas y sensores | `#suelda-solo-placas-y-sensores` |
 | Probar | Prueba tu ponchado antes de confiar en él | `#prueba-tu-ponchado-antes-de-confiar-en-el` |
 | Sí y no | Lo que hace la diferencia | `#lo-que-hace-la-diferencia` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Motores: cuál es, cómo se conecta y cuánto aguanta](docs/electronica/motores/index.md)
+
+`docs/electronica/motores/index.md` · 103 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál es | Cuál motor es cuál | `#cual-motor-es-cual` |
+| Kraken | Conecta un Kraken | `#conecta-un-kraken` |
+| SPARK | Conecta un SPARK MAX | `#conecta-un-spark-max` |
+| Límites | Los límites que trae Hurakán | `#los-limites-que-trae-hurakan` |
+| 2027 | Qué cambia en 2027 | `#que-cambia-en-2027` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Sensores y LEDs: cuál usar y cuál ya no sirve](docs/electronica/sensores/index.md)
+
+`docs/electronica/sensores/index.md` · 123 líneas, 3 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál uso | Qué quieres saber | `#que-quieres-saber` |
+| 3.3 V | Funciona con 3.3 V | `#funciona-con-33-v` |
+| Conéctalo | Conecta un limit switch | `#conecta-un-limit-switch` |
+| Letras | Qué quieren decir NPN, PNP, NO y NC | `#que-quieren-decir-npn-pnp-no-y-nc` |
+| LEDs | LEDs: los datos de un lado, la energía de otro | `#leds-los-datos-de-un-lado-la-energia-de-otro` |
+| Sí y no | Antes de comprar o montar | `#antes-de-comprar-o-montar` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Radio y cámaras: que no se apaguen en el partido](docs/electronica/radio/index.md)
+
+`docs/electronica/radio/index.md` · 114 líneas, 3 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Cuál es | Cuál radio tienes | `#cual-radio-tienes` |
+| Energía | Dale energía directa | `#dale-energia-directa` |
+| Puertos | Qué va en cada puerto | `#que-va-en-cada-puerto` |
+| Cámaras | Cuánto pide cada aparato | `#cuanto-pide-cada-aparato` |
+| Se reinicia | El radio se reinicia: revisa en este orden | `#el-radio-se-reinicia-revisa-en-este-orden` |
+| Sí y no | Para que aguante | `#para-que-aguante` |
 | Sigue | Para seguir | `#para-seguir` |
 
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
@@ -274,9 +328,11 @@
 
 | Nombre | Se usa en |
 |---|---|
+| `agua` | electronica/basico |
 | `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
+| `barrera` | electronica/sensores |
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
@@ -293,6 +349,7 @@
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
+| `kraken` | electronica/motores |
 | `largo` | tornillos |
 | `mapa` | electronica |
 | `medida` | tornillos |
@@ -300,6 +357,7 @@
 | `pelar` | cables |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
+| `radio` | electronica/radio |
 | `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
 | `roscas` | tornillos |

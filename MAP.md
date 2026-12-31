@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 146 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 150 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -121,6 +121,19 @@
 |---|---|---|
 | Where to start | Where do I start | `#where-do-i-start` |
 | Guides | What each guide covers | `#what-each-guide-covers` |
+
+### [The basics: volts, amps and ohms](docs/electronica/basico/index.en.md)
+
+`docs/electronica/basico/index.en.md` · 93 lines, 0 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Words | Three words and one formula | `#three-words-and-one-formula` |
+| The path | Where the current goes | `#where-the-current-goes` |
+| Two wires | Two kinds of wire | `#two-kinds-of-wire` |
+| Short | What a short is | `#what-a-short-is` |
+| Stay safe | How not to get hurt | `#how-not-to-get-hurt` |
+| Next | Keep going | `#keep-going` |
 
 ### [Diagnosis: something failed, what do I check?](docs/electronica/diagnostico/index.en.md)
 
@@ -192,6 +205,47 @@
 | Solder | Solder only boards and sensors | `#solder-only-boards-and-sensors` |
 | Test | Test your crimp before you trust it | `#test-your-crimp-before-you-trust-it` |
 | Do and don’t | What makes the difference | `#what-makes-the-difference` |
+| Next | Keep going | `#keep-going` |
+
+### [Motors: which one it is, how to wire it and what it can take](docs/electronica/motores/index.en.md)
+
+`docs/electronica/motores/index.en.md` · 103 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | Which motor is which | `#which-motor-is-which` |
+| Kraken | Wire a Kraken | `#wire-a-kraken` |
+| SPARK | Wire a SPARK MAX | `#wire-a-spark-max` |
+| Limits | The limits Hurakán has | `#the-limits-hurakan-has` |
+| 2027 | What changes in 2027 | `#what-changes-in-2027` |
+| Next | Keep going | `#keep-going` |
+
+### [Sensors and LEDs: which to use and which no longer work](docs/electronica/sensores/index.en.md)
+
+`docs/electronica/sensores/index.en.md` · 123 lines, 3 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | What do you want to know | `#what-do-you-want-to-know` |
+| 3.3 V | Does it work on 3.3 V | `#does-it-work-on-33-v` |
+| Wire it | Wire a limit switch | `#wire-a-limit-switch` |
+| Letters | What NPN, PNP, NO and NC mean | `#what-npn-pnp-no-and-nc-mean` |
+| LEDs | LEDs: data from one side, power from another | `#leds-data-from-one-side-power-from-another` |
+| Do and don’t | Before you buy or mount | `#before-you-buy-or-mount` |
+| Next | Keep going | `#keep-going` |
+
+### [Radio and cameras: keep them on during the match](docs/electronica/radio/index.en.md)
+
+`docs/electronica/radio/index.en.md` · 114 lines, 3 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which one | Which radio do you have | `#which-radio-do-you-have` |
+| Power | Give it direct power | `#give-it-direct-power` |
+| Ports | What goes in each port | `#what-goes-in-each-port` |
+| Cameras | What each device asks for | `#what-each-device-asks-for` |
+| It restarts | The radio restarts: check in this order | `#the-radio-restarts-check-in-this-order` |
+| Do and don’t | To make it last | `#to-make-it-last` |
 | Next | Keep going | `#keep-going` |
 
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
@@ -274,9 +328,11 @@
 
 | Name | Used in |
 |---|---|
+| `agua` | electronica/basico |
 | `alivio` | cables |
 | `appmap` | systemcore |
 | `bad` | can, systemcore |
+| `barrera` | electronica/sensores |
 | `bus` | can |
 | `busca` | can |
 | `cabezas` | tornillos |
@@ -293,6 +349,7 @@
 | `flujogit` | comandos |
 | `good` | can, systemcore |
 | `hurakan` | codigo |
+| `kraken` | electronica/motores |
 | `largo` | tornillos |
 | `mapa` | electronica |
 | `medida` | tornillos |
@@ -300,6 +357,7 @@
 | `pelar` | cables |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
+| `radio` | electronica/radio |
 | `resistencia` | electronica/resistencia |
 | `robot` | mapas, can |
 | `roscas` | tornillos |

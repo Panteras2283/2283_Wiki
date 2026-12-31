@@ -134,6 +134,10 @@ En 2027 cada mecanismo tiene su propia carpeta. Adentro, `Real` habla con los mo
 | Conectar la laptop al robot | [Systemcore: conexión](../systemcore/index.md#puedes-probar-sin-el-radio-del-robot) |
 | Saber por qué el robot da tirones | [Batería: el robot da tirones](../electronica/bateria/index.md#el-robot-da-tirones-revisa-en-este-orden) |
 | Encontrar una falla eléctrica | [Diagnóstico](../electronica/diagnostico/index.md) |
+| Entender volts, amperes y ohms | [Lo básico](../electronica/basico/index.md) |
+| Conectar un motor o ver su límite | [Motores](../electronica/motores/index.md) |
+| Escoger un sensor o poner LEDs | [Sensores y LEDs](../electronica/sensores/index.md) |
+| Alimentar el radio o una cámara | [Radio y cámaras](../electronica/radio/index.md) |
 | Medir voltaje o resistencia por primera vez | [Medir voltaje](../electronica/voltaje/index.md) y [Medir resistencia](../electronica/resistencia/index.md) |
 | Usar el multímetro | [Multímetro](../electronica/multimetro/index.md) |
 | Ponchar o soldar un cable | [Conectores](../electronica/conectores/index.md) |

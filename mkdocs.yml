@@ -23,12 +23,16 @@ nav:
   - Cables: cables/index.md
   - Electrónica:
     - Mapa: electronica/index.md
+    - Lo básico: electronica/basico/index.md
     - Diagnóstico: electronica/diagnostico/index.md
     - Multímetro: electronica/multimetro/index.md
     - Medir voltaje: electronica/voltaje/index.md
     - Medir resistencia: electronica/resistencia/index.md
     - Batería: electronica/bateria/index.md
     - Conectores: electronica/conectores/index.md
+    - Motores: electronica/motores/index.md
+    - Sensores y LEDs: electronica/sensores/index.md
+    - Radio y cámaras: electronica/radio/index.md
   - Tornillos: tornillos/index.md
   - Ajuste: ajuste/index.md
   - Systemcore: systemcore/index.md
@@ -44,7 +48,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, Batería: Battery, Diagnóstico: Diagnosis, Multímetro: Multimeter, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Tornillos: Screws, Código: Code, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, Batería: Battery, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Sensores y LEDs: Sensors and LEDs, Radio y cámaras: Radio and cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Tornillos: Screws, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables

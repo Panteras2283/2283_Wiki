@@ -12,9 +12,9 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 ## Por dónde empiezo
 
-### Nunca he usado un multímetro
+### Empiezo de cero
 
-[Mide voltaje](voltaje/index.md) y [mide resistencia](resistencia/index.md), dos tutoriales animados de seis pasos.
+[Lo básico](basico/index.md) y luego dos tutoriales animados de seis pasos: [mide voltaje](voltaje/index.md) y [mide resistencia](resistencia/index.md).
 
 ### Nunca he soldado
 
@@ -34,15 +34,15 @@ Con línea continua, las que ya puedes abrir. Con línea punteada, las que falta
 
 | Guía | Para qué |
 |---|---|
-| Lo básico | Volts, amperes, ohms y cómo no lastimarte |
+| [Lo básico](basico/index.md) | Volts, amperes, ohms y cómo no lastimarte |
 | [Multímetro](multimetro/index.md) | Cinco mediciones y qué número esperar. Escribes lo que marcó y te dice qué sigue. Interactiva |
 | [Medir voltaje](voltaje/index.md) | Tutorial animado: ¿está llena la batería? |
 | [Medir resistencia](resistencia/index.md) | Tutorial animado: ¿está roto este cable? |
 | [Conectores](conectores/index.md) | Ponchar, poner terminales y soldar |
 | [Batería](bateria/index.md) | Medirla, cargarla y evitar brownouts. Interactiva |
 | Distribución | Qué breaker va en cada motor y cuánto aguanta antes de botarse. Interactiva |
-| Motores | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
-| Sensores y LEDs | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
-| Radio y cámaras | Con qué se alimenta cada uno y por qué se reinicia |
+| [Motores](motores/index.md) | Kraken, NEO y SPARK: conexión, tornillos y límites de corriente |
+| [Sensores y LEDs](sensores/index.md) | Cuál usar y cuáles funcionan con los 3.3 V de Systemcore |
+| [Radio y cámaras](radio/index.md) | Con qué se alimenta cada uno y por qué se reinicia |
 | [Diagnóstico](diagnostico/index.md) | Qué ves, qué revisas y qué sigue, paso a paso. Interactiva |
 | Tablero e inspección | Dónde va cada cosa, primer encendido y lista para inspección. Interactiva |
