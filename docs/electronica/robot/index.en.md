@@ -40,9 +40,9 @@ The IDs and names come from the [Laguna code](https://github.com/Panteras2283/22
 
 ## How it would look in 2027, with Systemcore
 
-![2027 proposal: Systemcore instead of the roboRIO, mechanisms on port S1, swerve on the CANivore, cameras straight to the radio and LEDs from Smart I/O](img/robot2027-en.png)
+![2027 proposal: Systemcore instead of the roboRIO, mechanisms split between ports S1, S3 and S4, PDH on S0, swerve on the CANivore, cameras straight to the radio and LEDs from Smart I/O](img/robot2027-en.png)
 
-This is a proposal. It follows [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft, and nobody has built it.
+This is a proposal. It follows [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft and puts every mechanism on S1. Here we split them by job. Nobody has built it.
 
 <!-- vista: robot -->
 
@@ -50,21 +50,55 @@ This is a proposal. It follows [Systemcore_Playground](https://github.com/Panter
 |---|---|---|
 | Battery | Nothing. | [Batteries](../../baterias/index.md) |
 | Main breaker | Nothing. | [Wiring](../../cables/index.md) |
-| PDH | It stays. The code now also says which CAN port it is on. | [Wiring](../../cables/index.md) |
+| PDH | It stays. Its CAN goes on S0, through the same connector that powers Systemcore. | [Wiring](../../cables/index.md) |
 | Systemcore | Replaces the roboRIO. It goes straight to the PDH, with no regulator. | [Systemcore](../../systemcore/index.md) |
 | Radio | It stays. Turn on **Enable SystemCore Mode**. On a V1.5 or V2, Systemcore goes in its RIO or ROBOT port. On a V1 with the green connector it goes in AUX2, and then there is no port left for both cameras. | [Radio](../radio/index.md) |
 | CANivore | It stays in 2027. FIRST said it can’t add buses from 2028 on. | [CAN](../../can/index.md) |
 | Pigeon 2 | It stays, with firmware 27. Systemcore also has a gyro inside. | [CAN](../../can/index.md) |
 | Swerve | It stays, with firmware 27 on motors and CANcoders. | [Motors](../motores/index.md) |
-| Intake | Same IDs. Moves to port S1. | [Motors](../motores/index.md) |
-| Shooter | Same IDs. Moves to port S1. | [Motors](../motores/index.md) |
-| Kicker | Same IDs. Moves to port S1. The SPARK MAX needs firmware 27.0.1. | [Motors](../motores/index.md) |
-| Turret | Same ID. Moves to port S1. | [Motors](../motores/index.md) |
-| Spindexer | Same ID. Moves to port S1. The SPARK Flex needs firmware 27.0.1. | [Motors](../motores/index.md) |
+| Intake | Same IDs, 23, 30, 31 and 33. Port S1. | [Motors](../motores/index.md) |
+| Shooter | Same IDs, 27 and 29. Port S3, with the turret. | [Motors](../motores/index.md) |
+| Kicker | Same IDs, 26 and 32. Port S4, with the spindexer. The SPARK MAX needs firmware 27.0.1. | [Motors](../motores/index.md) |
+| Turret | Same ID, 25. Port S3, with the shooter. | [Motors](../motores/index.md) |
+| Spindexer | Same ID, 28. Port S4, with the kicker. The SPARK Flex needs firmware 27.0.1. | [Motors](../motores/index.md) |
 | Limelight | Goes straight to the radio’s AUX1 port, with 2027 firmware. | [Radio and cameras](../radio/index.md) |
 | Arducam | Its computer goes straight to AUX2, if the radio is a V1.5 or V2. PhotonVision must be the same version as in the code. | [Radio and cameras](../radio/index.md) |
 | LEDs | No network board: the signal comes from Smart I/O and the power from a 5 V regulator. | [Sensors and LEDs](../sensores/index.md) |
-| Pneumatics | Hurakán has none. If the new robot does, REV’s Pneumatic Hub connects over CAN. | [Systemcore](../../systemcore/index.md) |
+| Pneumatics | Hurakán has none. If the new robot does, REV’s Pneumatic Hub goes on S0, with the PDH. | [Systemcore](../../systemcore/index.md) |
+
+<!-- menu: Ports -->
+
+## One CAN port for each job
+
+Systemcore has five separate CAN ports. If a wire breaks, only that port’s devices fail, and you already know where to look.
+
+### S0 | Power
+
+PDH, and Pneumatic Hub if used. It is the same bus as the CAN pins on PWR/BRIDGE, so it arrives together with the power. The PDH goes at the end with its terminator on.
+
+### S1 | Intake
+
+IDs 23, 30, 31 and 33. It reaches outside the robot, so it is the most exposed to hits. If it breaks, you can still drive and shoot what you carry.
+
+### S2 | Free
+
+The only port where CTRE [is already testing CAN FD](https://api.ctr-electronics.com/changelog). Save it for the swerve, in case the CANivore fails and for 2028.
+
+### S3 | Aiming
+
+Shooter, 27 and 29, and turret, 25.
+
+### S4 | Feeding
+
+Kicker, 26 and 32, and spindexer, 28. Both SPARKs stay together here, and they only use classic CAN. That way the other ports can move to CAN FD later.
+
+### CANivore | Swerve
+
+Eight motors, four CANcoders and the Pigeon, on their own, like in 2026.
+
+> Each port needs its own 120 Ω terminator at the far end: S1, S3, S4 and the CANivore. Measure 60 Ω on each one.
+
+It follows what the [Systemcore](../../systemcore/index.md) page already said: split by subsystem, and keep CAN FD and classic CAN apart. It still has to be tried on the robot, and in code you change it in `CanBuses.java`.
 
 <!-- menu: The change -->
 

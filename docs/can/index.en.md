@@ -198,7 +198,7 @@ SPARKs show up in REV Hardware Client 2 and everything else in Phoenix Tuner X. 
 
 ### On Systemcore
 
-The IDs are the same. In [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft, the swerve stays on the CANivore and the mechanisms move from the roboRIO to port S1. That port still has to be confirmed against the wiring.
+The IDs are the same. In [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), which is still a draft, the swerve stays on the CANivore and the mechanisms move from the roboRIO to port S1. We suggest splitting them across three ports, by job: see [the whole robot](../electronica/robot/index.md). It still has to be confirmed against the wiring.
 
 <!-- menu: Rules -->
 

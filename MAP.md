@@ -157,12 +157,13 @@
 
 ### [The whole robot: 2026 and 2027](docs/electronica/robot/index.en.md)
 
-`docs/electronica/robot/index.en.md` · 116 lines, 2 tables, 0 code blocks
+`docs/electronica/robot/index.en.md` · 150 lines, 2 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
 | 2026 | Hurakán, with a roboRIO | `#hurakan-with-a-roborio` |
 | 2027 | How it would look in 2027, with Systemcore | `#how-it-would-look-in-2027-with-systemcore` |
+| Ports | One CAN port for each job | `#one-can-port-for-each-job` |
 | The change | What stays and what changes | `#what-stays-and-what-changes` |
 | Missing | Help us confirm it | `#help-us-confirm-it` |
 | Next | Keep going | `#keep-going` |

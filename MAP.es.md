@@ -157,12 +157,13 @@
 
 ### [El robot completo: 2026 y 2027](docs/electronica/robot/index.md)
 
-`docs/electronica/robot/index.md` · 116 líneas, 2 tablas, 0 bloques de código
+`docs/electronica/robot/index.md` · 150 líneas, 2 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
 | 2026 | Hurakán, con roboRIO | `#hurakan-con-roborio` |
 | 2027 | Cómo quedaría en 2027, con Systemcore | `#como-quedaria-en-2027-con-systemcore` |
+| Puertos | Un puerto CAN para cada función | `#un-puerto-can-para-cada-funcion` |
 | El cambio | Qué se queda y qué cambia | `#que-se-queda-y-que-cambia` |
 | Falta | Ayúdanos a confirmarlo | `#ayudanos-a-confirmarlo` |
 | Sigue | Para seguir | `#para-seguir` |

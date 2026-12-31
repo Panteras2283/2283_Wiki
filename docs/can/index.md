@@ -198,7 +198,7 @@ Los SPARK salen en REV Hardware Client 2 y todo lo demás en Phoenix Tuner X. En
 
 ### En Systemcore
 
-Los IDs son los mismos. En [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), que sigue en borrador, el swerve se queda en la CANivore y los mecanismos pasan del roboRIO al puerto S1. Falta confirmar ese puerto con el cableado.
+Los IDs son los mismos. En [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2), que sigue en borrador, el swerve se queda en la CANivore y los mecanismos pasan del roboRIO al puerto S1. Proponemos repartirlos en tres puertos, por función: está en [el robot completo](../electronica/robot/index.md). Falta confirmarlo con el cableado.
 
 <!-- menu: Reglas -->
 
