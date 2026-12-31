@@ -51,7 +51,7 @@ _TEMAS = {
     "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
     "primerdia.js": "",
     "comandos.js": "",
-    "mapas.js": "",
+    "mapas.js": "maabre maproyectos macarpeta maequipo marobots maaprender maherramientas maprueba maviejos maids mamecanismo masimula mamapa27 mafalta maindice maprograma mafalla macorriente maarma macompite",
     "ajuste.js": "",
     "codigo.js": "",
     "systemcore.js": "",
