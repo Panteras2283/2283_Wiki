@@ -45,6 +45,8 @@ PIEZAS = {n: f for f, ns in {
     "componentes.js": "indicepiezas pdhpartes pdhbajos pdherror tiposfusible meterbreaker luzcanal luzpdh cancodercable iman luzcancoder pigeoncable pigeonmide luzpigeon pigeonlugar tbepartes tbesenal tbeconecta tbeno wagotipos wagousa wagosi wagono led2026 led2027 ledno redpuertos",
     "basico.js": "palabras lavuelta partes cortado doscables corto elbreaker quema cuidasi cuidano",
     "conectores.js": "cualva herramienta powerpole unepp sccables sueldaono soldar calorquema prueba aguanta confsi confno",
+    "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
+    "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
 }.items() for n in ns.split()}
 FIGS |= PIEZAS.keys()
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
