@@ -4,6 +4,7 @@ Los artículos se escriben en Markdown normal y se leen bien en GitHub.
 En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- menu: Luces -->   nombre corto de la sección en el menú (antes de un ##)
   <!-- vista: pronto --> pone en gris algo que todavía no está listo
+  <!-- vista: lista --> vuelve la lista siguiente una lista para palomear
   <!-- vista: leds -->   dibuja la lista o tabla siguiente con otro diseño
 Las imágenes que tienen versión animada (ver FIGS) se reemplazan por ella.
 """
@@ -14,7 +15,8 @@ from bs4 import BeautifulSoup, Comment, NavigableString
 
 FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino", "carrera", "envio", "velocidad", "posicion", "bus", "senal", "busca",
         "medida", "roscas", "cabezas", "largo", "alivio", "cadena", "calibres", "pelar",
-        "voltaje", "ciclo", "levanta", "borne"}
+        "voltaje", "ciclo", "levanta", "borne",
+        "vuelta", "equipo", "cero", "decide"}
 DROP = {"plugs", "banner"}           # el sitio ya dibuja estas de otra forma
 HALF = {"good", "bad", "appmap", "leds"}   # ocupan media página
 

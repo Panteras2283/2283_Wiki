@@ -25,6 +25,7 @@ The site lays out your article for you: each `##` is a section, `###` headings b
 - **Big numbered steps:** in a `1.` list, start each step with its title in bold.
 - **Big fact:** write `### 120 Ω | Terminator` and whatever comes before `|` is shown large.
 - **Short menu name:** put `<!-- menu: Lights -->` on a line before the `##`.
+- **Tick lists:** put `<!-- vista: lista -->` before the list. The ticks are saved on each person's phone.
 - **Do and don't lists:** put `<!-- vista: si -->` or `<!-- vista: no -->` before the list, with a blank line between them.
 
 The animated drawings are in `theme/assets/figuras.js`. The [Systemcore article](systemcore/index.md) uses all of this, so it's a good example.

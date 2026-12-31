@@ -19,6 +19,7 @@ nav:
   - Primer día: primer-dia/index.md
   - CAN: can/index.md
   - Cables: cables/index.md
+  - Pits: pits/index.md
   - Baterías: baterias/index.md
   - Tornillos: tornillos/index.md
   - Ajuste: ajuste/index.md
@@ -35,7 +36,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Primer día: First day, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Tornillos: Screws, Código: Code, Contribuir: Contribute}
+          nav_translations: {Inicio: Home, Primer día: First day, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute}
 
 markdown_extensions:
   - tables

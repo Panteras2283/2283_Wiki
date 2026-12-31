@@ -25,6 +25,7 @@ El sitio acomoda tu artículo solo: cada `##` es una sección, los `###` se pone
 - **Pasos con número grande:** en una lista `1.`, empieza cada paso con el título en negritas.
 - **Dato grande:** escribe `### 120 Ω | Resistencia terminal` y lo que va antes de `|` sale en grande.
 - **Nombre corto en el menú:** pon `<!-- menu: Luces -->` una línea antes del `##`.
+- **Listas para palomear:** pon `<!-- vista: lista -->` antes de la lista. Las marcas se guardan en el celular de cada quien.
 - **Listas de sí y no:** pon `<!-- vista: si -->` o `<!-- vista: no -->` antes de la lista, con una línea en blanco en medio.
 
 Los dibujos animados están en `theme/assets/figuras.js`. El [artículo de Systemcore](systemcore/index.md) usa todo esto, así que sirve de ejemplo.
