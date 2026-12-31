@@ -93,7 +93,7 @@ def parse(path):
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")  # Windows consoles
     problems = []
-    nav = re.findall(r"^  - .+?: (\S+\.md)$", read(ROOT / "mkdocs.yml"), re.M)
+    nav = re.findall(r"^ +- .+?: (\S+\.md)$", read(ROOT / "mkdocs.yml"), re.M)
     pages = sorted(p.relative_to(DOCS).as_posix() for p in DOCS.rglob("*.md") if not p.name.endswith(".en.md"))
     order = [p for p in nav if p in pages] + [p for p in pages if p not in nav]
     names = lambda page: {lang: DOCS / (page[:-3] + end) for lang, end in LANGS.items()}
@@ -114,8 +114,11 @@ def main():
         if page not in nav:
             problems.append(f"docs/{page}: not in nav in mkdocs.yml")
         for lang, end in LANGS.items():
-            if page not in ("index.md", "contribuir.md") and f"]({page})" not in read(names("index.md")[lang]):
-                problems.append(f"docs/{page}: not on the home page, docs/index{end}")
+            # a page inside a section, like electronica/bateria/index.md, goes on the section's own page
+            section, _, rest = page.partition("/")
+            home, link = (f"{section}/index.md", rest) if rest.count("/") else ("index.md", page)
+            if page not in ("index.md", "contribuir.md") and f"]({link})" not in read(names(home)[lang]):
+                problems.append(f"docs/{page}: not linked from docs/{home[:-3]}{end}")
         if page != "index.md" and f"](docs/{page})" not in read(ROOT / "README.md"):
             problems.append(f"docs/{page}: not in README.md")
         for lang in LANGS:
@@ -140,7 +143,7 @@ def main():
                 out += ["", f"| {t['menu']} | {t['section']} | {t['link']} |", "|---|---|---|",
                         *(f"| {menu} | {title} | `#{anchor}` |" for title, menu, anchor in d["sections"])]
         out += ["", f"## {t['drawings']}", "", f"| {t['name']} | {t['used']} |", "|---|---|",
-                *(f"| `{n}` | {', '.join(p.split('/')[0] for p in ps) or '-'} |" for n, ps in used.items()), ""]
+                *(f"| `{n}` | {', '.join(p.rsplit('/', 1)[0] for p in ps) or '-'} |" for n, ps in used.items()), ""]
         target, new = ROOT / t["out"], "\n".join(out)
         if "--check" not in sys.argv[1:]:
             target.write_bytes(new.encode("utf-8"))
