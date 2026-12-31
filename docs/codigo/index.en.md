@@ -65,8 +65,13 @@ The path of the ball and the CAN ID of each motor. The drawing is not to scale.
 | Y | Shoots without waiting for the checks |
 | X | Runs the spindexer backwards |
 | A | Shakes the intake to free balls |
-| Start | Unjams the intake and spindexer |
+| Start | Runs the spindexer backwards but, unlike X, doesn’t stop the shooter or kicker |
+| Left stick | Nudges the aim up to 10° each way while shooting |
 | D-pad | Down collects, up spits out, left raises the intake |
+
+<!-- vista: peligro -->
+
+> **It can move by itself.** Going by the code, LB and RB stay on when you disable: on enabling again the turret moves, the shooter spins and it can shoot. Turn them off before you disable, or restart the code. The intake goes down when you enable and when you let go of A or Start. Hands off.
 
 ### The idea worth reusing
 
@@ -87,6 +92,8 @@ if (locked) {
     leds.RTF();
 }
 ```
+
+> **Start doesn’t shake the intake.** In the Laguna code, `RobotUnjam` creates that action but never runs it. In 2027 Preseason the code does run it, but we haven’t confirmed it on a robot.
 
 > The climber code is in the repo, but it was turned off at Laguna. Autos are chosen on the dashboard under **Auto Mode**. Pick one before every match.
 
@@ -120,6 +127,7 @@ Real positions from the code, in rotations of the left motor. The right motor us
 |---|---|
 | Sticks | Left moves, right turns |
 | Back | Resets the gyro |
+| Start | While held, drives relative to the front of the robot |
 | X, Y, B | Lines up with the left, center or right of the reef |
 | LB, RB | Climber: LB climbs, RB reverses |
 
@@ -171,8 +179,11 @@ A Crescendo robot with a feeder, a shooter and one Limelight to aim at the speak
 
 ## Preseason and testing
 
-- [2283_2027_Preseason_AdvantageKit](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit): 2027 preseason, finished in December 2026. The Hurakán mechanisms rewritten with AdvantageKit. The swerve already simulates; the classes to simulate the mechanisms exist but are not connected yet. It still uses WPILib 2026.
-- [2283_2026_Offseason](https://github.com/Panteras2283/2283_2026_Offseason): Hurakán with QuestNav, which uses a Meta Quest headset to locate the robot.
+- [2283_2027_Preseason_AdvantageKit](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit): 2027 preseason, finished in December 2026. The Hurakán mechanisms rewritten with AdvantageKit. The swerve already simulates; the classes to simulate the mechanisms exist but are not connected yet. It still uses WPILib 2026 and the template’s team number, 6328: change it before you deploy to a robot. It doesn’t have Hurakán’s autos, lights or climber.
+- [Systemcore_Playground](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/pull/2): the same robot for Systemcore, with WPILib 2027.1 beta and every mechanism simulated. It’s in a draft pull request and nobody has tested it on a robot. It has no autos yet, because PathPlanner isn’t out for that version.
+- [2283_2026_Offseason](https://github.com/Panteras2283/2283_2026_Offseason): Laguna’s code with a QuestNav class, which locates the robot with a Meta Quest headset. It isn’t connected yet.
 - [2283_Preseason_25-26](https://github.com/Panteras2283/2283_Preseason_25-26): 2025-2026 preseason. An elevator and claw with the newer CTRE swerve.
-- [2283_2026_SwerveWithPathplanner](https://github.com/Panteras2283/2283_2026_SwerveWithPathplanner): the 2026 swerve base with PathPlanner and vision, without mechanisms.
+- [2283_2026_SwerveWithPathplanner](https://github.com/Panteras2283/2283_2026_SwerveWithPathplanner): the 2026 swerve base with PathPlanner, vision and a test intake and shooter.
 - [2283_2026_Prototype_Tester](https://github.com/Panteras2283/2283_2026_Prototype_Tester): a simple program for testing motors and mechanisms.
+
+Not sure which one to open? The [maps](../mapas/index.md) compare every repository.
