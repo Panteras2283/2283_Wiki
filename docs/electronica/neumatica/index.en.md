@@ -14,7 +14,7 @@ A compressor fills a tank and the air pushes a cylinder. It is all here: safety,
 
 > **Stored air hurts even with the robot off.** Wear safety glasses. Before you touch any part, disable the robot, unplug the battery, open the vent valve and wait until both gauges read 0. Never drill, file or modify a part.
 
-![Two gauges: the tanks reach 120 psi at most and the working air 60 psi](img/limites-en.png)
+![Two gauges: the tanks reach 120 psi at most and the working air 60 psi](img/presiones-en.png)
 
 These are the maximums in the rules. 120 psi is about 827 kPa and 60 psi about 413 kPa.
 
@@ -103,7 +103,7 @@ REV’s Pneumatic Hub, or PH, turns the compressor on and moves the valves.
 
 The numbers are the steps below.
 
-![Seven steps: choose 12 or 24 V, compressor, sensor on port 0, valves, CAN, power on channel 20, and strip 9 mm](img/cablea-en.png)
+![Seven steps: choose 12 or 24 V, compressor, sensor on port 0, valves, CAN, power on channel 20, and strip 9 mm](img/conectaph-en.png)
 
 1. **Choose 12 or 24 V.** Read the label on your valves and move the switch. They must all be the same voltage.
 2. **Compressor.** Red to + and black to −, with 18 AWG wire or thicker. According to REV, Thomas 215 compressors don’t work with it.
@@ -231,7 +231,7 @@ Two circles mean that the same light switches between those two colors.
 
 The compressor and each channel have their own light: green means on. The table is from [REV](https://docs.revrobotics.com/ion-control/ph/status-led). [WPILib](https://docs.wpilib.org/en/latest/docs/hardware/hardware-basics/status-lights-ref.html) disagrees on two: orange with blue is a fault in the hub, and solid blue means no communication yet.
 
-![Three faults: the channel lights up and the valve doesn’t click, it clicks and the working gauge is at 0, and the sensor is on the wrong port](img/sintomas-en.png)
+![Three faults: the channel lights up and the valve doesn’t click, it clicks and the working gauge is at 0, and the sensor is on the wrong port](img/fallasph-en.png)
 
 ### Green light but no click
 
@@ -330,7 +330,7 @@ Do it in order, with glasses on. The ticks are saved on your phone.
 
 ## Pneumatics or a motor?
 
-![The cylinder only has two positions; the motor reaches any position](img/cual-en.png)
+![The cylinder only has two positions; the motor reaches any position](img/airemotor-en.png)
 
 - **Pneumatics:** two positions, force without gears, and it can keep pushing without burning out. Good for claws and locks.
 - **Motor:** any position, with controlled speed. Good for arms, turrets and elevators.

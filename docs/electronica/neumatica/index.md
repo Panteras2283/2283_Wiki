@@ -14,7 +14,7 @@ Un compresor llena un tanque y el aire empuja un cilindro. Aquí está todo: seg
 
 > **El aire guardado lastima aunque el robot esté apagado.** Ponte lentes de seguridad. Antes de tocar cualquier parte, deshabilita el robot, desconecta la batería, abre la válvula de purga y espera a que los dos manómetros marquen 0. Nunca perfores, limes ni modifiques una pieza.
 
-![Dos manómetros: los tanques llegan a 120 psi como máximo y el aire de trabajo a 60 psi](img/limites-es.png)
+![Dos manómetros: los tanques llegan a 120 psi como máximo y el aire de trabajo a 60 psi](img/presiones-es.png)
 
 Son los máximos del reglamento. 120 psi son unos 827 kPa y 60 psi unos 413 kPa.
 
@@ -103,7 +103,7 @@ El Pneumatic Hub de REV, o PH, prende el compresor y mueve las válvulas.
 
 Los números son los pasos de abajo.
 
-![Siete pasos: escoger 12 o 24 V, compresor, sensor en el puerto 0, válvulas, CAN, corriente en el canal 20 y pelar 9 mm](img/cablea-es.png)
+![Siete pasos: escoger 12 o 24 V, compresor, sensor en el puerto 0, válvulas, CAN, corriente en el canal 20 y pelar 9 mm](img/conectaph-es.png)
 
 1. **Escoge 12 o 24 V.** Lee la etiqueta de tus válvulas y mueve el interruptor. Todas deben ser del mismo voltaje.
 2. **Compresor.** Rojo en + y negro en −, con cable 18 AWG o más grueso. Según REV, no sirve con los compresores Thomas 215.
@@ -231,7 +231,7 @@ Dos círculos quieren decir que la misma luz cambia entre esos dos colores.
 
 El compresor y cada canal tienen su propia luz: verde es encendido. La tabla es de [REV](https://docs.revrobotics.com/ion-control/ph/status-led). [WPILib](https://docs.wpilib.org/en/latest/docs/hardware/hardware-basics/status-lights-ref.html) dice algo distinto en dos: naranja con azul es falla del aparato, y azul fijo es que todavía no hay comunicación.
 
-![Tres fallas: el canal prende y la válvula no hace clic, hace clic y el manómetro de trabajo está en 0, y el sensor en el puerto equivocado](img/sintomas-es.png)
+![Tres fallas: el canal prende y la válvula no hace clic, hace clic y el manómetro de trabajo está en 0, y el sensor en el puerto equivocado](img/fallasph-es.png)
 
 ### Luz verde y no hace clic
 
@@ -330,7 +330,7 @@ Hazla en orden, con lentes. Las marcas se guardan en tu celular.
 
 ## ¿Neumática o motor?
 
-![El cilindro solo tiene dos posiciones; el motor llega a cualquier posición](img/cual-es.png)
+![El cilindro solo tiene dos posiciones; el motor llega a cualquier posición](img/airemotor-es.png)
 
 - **Neumática:** dos posiciones, fuerza sin engranes y puede quedarse empujando sin quemarse. Bueno para garras y seguros.
 - **Motor:** cualquier posición, con velocidad controlada. Bueno para brazos, torretas y elevadores.
