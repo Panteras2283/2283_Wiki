@@ -18,7 +18,9 @@ Aquí guardamos lo que el equipo aprende, para que no se pierda cuando alguien s
 - [Electrónica](electronica/index.md): de la batería al último sensor, con piezas interactivas.
 - [Cables: ruta, sujeción y reparación](cables/index.md): cómo llevar los cables sin que se jalen ni se atoren, y cómo repararlos.
 - [Baterías: carga, prueba y cuidado](baterias/index.md): cómo tener siempre una lista, saber cuál es buena y cuándo retirarla.
+- [Onshape: diseña el robot](onshape/index.md): de cero a una pieza lista para cortar, con los complementos para FRC.
 - [Tornillos: medidas, tipos y paso de rosca](tornillos/index.md): cómo leer una medida, qué broca usar y qué largo escoger.
+- [Fabricar piezas: medidas que sí salen](fabricacion/index.md): orillas, barrenos, cejas y holguras para láser, lámina doblada, MDF, acrílico e impresión 3D.
 - [Ajusta un mecanismo](ajuste/index.md): encuentra kS, kV, kP y kD paso a paso, con código de prueba y los números de Hurakán.
 - [Configurar Systemcore](systemcore/index.md): primer arranque, cableado, CAN, conexión sin radio, luces y solución de fallas.
 - [Código de competencia](codigo/index.md): el código de cada robot desde 2024, con controles, autónomos y enlaces a cada mecanismo.

@@ -22,7 +22,7 @@
 
 ### [Panteras 2283 wiki](docs/index.en.md)
 
-`docs/index.en.md` · 28 lines, 0 tables, 0 code blocks
+`docs/index.en.md` · 30 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -345,6 +345,115 @@
 | Do and don’t | So they don’t fail | `#so-they-dont-fail` |
 | Next | Keep going | `#keep-going` |
 
+### [Onshape: design the robot](docs/onshape/index.en.md)
+
+`docs/onshape/index.en.md` · 51 lines, 0 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Where to start | Where do I start | `#where-do-i-start` |
+| Classes | From zero to your first plate in five classes | `#from-zero-to-your-first-plate-in-five-classes` |
+| More | Learn more | `#learn-more` |
+
+### [Onshape: account and screen](docs/onshape/cuenta/index.en.md)
+
+`docs/onshape/cuenta/index.en.md` · 184 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| What it is | CAD in the browser | `#cad-in-the-browser` |
+| Account | Ask for the Education account | `#ask-for-the-education-account` |
+| Mentors | If you are a mentor | `#if-you-are-a-mentor` |
+| Screen | What each part is | `#what-each-part-is` |
+| Move | Move the view | `#move-the-view` |
+| Shortcuts | The keys you will use most | `#the-keys-you-will-use-most` |
+| Phone | What you can do on a phone | `#what-you-can-do-on-a-phone` |
+| It is slow | If Onshape is slow | `#if-onshape-is-slow` |
+| Next | Keep going | `#keep-going` |
+
+### [Your first part: a motor plate](docs/onshape/pieza/index.en.md)
+
+`docs/onshape/pieza/index.en.md` · 171 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The plan | What you will make | `#what-you-will-make` |
+| Sketch | Draw the outline | `#draw-the-outline` |
+| Colors | The colors talk to you | `#the-colors-talk-to-you` |
+| Thickness | Give it thickness and holes | `#give-it-thickness-and-holes` |
+| Weight | Name, material and weight | `#name-material-and-weight` |
+| Change it | Change it with one number | `#change-it-with-one-number` |
+| Errors | If something goes wrong | `#if-something-goes-wrong` |
+| Practice | Your turn | `#your-turn` |
+| Next | Keep going | `#keep-going` |
+
+### [Your first assembly](docs/onshape/ensamble/index.en.md)
+
+`docs/onshape/ensamble/index.en.md` · 160 lines, 0 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The idea | Parts are joined with mates | `#parts-are-joined-with-mates` |
+| Steps | Plate, tube and motor | `#plate-tube-and-motor` |
+| Mates | Which mate to choose | `#which-mate-to-choose` |
+| Limits | Give moving parts an end stop | `#give-moving-parts-an-end-stop` |
+| The point | The three axes that show up | `#the-three-axes-that-show-up` |
+| Groups | Join what does not move | `#join-what-does-not-move` |
+| Clashes | Check that nothing clashes | `#check-that-nothing-clashes` |
+| It broke | If something breaks | `#if-something-breaks` |
+| Next | Keep going | `#keep-going` |
+
+### [Design the robot as a team](docs/onshape/equipo/index.en.md)
+
+`docs/onshape/equipo/index.en.md` · 244 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Documents | One document per mechanism | `#one-document-per-mechanism` |
+| Layout | First, the drawing in charge | `#first-the-drawing-in-charge` |
+| Origin | Everyone starts at the same point | `#everyone-starts-at-the-same-point` |
+| Order | The order of work | `#the-order-of-work` |
+| Versions | I changed the part and the robot looks the same | `#i-changed-the-part-and-the-robot-looks-the-same` |
+| Numbers | The team's measurements in one place | `#the-teams-measurements-in-one-place` |
+| Names | Names people understand | `#names-people-understand` |
+| Fast | Keep it from getting slow | `#keep-it-from-getting-slow` |
+| Review | Before you send it to be cut | `#before-you-send-it-to-be-cut` |
+| Robots | Robots to borrow ideas from | `#robots-to-borrow-ideas-from` |
+| Next | Keep going | `#keep-going` |
+
+### [Onshape add-ons for FRC](docs/onshape/complementos/index.en.md)
+
+`docs/onshape/complementos/index.en.md` · 214 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| What they are | There are two kinds | `#there-are-two-kinds` |
+| Install | Install one: FRCDesignApp | `#install-one-frcdesignapp` |
+| Pick | What do you want to make? | `#what-do-you-want-to-make` |
+| Insert a part | Insert a real motor | `#insert-a-real-motor` |
+| Another button | Add a FeatureScript with its link | `#add-a-featurescript-with-its-link` |
+| List | The ones we checked | `#the-ones-we-checked` |
+| Safe | Is it safe? | `#is-it-safe` |
+| Not yet | Not these, or not yet | `#not-these-or-not-yet` |
+| Router | Only if you have a CNC router | `#only-if-you-have-a-cnc-router` |
+| Next | Keep going | `#keep-going` |
+
+### [From Onshape to the shop](docs/onshape/taller/index.en.md)
+
+`docs/onshape/taller/index.en.md` · 160 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which file | Which file each machine asks for | `#which-file-each-machine-asks-for` |
+| Laser | DXF for the laser | `#dxf-for-the-laser` |
+| Bent | Bent sheet metal | `#bent-sheet-metal` |
+| 3D | 3D printing | `#3d-printing` |
+| Drawing | A drawing people understand | `#a-drawing-people-understand` |
+| Shopping | Parts list | `#parts-list` |
+| Programming | The robot in AdvantageScope | `#the-robot-in-advantagescope` |
+| Before | Before you send it | `#before-you-send-it` |
+| Next | Keep going | `#keep-going` |
+
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
 
 `docs/tornillos/index.en.md` · 213 lines, 3 tables, 0 code blocks
@@ -360,6 +469,130 @@
 | Length | Pick the length | `#pick-the-length` |
 | Keep them tight | So they don’t come loose | `#so-they-dont-come-loose` |
 | Problems | When something goes wrong | `#when-something-goes-wrong` |
+| Next | Keep going | `#keep-going` |
+
+### [Making parts: sizes that work](docs/fabricacion/index.en.md)
+
+`docs/fabricacion/index.en.md` · 143 lines, 5 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Sizes | Find your size | `#find-your-size` |
+| Guides | Open the guide for your process | `#open-the-guide-for-your-process` |
+| Tolerance | What a tolerance is | `#what-a-tolerance-is` |
+| Sources | Where each number comes from | `#where-each-number-comes-from` |
+| Test your machine | Test your machine first | `#test-your-machine-first` |
+| What is missing | What is missing | `#what-is-missing` |
+
+### [Holes: edges, screws, rivets and bearings](docs/fabricacion/barrenos/index.en.md)
+
+`docs/fabricacion/barrenos/index.en.md` · 306 lines, 13 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Edge | Leave 10 mm from the center to the edge | `#leave-10-mm-from-the-center-to-the-edge` |
+| Two measures | There are two measures: use the bigger one | `#there-are-two-measures-use-the-bigger-one` |
+| Spacing | How far apart they go | `#how-far-apart-they-go` |
+| One hole | One hole for the #10 and the rivet | `#one-hole-for-the-10-and-the-rivet` |
+| Rivets | Rivets: hole and grip | `#rivets-hole-and-grip` |
+| Bearings | Bearings: cut small, ream and test | `#bearings-cut-small-ream-and-test` |
+| Test strip | Make a test strip | `#make-a-test-strip` |
+| Threads | Threads in plate | `#threads-in-plate` |
+| H7, g6, p6 | What H7, g6 and p6 mean | `#what-h7-g6-and-p6-mean` |
+| Gears | Gears and belts: center distance | `#gears-and-belts-center-distance` |
+| Sources | How sure each number is | `#how-sure-each-number-is` |
+
+### [Laser cutting metal: what you can ask for](docs/fabricacion/laser/index.en.md)
+
+`docs/fabricacion/laser/index.en.md` · 281 lines, 9 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Measures | The measures that can be cut | `#the-measures-that-can-be-cut` |
+| What fails | What happens if you fall short | `#what-happens-if-you-fall-short` |
+| How exact | How exact it comes out | `#how-exact-it-comes-out` |
+| Kerf | Draw the finished size | `#draw-the-finished-size` |
+| Real thickness | The sheet isn’t the thickness it says | `#the-sheet-isnt-the-thickness-it-says` |
+| Bearings and threads | What the laser doesn’t finish | `#what-the-laser-doesnt-finish` |
+| Aluminum | Which aluminum to order | `#which-aluminum-to-order` |
+| Your DXF | Before you send the DXF | `#before-you-send-the-dxf` |
+| Ask | Ask your shop | `#ask-your-shop` |
+| When it arrives | When the part arrives | `#when-the-part-arrives` |
+| Next | Keep going | `#keep-going` |
+
+### [Bent sheet metal: no cracks, no short flanges](docs/fabricacion/lamina/index.en.md)
+
+`docs/fabricacion/lamina/index.en.md` · 266 lines, 10 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Minimum flange | 10 mm: our minimum flange | `#10-mm-our-minimum-flange` |
+| Which aluminum | Bend 5052, never 6061 | `#bend-5052-never-6061` |
+| Radius | The radius is measured on the inside | `#the-radius-is-measured-on-the-inside` |
+| Holes | Holes: 4 × t to the bend line | `#holes-4-t-to-the-bend-line` |
+| Relief | Relief where the bend ends | `#relief-where-the-bend-ends` |
+| U channel | U channel, hem and Z | `#u-channel-hem-and-z` |
+| Accuracy | How exact a bend comes out | `#how-exact-a-bend-comes-out` |
+| Grain | Grain and springback | `#grain-and-springback` |
+| Flat length | How long the flat sheet is | `#how-long-the-flat-sheet-is` |
+| 5052 table | Everything for 5052, by thickness | `#everything-for-5052-by-thickness` |
+| Keep going | Sources and keep going | `#sources-and-keep-going` |
+
+### [MDF and acrylic on a laser: slots that fit](docs/fabricacion/mdf-acrilico/index.en.md)
+
+`docs/fabricacion/mdf-acrilico/index.en.md` · 310 lines, 8 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Never laser | What never goes in the laser | `#what-never-goes-in-the-laser` |
+| Measure the sheet | "3 mm" doesn't measure 3 mm | `#3-mm-doesnt-measure-3-mm` |
+| Kerf | Kerf: the width the laser burns | `#kerf-the-width-the-laser-burns` |
+| Calculator | Slot and tab that fit | `#slot-and-tab-that-fit` |
+| Distances | How much to leave between cuts | `#how-much-to-leave-between-cuts` |
+| Acrylic | Acrylic only: keep it from cracking | `#acrylic-only-keep-it-from-cracking` |
+| Trapped nut | Join two sheets with a screw and a nut | `#join-two-sheets-with-a-screw-and-a-nut` |
+| Cutting | When you cut: power and order | `#when-you-cut-power-and-order` |
+| MDF | MDF only: for quick tests | `#mdf-only-for-quick-tests` |
+| Which one | Which material for what | `#which-material-for-what` |
+| Next | Keep going | `#keep-going` |
+
+### [3D printing: gaps, holes and strength](docs/fabricacion/impresion-3d/index.en.md)
+
+`docs/fabricacion/impresion-3d/index.en.md` · 309 lines, 9 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Gap | How much space to leave between two parts | `#how-much-space-to-leave-between-two-parts` |
+| Holes | Holes come out smaller | `#holes-come-out-smaller` |
+| Inserts and nuts | Metal threads: inserts and nuts | `#metal-threads-inserts-and-nuts` |
+| Which way to lay it | Lay it so the layers don't peel apart | `#lay-it-so-the-layers-dont-peel-apart` |
+| Walls | Walls first, infill after | `#walls-first-infill-after` |
+| No supports | Draw it so it prints without supports | `#draw-it-so-it-prints-without-supports` |
+| Bearings and hex | Bearings and hex shaft: print a test | `#bearings-and-hex-shaft-print-a-test` |
+| Heat | A car in the sun bends PLA | `#a-car-in-the-sun-bends-pla` |
+| Which plastic | Which plastic for which part | `#which-plastic-for-which-part` |
+| Safety | Before you press print | `#before-you-press-print` |
+| Next | Sources and keep going | `#sources-and-keep-going` |
+
+### [Safety when making parts](docs/fabricacion/seguridad/index.en.md)
+
+`docs/fabricacion/seguridad/index.en.md` · 407 lines, 10 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Never in the laser | Never in the laser | `#never-in-the-laser` |
+| Which plastic is it? | Don’t know which plastic it is? | `#dont-know-which-plastic-it-is` |
+| What can go in | What can go in, with conditions | `#what-can-go-in-with-conditions` |
+| While it cuts | While the laser cuts | `#while-the-laser-cuts` |
+| If it catches fire | If the laser catches fire | `#if-the-laser-catches-fire` |
+| Eyes | The laser and your eyes | `#the-laser-and-your-eyes` |
+| Metal and drill | Metal and the drill | `#metal-and-the-drill` |
+| Bending machine | Sheet bending machine | `#sheet-bending-machine` |
+| MDF dust | MDF and wood dust | `#mdf-and-wood-dust` |
+| 3D printer | 3D printer | `#3d-printer` |
+| On the robot | On the robot | `#on-the-robot` |
+| Before you start | Before you start | `#before-you-start` |
+| Still to confirm | Sources and what is still to confirm | `#sources-and-what-is-still-to-confirm` |
 | Next | Keep going | `#keep-going` |
 
 ### [Tune a mechanism](docs/ajuste/index.en.md)
@@ -455,6 +688,8 @@
 | `medida` | - |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
+| `placa` | - |
+| `placacorte` | - |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `resistencia` | electronica/resistencia |

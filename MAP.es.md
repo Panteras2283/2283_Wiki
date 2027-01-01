@@ -22,7 +22,7 @@
 
 ### [Wiki de Panteras 2283](docs/index.md)
 
-`docs/index.md` · 28 líneas, 0 tablas, 0 bloques de código
+`docs/index.md` · 30 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -345,6 +345,115 @@
 | Sí y no | Para que no fallen | `#para-que-no-fallen` |
 | Sigue | Para seguir | `#para-seguir` |
 
+### [Onshape: diseña el robot](docs/onshape/index.md)
+
+`docs/onshape/index.md` · 51 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Por dónde | Por dónde empiezo | `#por-donde-empiezo` |
+| Clases | De cero a tu primera placa en cinco clases | `#de-cero-a-tu-primera-placa-en-cinco-clases` |
+| Más | Para aprender más | `#para-aprender-mas` |
+
+### [Onshape: cuenta y pantalla](docs/onshape/cuenta/index.md)
+
+`docs/onshape/cuenta/index.md` · 184 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué es | CAD en el navegador | `#cad-en-el-navegador` |
+| Cuenta | Pide la cuenta de Education | `#pide-la-cuenta-de-education` |
+| Mentores | Si eres mentor | `#si-eres-mentor` |
+| Pantalla | Qué es cada parte | `#que-es-cada-parte` |
+| Mover | Mueve la vista | `#mueve-la-vista` |
+| Atajos | Las teclas que más se usan | `#las-teclas-que-mas-se-usan` |
+| Celular | Qué puedes hacer en el celular | `#que-puedes-hacer-en-el-celular` |
+| Va lento | Si Onshape va lento | `#si-onshape-va-lento` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Tu primera pieza: una placa de motor](docs/onshape/pieza/index.md)
+
+`docs/onshape/pieza/index.md` · 171 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| El plano | Lo que vas a hacer | `#lo-que-vas-a-hacer` |
+| Boceto | Dibuja la silueta | `#dibuja-la-silueta` |
+| Colores | Los colores te hablan | `#los-colores-te-hablan` |
+| Grosor | Dale grosor y agujeros | `#dale-grosor-y-agujeros` |
+| Peso | Nombre, material y peso | `#nombre-material-y-peso` |
+| Cámbiala | Cámbiala con un número | `#cambiala-con-un-numero` |
+| Errores | Si algo no sale | `#si-algo-no-sale` |
+| Practica | Ahora tú | `#ahora-tu` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Tu primer ensamble](docs/onshape/ensamble/index.md)
+
+`docs/onshape/ensamble/index.md` · 160 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La idea | Las piezas se juntan con mates | `#las-piezas-se-juntan-con-mates` |
+| Pasos | Placa, tubo y motor | `#placa-tubo-y-motor` |
+| Mates | Qué mate escoger | `#que-mate-escoger` |
+| Topes | Ponle topes a lo que se mueve | `#ponle-topes-a-lo-que-se-mueve` |
+| El punto | Los tres ejes que aparecen | `#los-tres-ejes-que-aparecen` |
+| Grupos | Junta lo que no se mueve | `#junta-lo-que-no-se-mueve` |
+| Choques | Revisa que nada choque | `#revisa-que-nada-choque` |
+| Se rompió | Si algo se rompe | `#si-algo-se-rompe` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Diseña el robot en equipo](docs/onshape/equipo/index.md)
+
+`docs/onshape/equipo/index.md` · 244 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Documentos | Un documento por mecanismo | `#un-documento-por-mecanismo` |
+| Layout | Primero el dibujo que manda | `#primero-el-dibujo-que-manda` |
+| Origen | Todos empiezan en el mismo punto | `#todos-empiezan-en-el-mismo-punto` |
+| Orden | El orden de trabajo | `#el-orden-de-trabajo` |
+| Versiones | Cambié la pieza y el robot sigue igual | `#cambie-la-pieza-y-el-robot-sigue-igual` |
+| Medidas | Las medidas del equipo en un solo lugar | `#las-medidas-del-equipo-en-un-solo-lugar` |
+| Nombres | Nombres que se entienden | `#nombres-que-se-entienden` |
+| Rápido | Que no se ponga lento | `#que-no-se-ponga-lento` |
+| Revisión | Antes de mandar a cortar | `#antes-de-mandar-a-cortar` |
+| Robots | Robots para copiar ideas | `#robots-para-copiar-ideas` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Complementos de Onshape para FRC](docs/onshape/complementos/index.md)
+
+`docs/onshape/complementos/index.md` · 214 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué son | Hay de dos tipos | `#hay-de-dos-tipos` |
+| Instala | Instala uno: FRCDesignApp | `#instala-uno-frcdesignapp` |
+| Escoge | ¿Qué quieres hacer? | `#que-quieres-hacer` |
+| Mete una pieza | Mete un motor de verdad | `#mete-un-motor-de-verdad` |
+| Otro botón | Agrega un FeatureScript con su enlace | `#agrega-un-featurescript-con-su-enlace` |
+| Lista | Los que revisamos | `#los-que-revisamos` |
+| Seguro | ¿Es seguro? | `#es-seguro` |
+| Todavía no | Estos no, o todavía no | `#estos-no-o-todavia-no` |
+| Router | Solo si tienes router CNC | `#solo-si-tienes-router-cnc` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [De Onshape al taller](docs/onshape/taller/index.md)
+
+`docs/onshape/taller/index.md` · 160 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué archivo | Qué archivo pide cada máquina | `#que-archivo-pide-cada-maquina` |
+| Láser | DXF para láser | `#dxf-para-laser` |
+| Doblada | Lámina doblada | `#lamina-doblada` |
+| 3D | Impresión 3D | `#impresion-3d` |
+| Plano | Un plano que se entienda | `#un-plano-que-se-entienda` |
+| Compras | Lista de materiales | `#lista-de-materiales` |
+| Programación | El robot en AdvantageScope | `#el-robot-en-advantagescope` |
+| Antes | Antes de mandarlo | `#antes-de-mandarlo` |
+| Sigue | Para seguir | `#para-seguir` |
+
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
 
 `docs/tornillos/index.md` · 213 líneas, 3 tablas, 0 bloques de código
@@ -360,6 +469,130 @@
 | Largo | Escoge el largo | `#escoge-el-largo` |
 | Que no se suelten | Para que no se suelten | `#para-que-no-se-suelten` |
 | Problemas | Cuando algo sale mal | `#cuando-algo-sale-mal` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Fabricar piezas: medidas que sí salen](docs/fabricacion/index.md)
+
+`docs/fabricacion/index.md` · 143 líneas, 5 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Medidas | Busca tu medida | `#busca-tu-medida` |
+| Guías | Abre la guía de tu proceso | `#abre-la-guia-de-tu-proceso` |
+| Tolerancia | Qué es una tolerancia | `#que-es-una-tolerancia` |
+| Fuentes | De dónde sale cada número | `#de-donde-sale-cada-numero` |
+| Prueba tu máquina | Prueba tu máquina primero | `#prueba-tu-maquina-primero` |
+| Qué falta | Qué falta | `#que-falta` |
+
+### [Barrenos: orilla, tornillos, remaches y baleros](docs/fabricacion/barrenos/index.md)
+
+`docs/fabricacion/barrenos/index.md` · 306 líneas, 13 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Orilla | Deja 10 mm del centro a la orilla | `#deja-10-mm-del-centro-a-la-orilla` |
+| Dos medidas | Son dos medidas: usa la más grande | `#son-dos-medidas-usa-la-mas-grande` |
+| Separación | Qué tan separados van | `#que-tan-separados-van` |
+| Un solo barreno | Un barreno para el #10 y el remache | `#un-barreno-para-el-10-y-el-remache` |
+| Remaches | Remaches: barreno y agarre | `#remaches-barreno-y-agarre` |
+| Baleros | Baleros: corta chico, rima y prueba | `#baleros-corta-chico-rima-y-prueba` |
+| Tira de prueba | Haz una tira de prueba | `#haz-una-tira-de-prueba` |
+| Roscas | Roscas en placa | `#roscas-en-placa` |
+| H7, g6, p6 | Qué quieren decir H7, g6 y p6 | `#que-quieren-decir-h7-g6-y-p6` |
+| Engranes | Engranes y bandas: distancia entre centros | `#engranes-y-bandas-distancia-entre-centros` |
+| Fuentes | Qué tan seguro es cada dato | `#que-tan-seguro-es-cada-dato` |
+
+### [Corte láser de metal: qué puedes pedir](docs/fabricacion/laser/index.md)
+
+`docs/fabricacion/laser/index.md` · 281 líneas, 9 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Medidas | Las medidas que sí se pueden cortar | `#las-medidas-que-si-se-pueden-cortar` |
+| Qué falla | Qué pasa si te quedas corto | `#que-pasa-si-te-quedas-corto` |
+| Qué tan exacto | Qué tan exacta llega | `#que-tan-exacta-llega` |
+| Kerf | Dibuja la medida final | `#dibuja-la-medida-final` |
+| Grueso real | La lámina no mide lo que dice | `#la-lamina-no-mide-lo-que-dice` |
+| Baleros y roscas | Lo que el láser no termina | `#lo-que-el-laser-no-termina` |
+| Aluminio | Qué aluminio pedir | `#que-aluminio-pedir` |
+| Tu DXF | Antes de mandar el DXF | `#antes-de-mandar-el-dxf` |
+| Pregunta | Pregúntale a tu taller | `#preguntale-a-tu-taller` |
+| Cuando llega | Cuando llega la pieza | `#cuando-llega-la-pieza` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Lámina doblada: que no se rompa ni quede corta](docs/fabricacion/lamina/index.md)
+
+`docs/fabricacion/lamina/index.md` · 266 líneas, 10 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Ceja mínima | 10 mm: nuestra ceja (flange) mínima | `#10-mm-nuestra-ceja-flange-minima` |
+| Qué aluminio | Dobla 5052, nunca 6061 | `#dobla-5052-nunca-6061` |
+| Radio | El radio se mide por dentro | `#el-radio-se-mide-por-dentro` |
+| Barrenos | Barrenos: 4 × t hasta la línea de doblez | `#barrenos-4-t-hasta-la-linea-de-doblez` |
+| Alivio | Alivio donde termina el doblez | `#alivio-donde-termina-el-doblez` |
+| Canal U | Canal U, dobladillo y Z | `#canal-u-dobladillo-y-z` |
+| Exactitud | Qué tan exacto sale un doblez | `#que-tan-exacto-sale-un-doblez` |
+| Fibra | La fibra y el regreso | `#la-fibra-y-el-regreso` |
+| Largo plano | Cuánto mide la lámina plana | `#cuanto-mide-la-lamina-plana` |
+| Tabla 5052 | Todo para 5052, por grueso | `#todo-para-5052-por-grueso` |
+| Sigue | Fuentes y para seguir | `#fuentes-y-para-seguir` |
+
+### [MDF y acrílico en láser: ranuras que sí entran](docs/fabricacion/mdf-acrilico/index.md)
+
+`docs/fabricacion/mdf-acrilico/index.md` · 310 líneas, 8 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Nunca al láser | Lo que nunca entra al láser | `#lo-que-nunca-entra-al-laser` |
+| Mide la lámina | "3 mm" no mide 3 mm | `#3-mm-no-mide-3-mm` |
+| Kerf | Kerf: el ancho que quema el láser | `#kerf-el-ancho-que-quema-el-laser` |
+| Calculadora | Ranura y pestaña que entran | `#ranura-y-pestana-que-entran` |
+| Distancias | Cuánto dejar entre cortes | `#cuanto-dejar-entre-cortes` |
+| Acrílico | Solo acrílico: que no se agriete | `#solo-acrilico-que-no-se-agriete` |
+| Tuerca atrapada | Une dos láminas con tornillo y tuerca | `#une-dos-laminas-con-tornillo-y-tuerca` |
+| Cortar | Al cortar: potencia y orden | `#al-cortar-potencia-y-orden` |
+| MDF | Solo MDF: para probar rápido | `#solo-mdf-para-probar-rapido` |
+| Cuál uso | Qué material para qué | `#que-material-para-que` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Impresión 3D: holguras, barrenos y fuerza](docs/fabricacion/impresion-3d/index.md)
+
+`docs/fabricacion/impresion-3d/index.md` · 309 líneas, 9 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Holgura | Cuánto espacio dejar entre dos piezas | `#cuanto-espacio-dejar-entre-dos-piezas` |
+| Barrenos | Los barrenos salen más chicos | `#los-barrenos-salen-mas-chicos` |
+| Insertos y tuercas | Roscas de metal: insertos y tuercas | `#roscas-de-metal-insertos-y-tuercas` |
+| Cómo acostarla | Acuéstala para que las capas no se despeguen | `#acuestala-para-que-las-capas-no-se-despeguen` |
+| Paredes | Primero paredes, después relleno | `#primero-paredes-despues-relleno` |
+| Sin soportes | Dibújala para que salga sin soportes | `#dibujala-para-que-salga-sin-soportes` |
+| Baleros y hexagonal | Baleros y flecha hexagonal: imprime una prueba | `#baleros-y-flecha-hexagonal-imprime-una-prueba` |
+| Calor | Un coche al sol dobla el PLA | `#un-coche-al-sol-dobla-el-pla` |
+| Qué plástico | Qué plástico para qué pieza | `#que-plastico-para-que-pieza` |
+| Seguridad | Antes de darle imprimir | `#antes-de-darle-imprimir` |
+| Sigue | Fuentes y para seguir | `#fuentes-y-para-seguir` |
+
+### [Seguridad al fabricar](docs/fabricacion/seguridad/index.md)
+
+`docs/fabricacion/seguridad/index.md` · 407 líneas, 10 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Nunca en el láser | Nunca en el láser | `#nunca-en-el-laser` |
+| ¿Qué plástico es? | ¿No sabes qué plástico es? | `#no-sabes-que-plastico-es` |
+| Qué sí entra | Qué sí entra, con condiciones | `#que-si-entra-con-condiciones` |
+| Mientras corta | Mientras el láser corta | `#mientras-el-laser-corta` |
+| Si se prende | Si se prende el láser | `#si-se-prende-el-laser` |
+| Ojos | El láser y tus ojos | `#el-laser-y-tus-ojos` |
+| Metal y taladro | Metal y taladro | `#metal-y-taladro` |
+| Dobladora | Dobladora de lámina | `#dobladora-de-lamina` |
+| Polvo de MDF | Polvo de MDF y de madera | `#polvo-de-mdf-y-de-madera` |
+| Impresora 3D | Impresora 3D | `#impresora-3d` |
+| En el robot | En el robot | `#en-el-robot` |
+| Antes de empezar | Antes de empezar | `#antes-de-empezar` |
+| Falta confirmar | Fuentes y lo que falta confirmar | `#fuentes-y-lo-que-falta-confirmar` |
 | Sigue | Para seguir | `#para-seguir` |
 
 ### [Ajusta un mecanismo](docs/ajuste/index.md)
@@ -455,6 +688,8 @@
 | `medida` | - |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
+| `placa` | - |
+| `placacorte` | - |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `resistencia` | electronica/resistencia |

@@ -56,6 +56,14 @@ linea:(x,y,s=1,a=0,b=0)=>G(x,y,s,R(0,0,110,26,'#e4eaeecc','#6b6f73',5,2.5)+R(24,
 wago:(x,y,n=3,s=1,ab=0)=>G(x,y,s,R(0,0,n*24+6,58,'#e4eaeecc','#6b6f73',5,2.5)+R(6,14,n*24-6,8,'#9aa0a5','#6b6f73',1,1)+Array.from({length:n},(_,i)=>R(6+24*i,ab?-26:18,18,ab?30:32,NAR,'#8a3a0c',3,1.5)).join('')),
 luz:(x,y,c,k='',r=9)=>O(x,y,r+3,'#222','#999',1.5)+`<g class="${k}">${O(x,y,r,c)}<circle cx="${x}" cy="${y}" r="${r+9}" fill="${c}" opacity=".28"/></g>`,
 G,O,t,NEG,GRIS,NAR,ROJO,CU,AM,VE,AZ};
+// Taller de fabricación: material visto de canto o de frente, barreno, medida con flechas y texto con fondo. Colores por material en P.MAT.
+Object.assign(P,{MAT:{alu:['#c3c7cb','#6b6f73'],ace:['#98a0a8','#3f454b'],mdf:['#cfa26b','#7a5326'],acr:['#a9d8f0cc','#3d7ea6'],pla:['#f0a35e','#8a4a12'],pc:['#d5dde399','#7d8a94']},
+mat:(m,x,y,w,h,r=2)=>R(x,y,w,h,P.MAT[m][0],P.MAT[m][1],r,2.5),
+bar:(x,y,r,k=2.5)=>O(x,y,r,'var(--bg)',C,k),
+// cota de (a,b) a (c,d): línea con punta en los dos lados. El texto va en (tx,ty), que tú escoges para que no tape nada
+cota:(a,b,c,d,s='',tx=0,ty=0,z=26,col='var(--red)',an='middle')=>{const g=Math.atan2(d-b,c-a)*180/Math.PI,q=Math.hypot(c-a,d-b),u=Math.min(11,q/2.4),p=(x,y,r)=>`<path d="M0 0L${-u} ${-u*.55}V${u*.55}z" fill="${col}" transform="translate(${x} ${y})rotate(${r})"/>`;return L(`M${a} ${b}L${c} ${d}`,col,3.5,BUTT)+p(c,d,g)+p(a,b,g+180)+(s?T(tx,ty,s,z,col,an,700):'')},
+// línea guía punteada, para llevar una medida afuera de la pieza
+guia:(d,c=C)=>L(d,c,2,'stroke-dasharray="3 6"')});
 WIKI.P=P;
 // Un dibujo por paso. En GitHub salen juntos en una imagen; en el sitio cada uno va a su paso: la lista que sigue a la imagen, o los ### si no hay lista.
 // pasos(nombre, [función,...], marca): cada función dibuja en 300 x 190. marca: 'n' número, 'si' palomita, 'no' tache, '' nada.

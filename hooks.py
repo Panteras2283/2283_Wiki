@@ -14,6 +14,8 @@ En el sitio, estos comentarios cambian cómo se ve lo que sigue:
   <!-- vista: destaca --> antes de un ##, resalta la sección completa
   <!-- vista: tornillo --> botones para escoger un tornillo; su ficha lee las tablas de la página
   <!-- vista: circuito --> lo mismo que robot, con las piezas de la neumática
+  <!-- vista: ranura --> calculadora de ranura y pestaña; lee sus números de la tabla siguiente
+  <!-- vista: fabrica --> escoge proceso y lámina; su dibujo lee las cuatro tablas de la página
   <!-- vista: detalle --> guarda la tabla siguiente, que repite un dibujo, y la abre al tocar
   <!-- vista: comandos --> antes de un ##, acomoda los bloques de código en dos columnas
 Un bloque de código con su nombre en negritas arriba (ver PESTANAS) se junta con el
@@ -31,7 +33,7 @@ FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino",
         "voltaje", "ciclo", "levanta", "borne",
         "vuelta", "equipo", "cero", "decide",
         "caida", "mapa", "metro", "canal", "ponchado", "soldadura", "medirvolts", "resistencia",
-        "agua", "kraken", "barrera"}
+        "agua", "kraken", "barrera", "placa", "placacorte"}
 # dibujo -> archivo donde está; se carga solo en las páginas que lo usan, junto con piezas.js
 _TEMAS = {
     "robot.js": "robot2026 robot2027",
@@ -49,6 +51,20 @@ _TEMAS = {
     "basico.js": "palabras lavuelta partes cortado doscables corto elbreaker quema cuidasi cuidano",
     "conectores.js": "cualva herramienta powerpole unepp sccables sueldaono soldar calorquema prueba aguanta confsi confno",
     "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
+    "onshape.js": "rutaonshape rutaclases",
+    "onshapecuenta.js": "cuentaque cuentaplanes cuentapide cuentamentor cuentapantalla cuentapestanas cuentamover cuentateclas cuentacelsi cuentacelno cuentalento cuentaidioma",
+    "onshapepieza.js": "piezaidea piezaplano piezakraken piezaboceto piezacolores piezagrosor piezapeso piezavar piezatabla piezaestudio piezaerrores piezapractica",
+    "onshapeensamble.js": "ensambleidea ensamblepasos ensamblemates ensambletopes ensamblepunto ensamblevoltea ensamblesi ensambleno ensamblechoque ensambleroto",
+    "onshapeequipo.js": "equipodocs equipoporque equipolayout equiposiempre equipoaveces equiponunca equipoorigen equipocero equipoorden equipoversion equipoactualiza equipocuando equipoatras equipomedidas equipousala equiponombre equiponombresi equiponombreno equiporapido equipolimites equiporevisa equiporobots",
+    "onshapecomplementos.js": "completipos compleinstala completrae complequiero compleinserta compleagrega compleparte compleactualiza compleestado complesi compleno completodavia complecam",
+    "onshapetaller.js": "tallerarchivos tallerlaser tallerdxf tallerlamina tallerflange tallerimprime tallerplano tallerpapel tallercompras tallermodelo tallerantes",
+    "fabrica.js": "fbguias fbmedidas fbtol fbfuentes fbprueba",
+    "barrenos.js": "hoorilla hotamanos homedidas hoplaca hosepara hopatron houno horemache hoagarre hobalero holaser horima hopresion hotira horosca hodelgada homicras hogeneral hocentros",
+    "laser.js": "laplaca lagrueso lafallas latornillo laerror lakerf laquien lahoja laranura laconica labalero laroscar laalea ladxf lapregunta lallega",
+    "lamina.js": "doceja dodado dobarras domat doradio doradmat dolinea dohuevo doranura doalivio dorasga docanal dochoca dopliega doexacto doagrupa dofibra doregresa doplana doonshape",
+    "mdf.js": "mdnunca mdgemelos mdtres mdgrueso mdkerf mdcompensa mdtiras mdranura mdajuste mddist mdreglas mdesquina mdtornillo mdlimpia mdtrampa mdarma mdpotencia mdorden mdsolo mdbisagra mdmaterial",
+    "impresion.js": "imtotal imholgura imchico imsuma imunavez imtornillos iminserto imcaja imtuerca imjala imescuadra imparedes imgrueso imforma impie imtiras imprueba imsujeta imcalor implastico imcuida",
+    "seguridad.js": "sggas sgfuego sgotros sgplastico sgentra sgcorte sgapaga sgojos sgguantes sgmetal sgdobla sgpolvo sgimprime sgrobot",
     "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
 }
 PIEZAS = {n: f for f, ns in _TEMAS.items() for n in ns.split()}
@@ -192,6 +208,7 @@ def on_page_content(html, page, config, files):
         out.append(box)
     figs = {e["data-fig"] for e in out.select("svg[data-fig]")}
     dib = {PIEZAS[n] for n in figs if n in PIEZAS}
+    if any(f.startswith("onshape") for f in dib): dib.add("onshape.js")     # sus piezas comunes; por orden va antes que las demás
     page.meta["dibujos"] = (["formas.js"] if figs & FORMAS else []) + (["piezas.js", *sorted(dib)] if dib else [])
     page.meta["secciones"] = [(s["id"], s["menu"]) for s in sections[1:]]
     return str(out)

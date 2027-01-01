@@ -28,7 +28,21 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | Medir voltaje | [Leer](docs/electronica/voltaje/index.md) | [Read](docs/electronica/voltaje/index.en.md) |
 | Medir resistencia | [Leer](docs/electronica/resistencia/index.md) | [Read](docs/electronica/resistencia/index.en.md) |
 | Brownout | [Leer](docs/electronica/brownout/index.md) | [Read](docs/electronica/brownout/index.en.md) |
+| Onshape | [Leer](docs/onshape/index.md) | [Read](docs/onshape/index.en.md) |
+| Onshape: cuenta y pantalla | [Leer](docs/onshape/cuenta/index.md) | [Read](docs/onshape/cuenta/index.en.md) |
+| Onshape: primera pieza | [Leer](docs/onshape/pieza/index.md) | [Read](docs/onshape/pieza/index.en.md) |
+| Onshape: ensamble | [Leer](docs/onshape/ensamble/index.md) | [Read](docs/onshape/ensamble/index.en.md) |
+| Onshape: en equipo | [Leer](docs/onshape/equipo/index.md) | [Read](docs/onshape/equipo/index.en.md) |
+| Onshape: complementos | [Leer](docs/onshape/complementos/index.md) | [Read](docs/onshape/complementos/index.en.md) |
+| Onshape: al taller | [Leer](docs/onshape/taller/index.md) | [Read](docs/onshape/taller/index.en.md) |
 | Tornillos | [Leer](docs/tornillos/index.md) | [Read](docs/tornillos/index.en.md) |
+| Fabricar piezas | [Leer](docs/fabricacion/index.md) | [Read](docs/fabricacion/index.en.md) |
+| Barrenos | [Leer](docs/fabricacion/barrenos/index.md) | [Read](docs/fabricacion/barrenos/index.en.md) |
+| Láser metal | [Leer](docs/fabricacion/laser/index.md) | [Read](docs/fabricacion/laser/index.en.md) |
+| Lámina doblada | [Leer](docs/fabricacion/lamina/index.md) | [Read](docs/fabricacion/lamina/index.en.md) |
+| MDF y acrílico | [Leer](docs/fabricacion/mdf-acrilico/index.md) | [Read](docs/fabricacion/mdf-acrilico/index.en.md) |
+| Impresión 3D | [Leer](docs/fabricacion/impresion-3d/index.md) | [Read](docs/fabricacion/impresion-3d/index.en.md) |
+| Seguridad | [Leer](docs/fabricacion/seguridad/index.md) | [Read](docs/fabricacion/seguridad/index.en.md) |
 | Ajuste | [Leer](docs/ajuste/index.md) | [Read](docs/ajuste/index.en.md) |
 | Systemcore | [Leer](docs/systemcore/index.md) | [Read](docs/systemcore/index.en.md) |
 | Código | [Leer](docs/codigo/index.md) | [Read](docs/codigo/index.en.md) |
