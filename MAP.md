@@ -22,7 +22,7 @@
 
 ### [Panteras 2283 wiki](docs/index.en.md)
 
-`docs/index.en.md` · 28 lines, 0 tables, 0 code blocks
+`docs/index.en.md` · 29 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -345,6 +345,115 @@
 | Do and don’t | So they don’t fail | `#so-they-dont-fail` |
 | Next | Keep going | `#keep-going` |
 
+### [Onshape: design the robot](docs/onshape/index.en.md)
+
+`docs/onshape/index.en.md` · 51 lines, 0 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Where to start | Where do I start | `#where-do-i-start` |
+| Classes | From zero to your first plate in five classes | `#from-zero-to-your-first-plate-in-five-classes` |
+| More | Learn more | `#learn-more` |
+
+### [Onshape: account and screen](docs/onshape/cuenta/index.en.md)
+
+`docs/onshape/cuenta/index.en.md` · 184 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| What it is | CAD in the browser | `#cad-in-the-browser` |
+| Account | Ask for the Education account | `#ask-for-the-education-account` |
+| Mentors | If you are a mentor | `#if-you-are-a-mentor` |
+| Screen | What each part is | `#what-each-part-is` |
+| Move | Move the view | `#move-the-view` |
+| Shortcuts | The keys you will use most | `#the-keys-you-will-use-most` |
+| Phone | What you can do on a phone | `#what-you-can-do-on-a-phone` |
+| It is slow | If Onshape is slow | `#if-onshape-is-slow` |
+| Next | Keep going | `#keep-going` |
+
+### [Your first part: a motor plate](docs/onshape/pieza/index.en.md)
+
+`docs/onshape/pieza/index.en.md` · 171 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The plan | What you will make | `#what-you-will-make` |
+| Sketch | Draw the outline | `#draw-the-outline` |
+| Colors | The colors talk to you | `#the-colors-talk-to-you` |
+| Thickness | Give it thickness and holes | `#give-it-thickness-and-holes` |
+| Weight | Name, material and weight | `#name-material-and-weight` |
+| Change it | Change it with one number | `#change-it-with-one-number` |
+| Errors | If something goes wrong | `#if-something-goes-wrong` |
+| Practice | Your turn | `#your-turn` |
+| Next | Keep going | `#keep-going` |
+
+### [Your first assembly](docs/onshape/ensamble/index.en.md)
+
+`docs/onshape/ensamble/index.en.md` · 160 lines, 0 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| The idea | Parts are joined with mates | `#parts-are-joined-with-mates` |
+| Steps | Plate, tube and motor | `#plate-tube-and-motor` |
+| Mates | Which mate to choose | `#which-mate-to-choose` |
+| Limits | Give moving parts an end stop | `#give-moving-parts-an-end-stop` |
+| The point | The three axes that show up | `#the-three-axes-that-show-up` |
+| Groups | Join what does not move | `#join-what-does-not-move` |
+| Clashes | Check that nothing clashes | `#check-that-nothing-clashes` |
+| It broke | If something breaks | `#if-something-breaks` |
+| Next | Keep going | `#keep-going` |
+
+### [Design the robot as a team](docs/onshape/equipo/index.en.md)
+
+`docs/onshape/equipo/index.en.md` · 244 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Documents | One document per mechanism | `#one-document-per-mechanism` |
+| Layout | First, the drawing in charge | `#first-the-drawing-in-charge` |
+| Origin | Everyone starts at the same point | `#everyone-starts-at-the-same-point` |
+| Order | The order of work | `#the-order-of-work` |
+| Versions | I changed the part and the robot looks the same | `#i-changed-the-part-and-the-robot-looks-the-same` |
+| Numbers | The team's measurements in one place | `#the-teams-measurements-in-one-place` |
+| Names | Names people understand | `#names-people-understand` |
+| Fast | Keep it from getting slow | `#keep-it-from-getting-slow` |
+| Review | Before you send it to be cut | `#before-you-send-it-to-be-cut` |
+| Robots | Robots to borrow ideas from | `#robots-to-borrow-ideas-from` |
+| Next | Keep going | `#keep-going` |
+
+### [Onshape add-ons for FRC](docs/onshape/complementos/index.en.md)
+
+`docs/onshape/complementos/index.en.md` · 214 lines, 2 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| What they are | There are two kinds | `#there-are-two-kinds` |
+| Install | Install one: FRCDesignApp | `#install-one-frcdesignapp` |
+| Pick | What do you want to make? | `#what-do-you-want-to-make` |
+| Insert a part | Insert a real motor | `#insert-a-real-motor` |
+| Another button | Add a FeatureScript with its link | `#add-a-featurescript-with-its-link` |
+| List | The ones we checked | `#the-ones-we-checked` |
+| Safe | Is it safe? | `#is-it-safe` |
+| Not yet | Not these, or not yet | `#not-these-or-not-yet` |
+| Router | Only if you have a CNC router | `#only-if-you-have-a-cnc-router` |
+| Next | Keep going | `#keep-going` |
+
+### [From Onshape to the shop](docs/onshape/taller/index.en.md)
+
+`docs/onshape/taller/index.en.md` · 160 lines, 1 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Which file | Which file each machine asks for | `#which-file-each-machine-asks-for` |
+| Laser | DXF for the laser | `#dxf-for-the-laser` |
+| Bent | Bent sheet metal | `#bent-sheet-metal` |
+| 3D | 3D printing | `#3d-printing` |
+| Drawing | A drawing people understand | `#a-drawing-people-understand` |
+| Shopping | Parts list | `#parts-list` |
+| Programming | The robot in AdvantageScope | `#the-robot-in-advantagescope` |
+| Before | Before you send it | `#before-you-send-it` |
+| Next | Keep going | `#keep-going` |
+
 ### [Screws: sizes, types and thread pitch](docs/tornillos/index.en.md)
 
 `docs/tornillos/index.en.md` · 213 lines, 3 tables, 0 code blocks
@@ -455,6 +564,7 @@
 | `medida` | - |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
+| `placa` | - |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `resistencia` | electronica/resistencia |

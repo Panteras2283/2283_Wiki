@@ -18,6 +18,7 @@ This is where we keep what the team learns, so it isn't lost when someone gradua
 - [Electronics](electronica/index.md): from the battery to the last sensor, with interactive parts.
 - [Wiring: routing, securing and repair](cables/index.md): how to run wires so nothing pulls or snags them, and how to fix them.
 - [Batteries: charging, testing and care](baterias/index.md): how to always have one ready, know which are good and when to retire one.
+- [Onshape: design the robot](onshape/index.md): from zero to a part that is ready to cut, with the FRC add-ons.
 - [Screws: sizes, types and thread pitch](tornillos/index.md): how to read a size, which drill to use and which length to pick.
 - [Tune a mechanism](ajuste/index.md): find kS, kV, kP and kD step by step, with test code and Hurakán’s numbers.
 - [Set up Systemcore](systemcore/index.md): first boot, wiring, CAN, connecting without a radio, lights and troubleshooting.

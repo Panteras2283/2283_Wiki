@@ -31,7 +31,7 @@ FIGS = {"dev", "wire", "good", "bad", "appmap", "hurakan", "elevador", "camino",
         "voltaje", "ciclo", "levanta", "borne",
         "vuelta", "equipo", "cero", "decide",
         "caida", "mapa", "metro", "canal", "ponchado", "soldadura", "medirvolts", "resistencia",
-        "agua", "kraken", "barrera"}
+        "agua", "kraken", "barrera", "placa"}
 # dibujo -> archivo donde está; se carga solo en las páginas que lo usan, junto con piezas.js
 _TEMAS = {
     "robot.js": "robot2026 robot2027",
@@ -49,6 +49,13 @@ _TEMAS = {
     "basico.js": "palabras lavuelta partes cortado doscables corto elbreaker quema cuidasi cuidano",
     "conectores.js": "cualva herramienta powerpole unepp sccables sueldaono soldar calorquema prueba aguanta confsi confno",
     "motores.js": "cual krakenofalcon neocual conectakraken conectaspark atornillaflex lucestalon lucesspark limites neolimite motores27",
+    "onshape.js": "rutaonshape rutaclases",
+    "onshapecuenta.js": "cuentaque cuentaplanes cuentapide cuentamentor cuentapantalla cuentapestanas cuentamover cuentateclas cuentacelsi cuentacelno cuentalento cuentaidioma",
+    "onshapepieza.js": "piezaidea piezaplano piezakraken piezaboceto piezacolores piezagrosor piezapeso piezavar piezatabla piezaestudio piezaerrores piezapractica",
+    "onshapeensamble.js": "ensambleidea ensamblepasos ensamblemates ensambletopes ensamblepunto ensamblevoltea ensamblesi ensambleno ensamblechoque ensambleroto",
+    "onshapeequipo.js": "equipodocs equipoporque equipolayout equiposiempre equipoaveces equiponunca equipoorigen equipocero equipoorden equipoversion equipoactualiza equipocuando equipoatras equipomedidas equipousala equiponombre equiponombresi equiponombreno equiporapido equipolimites equiporevisa equiporobots",
+    "onshapecomplementos.js": "completipos compleinstala completrae complequiero compleinserta compleagrega compleparte compleactualiza compleestado complesi compleno completodavia complecam",
+    "onshapetaller.js": "tallerarchivos tallerlaser tallerdxf tallerlamina tallerflange tallerimprime tallerplano tallerpapel tallercompras tallermodelo tallerantes",
     "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
 }
 PIEZAS = {n: f for f, ns in _TEMAS.items() for n in ns.split()}
@@ -192,6 +199,7 @@ def on_page_content(html, page, config, files):
         out.append(box)
     figs = {e["data-fig"] for e in out.select("svg[data-fig]")}
     dib = {PIEZAS[n] for n in figs if n in PIEZAS}
+    if any(f.startswith("onshape") for f in dib): dib.add("onshape.js")     # sus piezas comunes; por orden va antes que las demás
     page.meta["dibujos"] = (["formas.js"] if figs & FORMAS else []) + (["piezas.js", *sorted(dib)] if dib else [])
     page.meta["secciones"] = [(s["id"], s["menu"]) for s in sections[1:]]
     return str(out)

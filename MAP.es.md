@@ -22,7 +22,7 @@
 
 ### [Wiki de Panteras 2283](docs/index.md)
 
-`docs/index.md` · 28 líneas, 0 tablas, 0 bloques de código
+`docs/index.md` · 29 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -345,6 +345,115 @@
 | Sí y no | Para que no fallen | `#para-que-no-fallen` |
 | Sigue | Para seguir | `#para-seguir` |
 
+### [Onshape: diseña el robot](docs/onshape/index.md)
+
+`docs/onshape/index.md` · 51 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Por dónde | Por dónde empiezo | `#por-donde-empiezo` |
+| Clases | De cero a tu primera placa en cinco clases | `#de-cero-a-tu-primera-placa-en-cinco-clases` |
+| Más | Para aprender más | `#para-aprender-mas` |
+
+### [Onshape: cuenta y pantalla](docs/onshape/cuenta/index.md)
+
+`docs/onshape/cuenta/index.md` · 184 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué es | CAD en el navegador | `#cad-en-el-navegador` |
+| Cuenta | Pide la cuenta de Education | `#pide-la-cuenta-de-education` |
+| Mentores | Si eres mentor | `#si-eres-mentor` |
+| Pantalla | Qué es cada parte | `#que-es-cada-parte` |
+| Mover | Mueve la vista | `#mueve-la-vista` |
+| Atajos | Las teclas que más se usan | `#las-teclas-que-mas-se-usan` |
+| Celular | Qué puedes hacer en el celular | `#que-puedes-hacer-en-el-celular` |
+| Va lento | Si Onshape va lento | `#si-onshape-va-lento` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Tu primera pieza: una placa de motor](docs/onshape/pieza/index.md)
+
+`docs/onshape/pieza/index.md` · 171 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| El plano | Lo que vas a hacer | `#lo-que-vas-a-hacer` |
+| Boceto | Dibuja la silueta | `#dibuja-la-silueta` |
+| Colores | Los colores te hablan | `#los-colores-te-hablan` |
+| Grosor | Dale grosor y agujeros | `#dale-grosor-y-agujeros` |
+| Peso | Nombre, material y peso | `#nombre-material-y-peso` |
+| Cámbiala | Cámbiala con un número | `#cambiala-con-un-numero` |
+| Errores | Si algo no sale | `#si-algo-no-sale` |
+| Practica | Ahora tú | `#ahora-tu` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Tu primer ensamble](docs/onshape/ensamble/index.md)
+
+`docs/onshape/ensamble/index.md` · 160 líneas, 0 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| La idea | Las piezas se juntan con mates | `#las-piezas-se-juntan-con-mates` |
+| Pasos | Placa, tubo y motor | `#placa-tubo-y-motor` |
+| Mates | Qué mate escoger | `#que-mate-escoger` |
+| Topes | Ponle topes a lo que se mueve | `#ponle-topes-a-lo-que-se-mueve` |
+| El punto | Los tres ejes que aparecen | `#los-tres-ejes-que-aparecen` |
+| Grupos | Junta lo que no se mueve | `#junta-lo-que-no-se-mueve` |
+| Choques | Revisa que nada choque | `#revisa-que-nada-choque` |
+| Se rompió | Si algo se rompe | `#si-algo-se-rompe` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Diseña el robot en equipo](docs/onshape/equipo/index.md)
+
+`docs/onshape/equipo/index.md` · 244 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Documentos | Un documento por mecanismo | `#un-documento-por-mecanismo` |
+| Layout | Primero el dibujo que manda | `#primero-el-dibujo-que-manda` |
+| Origen | Todos empiezan en el mismo punto | `#todos-empiezan-en-el-mismo-punto` |
+| Orden | El orden de trabajo | `#el-orden-de-trabajo` |
+| Versiones | Cambié la pieza y el robot sigue igual | `#cambie-la-pieza-y-el-robot-sigue-igual` |
+| Medidas | Las medidas del equipo en un solo lugar | `#las-medidas-del-equipo-en-un-solo-lugar` |
+| Nombres | Nombres que se entienden | `#nombres-que-se-entienden` |
+| Rápido | Que no se ponga lento | `#que-no-se-ponga-lento` |
+| Revisión | Antes de mandar a cortar | `#antes-de-mandar-a-cortar` |
+| Robots | Robots para copiar ideas | `#robots-para-copiar-ideas` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Complementos de Onshape para FRC](docs/onshape/complementos/index.md)
+
+`docs/onshape/complementos/index.md` · 214 líneas, 2 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué son | Hay de dos tipos | `#hay-de-dos-tipos` |
+| Instala | Instala uno: FRCDesignApp | `#instala-uno-frcdesignapp` |
+| Escoge | ¿Qué quieres hacer? | `#que-quieres-hacer` |
+| Mete una pieza | Mete un motor de verdad | `#mete-un-motor-de-verdad` |
+| Otro botón | Agrega un FeatureScript con su enlace | `#agrega-un-featurescript-con-su-enlace` |
+| Lista | Los que revisamos | `#los-que-revisamos` |
+| Seguro | ¿Es seguro? | `#es-seguro` |
+| Todavía no | Estos no, o todavía no | `#estos-no-o-todavia-no` |
+| Router | Solo si tienes router CNC | `#solo-si-tienes-router-cnc` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [De Onshape al taller](docs/onshape/taller/index.md)
+
+`docs/onshape/taller/index.md` · 160 líneas, 1 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Qué archivo | Qué archivo pide cada máquina | `#que-archivo-pide-cada-maquina` |
+| Láser | DXF para láser | `#dxf-para-laser` |
+| Doblada | Lámina doblada | `#lamina-doblada` |
+| 3D | Impresión 3D | `#impresion-3d` |
+| Plano | Un plano que se entienda | `#un-plano-que-se-entienda` |
+| Compras | Lista de materiales | `#lista-de-materiales` |
+| Programación | El robot en AdvantageScope | `#el-robot-en-advantagescope` |
+| Antes | Antes de mandarlo | `#antes-de-mandarlo` |
+| Sigue | Para seguir | `#para-seguir` |
+
 ### [Tornillos: medidas, tipos y paso de rosca](docs/tornillos/index.md)
 
 `docs/tornillos/index.md` · 213 líneas, 3 tablas, 0 bloques de código
@@ -455,6 +564,7 @@
 | `medida` | - |
 | `medirvolts` | electronica/voltaje |
 | `metro` | electronica/multimetro |
+| `placa` | - |
 | `ponchado` | electronica/conectores |
 | `posicion` | ajuste |
 | `resistencia` | electronica/resistencia |
