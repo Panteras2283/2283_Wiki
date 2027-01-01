@@ -136,14 +136,14 @@ ul.palomea{list-style:none;padding:0;margin:8px 0 0}.palomea li{margin:0;border-
 @media(min-width:1000px){.hermanas{flex-wrap:wrap;overflow:visible;row-gap:0}
 .steps:has(>:nth-child(3):last-child),.dibujos:has(>:nth-child(3):last-child),.steps:has(>:nth-child(6):last-child),.dibujos:has(>:nth-child(6):last-child){grid-template-columns:repeat(3,1fr)}.steps:has(>:nth-child(5):last-child),.dibujos:has(>:nth-child(5):last-child){grid-template-columns:repeat(5,1fr);column-gap:22px}
 .scroll>svg[data-forma=""]{max-width:calc(var(--r)*max(600px,82vh))}.scroll:has(>[data-forma=lap]){max-width:1000px}.scroll:is(.robot2026,.robot2027){max-width:none}
+/* cinco dibujos grandes van en tres columnas: en cinco no se leen sus letreros */
+@media(min-width:1000px){:is(.steps,.dibujos):has(>:nth-child(5):last-child>.paso.grande){grid-template-columns:repeat(3,1fr)}}
+/* Mapas: lista de enlaces con dibujo; se toca todo el renglón y en el celular el texto queda en su columna, junto al dibujo */
+.ln.dibujos li{position:relative}.ln.dibujos li>a::after{content:"";position:absolute;inset:0}
+@media(max-width:640px){.ln.dibujos{gap:0}.ln.dibujos li{display:grid;grid-template-columns:42% minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 14px;padding:10px 0}.ln.dibujos .paso{float:none;width:100%;grid-area:1/1/3/2;margin:0;align-self:start}.ln.dibujos li>a{grid-area:1/2;overflow-wrap:anywhere}.ln.dibujos .mut{grid-area:2/2;overflow-wrap:anywhere}}
 .junto{display:grid;grid-template-columns:minmax(0,auto) minmax(0,1fr);gap:0 44px;align-items:start;margin:18px 0}.junto figure{margin:0;width:min(560px,46vw,calc(var(--r)*max(600px,82vh)));position:sticky;top:64px}.junto figure .scroll{max-width:none}.junto details{min-width:0}.junto summary{padding-top:0;min-height:36px}.junto tbody td:first-child{min-width:110px}}
 /* hay más hacia la derecha: el borde se desvanece hasta llegar al final */
 [data-mas]:not(.secciones,.hermanas){-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 44px),#0002);mask-image:linear-gradient(90deg,#000 calc(100% - 44px),#0002)}
 /* las barras van encima del texto: se tapa la orilla con su propio color, porque una máscara dejaría ver la página de atrás */
 :is(.secciones,.hermanas)[data-mas]::after{content:"";flex:none;position:sticky;right:calc(-1*var(--x));width:52px;margin-left:-52px;background:linear-gradient(90deg,transparent,var(--dev) 85%);pointer-events:none}.hermanas[data-mas]::after{background:linear-gradient(90deg,transparent,var(--soft) 85%)}
 @media print{[data-mas]{-webkit-mask-image:none;mask-image:none}}
-/* cinco dibujos grandes van en tres columnas: en cinco no se leen sus letreros */
-@media(min-width:1000px){:is(.steps,.dibujos):has(>:nth-child(5):last-child>.paso.grande){grid-template-columns:repeat(3,1fr)}}
-/* Mapas: lista de enlaces con dibujo; se toca todo el renglón y en el celular el texto queda en su columna, junto al dibujo */
-.ln.dibujos li{position:relative}.ln.dibujos li>a::after{content:"";position:absolute;inset:0}
-@media(max-width:640px){.ln.dibujos{gap:0}.ln.dibujos li{display:grid;grid-template-columns:42% minmax(0,1fr);grid-template-rows:auto 1fr;gap:0 14px;padding:10px 0}.ln.dibujos .paso{float:none;width:100%;grid-area:1/1/3/2;margin:0;align-self:start}.ln.dibujos li>a{grid-area:1/2;overflow-wrap:anywhere}.ln.dibujos .mut{grid-area:2/2;overflow-wrap:anywhere}}
