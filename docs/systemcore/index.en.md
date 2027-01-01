@@ -10,6 +10,8 @@ Feed it battery voltage, plug a laptop into LINK or join its own Wi-Fi, open **r
 
 ## Six things to know before you touch a wire
 
+![Battery to PDH to Systemcore, 7 to 26 V, no VRM and 40 W at most; 120 ohms are built in and you add the ones at the other end; Smart I/O gives 3.3 V, not 5 V, with 1 A for all; USB-C on LINK is data only; gold with gold, not tin with gold; OS image, WPILib and Driver Station on 2027.1, not the old NI Driver Station](img/scseis-en.png)
+
 ### 7–26 V | Straight from the battery circuit
 
 Don't put a regulator or VRM in front of it. Some can't supply enough at full load. It draws up to 40 W.
@@ -51,6 +53,8 @@ Install the software while you still have internet. Joining Systemcore's Wi-Fi t
 7. **Match the Driver Station.** Enter the same team number in its [Settings tab](https://docs.wpilib.org/en/latest/docs/software/firstdriverstation/first-driver-station-introduction.html). Robot Ping and Connection should light up. Without a radio, Radio Ping stays off.
 8. **Deploy, then enable.** Create a 2027 project with your team number and deploy it. Wheels off the ground. MODE goes from solid to blinking yellow when enabled.
 
+![Printed labels on the ports: beta file, for beta and production units. No labels: alpha file](img/scimagen-en.png)
+
 > **Which image do I download?** If the ports have printed labels, use the **[beta](https://github.com/LimelightVision/systemcore-os-public/releases)** file, including on production units from the kit. If there are no labels, it's an alpha unit and needs the **[alpha](https://github.com/LimelightVision/systemcore-os-public/releases)** file.
 
 <!-- menu: Wiring -->
@@ -62,6 +66,8 @@ Follow the power from the battery to Systemcore and the radio. Two CAN buses are
 ![Wiring diagram: battery to main breaker to power distribution, which feeds Systemcore and the radio; CAN runs from Systemcore through motor controllers to a terminator; Ethernet runs from Systemcore to the radio’s RIO port, or to AUX2 on a V1](img/wire-en.png)
 
 Motor and motor controller power is left out for clarity. The bus split is an example. Pick your own by subsystem.
+
+![Red to + and black to − on PWR/BRIDGE with 18 AWG wire, and PWR stays off if swapped; radio with 12 V PoE and the 12 V connector from the same source is fine, 18 V PoE with the 12 V connector never; signal light on the 10 V RSL port; Smart I/O can’t feed a servo, a powered hub can](img/sccablea-en.png)
 
 ### Systemcore power
 
@@ -95,19 +101,19 @@ Cable ends, wire side up. Check the pin letters printed beside each port before 
 - **I2C:** Pins 1 to 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Qwiic order.
 - **RSL:** Pins 1 to 2: −, 10 V. Molex SL, 22 AWG.
 
+![The roboRIO cable goes −, 3.3 V, SCL, SDA. Systemcore uses −, 3.3 V, SDA, SCL: swap the last two](img/sci2c-en.png)
+
 > **Reusing roboRIO I2C cables?** SDA and SCL are reversed. Systemcore follows the Qwiic pinout, so swap those two wires first.
 
 <!-- menu: CAN -->
 
 ## CAN: one line, two ends, 60 ohms
 
-![Correct: Systemcore, three devices in a line, 120 ohm terminator at the far end](img/good-en.png)
+![Right: Systemcore, three devices in a line and a 120 ohm terminator at the far end. Wrong: devices branching out in a star, with a repeated ID and no terminator](img/sccadena-en.png)
 
-**Right.** A single daisy chain with a 120 Ω terminator after the last device.
+**Right.** A single daisy chain with a 120 Ω terminator after the last device. **Wrong.** A star with long branches and no terminator. It may work on the bench, then drop out in a match.
 
-![Wrong: devices branching out in a star with no terminator](img/bad-en.png)
-
-**Wrong.** A star with long branches and no terminator. It may work on the bench, then drop out in a match.
+![The meter reads 60 with both terminators, 120 if one is missing or a wire is broken, and 40 with one too many; with the arm wire cut on S2, the drivetrain on S1 keeps going; the CAN pins in PWR/BRIDGE and S0 are one bus; Kraken and SPARK share a classic port, but a classic device on an FD port causes errors](img/sccanes-en.png)
 
 ### 60 Ω | Check with a meter
 
@@ -138,15 +144,7 @@ Any of the first three links is enough to open the dashboard, deploy code and dr
 - **Ethernet, direct:** Fastest cable, no radio. The address is self-assigned and starts with 169.254, so just use `robot.local`.
 - **Robot radio:** Fields, and full-range practice. `10.TE.AM.2`, handed out by the radio. For practice, the radio maker recommends [a second VH-109 as the access point](https://frc-radio.vivid-hosting.net/access-points/setting-vh-109-to-access-point-mode).
 
-### Your robot's addresses
-
-<!-- vista: calculadora -->
-
-| Device | Team 2283 |
-|---|---|
-| Radio | `10.22.83.1` |
-| Systemcore | `10.22.83.2` |
-| Other devices, static | `10.22.83.6 to .19` |
+![USB-C or Ethernet to upload code and Wi-Fi to drive close by; Systemcore only has its own network and can’t join the shop’s; robot on blocks and a hand on the spacebar; Systemcore to the RIO port, or to AUX2 with PoE off on a V1 with 12 V, and Enable SystemCore Mode on](img/scsinradio-en.png)
 
 ### Which one for the shop?
 
@@ -164,6 +162,16 @@ Put the robot on blocks for the first enable. Keep someone's hand by the spaceba
 
 Plug Systemcore into the port marked RIO. If your VH-109 is a V1 and uses the 12 V connector, plug it into AUX2 with its PoE off. In the [VH-109 setup page](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), turn on **Enable SystemCore Mode** so `robot.local` gets the right address.
 
+### Your robot's addresses
+
+<!-- vista: calculadora -->
+
+| Device | Team 2283 |
+|---|---|
+| Radio | `10.22.83.1` |
+| Systemcore | `10.22.83.2` |
+| Other devices, static | `10.22.83.6 to .19` |
+
 <!-- menu: Apps -->
 
 ## Run your tools from the robot
@@ -174,18 +182,7 @@ Systemcore can host apps itself. Open **robot.local**, click a tile, and the app
 
 Systemcore hosts the apps and your browser opens them. REV Hardware Client 2 reaches devices through the robot's CAN buses.
 
-### Why bother
-
-<!-- vista: si -->
-
-- Any laptop, tablet or Chromebook can help in the pit.
-- Update and test REV devices over CAN, without plugging USB into each one.
-- Look at live data and logs with no internet and no robot radio.
-
-### When to use the desktop version
-
-- In matches. Run your dashboard on the Driver Station laptop, so it doesn't have to load from the robot.
-- For deep log review. AdvantageScope Lite leaves out some tabs and log formats.
+![Elastic opens from Home; AdvantageScope Lite shows graphs, field and logs; REV Hardware Client 2 installs from Local Devices with Install; Add Package installs an .ipk and stops your code](img/scapp4-en.png)
 
 ### [Elastic](https://github.com/wpilibsuite/SystemcoreTesting/blob/main/Elastic.md)
 
@@ -202,6 +199,23 @@ You install this one. In the desktop client, open Local Devices and click Instal
 ### Anything else
 
 Click Add Package on the Home page and choose the vendor's **.ipk** file. This stops robot code while it installs, so do it in the pit.
+
+### Why bother
+
+![Any laptop or tablet opens the apps; SPARKs updated over CAN with no USB; graphs with no internet](img/scporque-en.png)
+
+<!-- vista: si -->
+
+- Any laptop, tablet or Chromebook can help in the pit.
+- Update and test REV devices over CAN, without plugging USB into each one.
+- Look at live data and logs with no internet and no robot radio.
+
+### When to use the desktop version
+
+![Dashboard on the Driver Station laptop; desktop AdvantageScope with more tabs than Lite](img/scescritorio-en.png)
+
+- In matches. Run your dashboard on the Driver Station laptop, so it doesn't have to load from the robot.
+- For deep log review. AdvantageScope Lite leaves out some tabs and log formats.
 
 <!-- menu: Lights -->
 
@@ -232,11 +246,15 @@ Click Add Package on the Home page and choose the vendor's **.ipk** file. This s
 | 6.75–7.5 V | After a brownout, outputs stay off until voltage rises above 7.5 V |
 | > 7.5 V | Normal |
 
+![Voltage drops below 6.75 V and outputs turn off: motors and pneumatics stop until it climbs above 7.5 V](img/scbrown-en.png)
+
 Below 6.75 V Systemcore disables motors and pneumatics to save itself. They come back once you're above 7.5 V. Both limits can be [changed in code](https://docs.wpilib.org/en/latest/docs/software/systemcore-info/systemcore-brownouts.html).
 
 Seeing it often? Check the battery and main connections, then add current limits to your motors.
 
 ### On the screen
+
+![Systemcore screen: voltage, team number, Wi-Fi address, Ethernet address and CAN faults; after P: the generated password](img/scpantalla-en.png)
 
 The screen shows voltage, team number, each network's address, and CAN and I/O faults. Until you set a Wi-Fi password, it shows the generated one after **P:**.
 
@@ -244,22 +262,28 @@ The screen shows voltage, team number, each network's address, and CAN and I/O f
 
 ## Can't connect? Work down this list
 
-| Symptom | What to do |
-|---|---|
-| PWR light is off | No power or reversed wires. USB-C alone won't light it. |
-| robot.local won't load | Type the address for your link: `172.26.0.1` USB on Windows, `172.27.0.1` USB on Mac or Linux, `172.30.0.1` Wi-Fi. |
-| The address works, the name doesn't | Another network is answering for .local names. [Turn off other adapters](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html), VPNs and proxies. |
-| Neither works | Set the laptop adapter to Automatic (DHCP). For Ethernet, the screen should show an address after **Eth:**, not dots. |
-| Dashboard loads, Driver Station doesn't connect | Match team numbers in both places, check all versions are 2027.1, then check the [Windows firewall](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/windows-firewall-configuration.html). |
-| Connected, "No Robot Code" | Open System, then Robot Program Log in the dashboard. It shows why code failed to start. |
-| Won't boot or a failed update | **Recovery:** remove power, connect LINK to a laptop running [Limelight Hardware Manager](https://docs.limelightvision.io/docs/resources/downloads), hold CONF, apply power, release, then flash the full .zip image. Alpha units enter this mode when USB-C is connected before power. |
-| Still stuck | Generate a Support Bundle from the dashboard and upload it to [Limelight Tools](https://tools.limelightvision.io). It includes your robot program unless you tick the box to leave it out. |
+Start at the top and go to the number you land on.
+
+![Flowchart: if PWR isn’t solid green, step 1; if it won’t start up, step 7; if robot.local won’t open, step 2, then 3 or 4; if the Driver Station won’t connect, step 5; if your code isn’t running, step 6; still not working, step 8](img/scflujo-en.png)
+
+![Eight faults: PWR off even with USB-C; the three addresses you can type; turn off VPN, proxy and other Wi-Fi; adapter on automatic and the address after Eth; same team number, 2027.1 and firewall; Robot Program Log in System; recovery with CONF in six steps; Support Bundle to Limelight Tools](img/scfalla-en.png)
+
+1. **The PWR light is off.** No power or reversed wires. USB-C alone won't light it.
+2. **robot.local won't load.** Type the address for your link: `172.26.0.1` USB on Windows, `172.27.0.1` USB on Mac or Linux, `172.30.0.1` Wi-Fi.
+3. **The address works, the name doesn't.** Another network is answering for .local names. [Turn off other adapters](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html), VPNs and proxies.
+4. **Neither works.** Set the laptop adapter to Automatic (DHCP). For Ethernet, the screen should show an address after **Eth:**, not dots.
+5. **The dashboard loads, the Driver Station doesn't connect.** Match team numbers in both places, check all versions are 2027.1, then check the [Windows firewall](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/windows-firewall-configuration.html).
+6. **Connected, "No Robot Code".** Open System, then Robot Program Log in the dashboard. It shows why code failed to start.
+7. **Won't boot, or an update failed.** **Recovery:** remove power, connect LINK to a laptop running [Limelight Hardware Manager](https://docs.limelightvision.io/docs/resources/downloads), hold CONF, apply power, release, then flash the full .zip image. Alpha units enter this mode when USB-C is connected before power.
+8. **Still stuck.** Generate a Support Bundle from the dashboard and upload it to [Limelight Tools](https://tools.limelightvision.io). It includes your robot program unless you tick the box to leave it out.
 
 <!-- menu: Best practices -->
 
 ## Best practices
 
 ### Do
+
+![Your own password, not written down on the robot; CAN pairs twisted and tagged; 13 mm of loose wire; tug and tie down; M4, M3 or #8 screws with LINK in reach; everything updated together; frozen versions on a USB drive](img/scsi-en.png)
 
 <!-- vista: si -->
 
@@ -273,6 +297,8 @@ The screen shows voltage, team number, each network's address, and CAN and I/O f
 
 ### Don't
 
+![No relays, SPI or 5 V; one power input on alpha; pull-down is not pull-up; Systemcore doesn’t go in the middle; no Edit I/O Types while driving; don’t cut power during an update](img/scno-en.png)
+
 <!-- vista: no -->
 
 - Drive relays, or plug in SPI sensors or 5 V analog sensors. They [aren't supported](https://docs.wpilib.org/en/latest/docs/yearly-overview/removed-features.html).
@@ -283,6 +309,8 @@ The screen shows voltage, team number, each network's address, and CAN and I/O f
 - Cut power during an update.
 
 ### Before every match
+
+![Charged battery, PWR green and STATUS off; Ethernet at both ends; address 10.22.83.2; no CAN or I/O faults; USB-C unplugged](img/scantes-en.png)
 
 <!-- vista: si -->
 
@@ -344,6 +372,19 @@ The screen shows voltage, team number, each network's address, and CAN and I/O f
 
 ## Check these after kickoff on January 9, 2027
 
-The [2027 game manual](https://www.firstinspires.org/resources/library/frc/season-materials) isn't out yet. As of December 29, 2026, these are still open: the breaker size and channel for Systemcore, whether its Wi-Fi must be off at events, and final radio wiring rules. Follow the manual if it disagrees with this page.
+The [2027 game manual](https://www.firstinspires.org/resources/library/frc/season-materials) isn't out yet. Follow it if it disagrees with this page. As of December 29, 2026, these are still open:
 
-FIRST has already previewed an [18-motor limit](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rule-preview-part-1/523740), [relays leaving the legal parts list](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rules-preview-part-2/525524), and CANivore staying legal as an extra bus for 2027 only. At events, the Driver Station laptop must run Windows.
+![Three open questions: breaker and channel on the PDH, Wi-Fi at events and radio wiring](img/scfalta-en.png)
+
+- The breaker size and channel for Systemcore.
+- Whether its Wi-Fi must be off at events.
+- Final radio wiring rules.
+
+FIRST has already previewed:
+
+![18 motors at most, no relays, CANivore in 2027 and a Windows laptop](img/scyasabe-en.png)
+
+- An [18-motor limit](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rule-preview-part-1/523740).
+- [Relays leaving the legal parts list](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rules-preview-part-2/525524).
+- CANivore staying legal as an extra bus for 2027 only.
+- At events, the Driver Station laptop must run Windows.

@@ -10,6 +10,8 @@ Aliméntalo con voltaje de batería, conecta una laptop a LINK o únete a su pro
 
 ## Seis cosas que debes saber antes de tocar un cable
 
+![Batería a PDH a Systemcore, 7 a 26 V, sin VRM y 40 W máximo; 120 ohms ya vienen adentro y tú pones los del otro extremo; Smart I/O da 3.3 V y no 5 V, con 1 A en total; el USB-C de LINK es solo datos; oro con oro y no estaño con oro; imagen, WPILib y Driver Station en 2027.1, no la Driver Station vieja de NI](img/scseis-es.png)
+
 ### 7–26 V | Directo del circuito de la batería
 
 No le pongas un regulador ni un VRM antes. Algunos no dan suficiente potencia a plena carga. Consume hasta 40 W.
@@ -51,6 +53,8 @@ Instala el software mientras todavía tienes internet. Al unirte al Wi-Fi de Sys
 7. **Configura la Driver Station.** Pon el mismo número de equipo en su [pestaña Settings](https://docs.wpilib.org/en/latest/docs/software/firstdriverstation/first-driver-station-introduction.html). Robot Ping y Connection deben encenderse. Sin radio, Radio Ping queda apagado.
 8. **Sube el código y habilita.** Crea un proyecto 2027 con tu número de equipo y súbelo. Ruedas sin tocar el piso. MODE pasa de amarillo fijo a parpadeante al habilitar.
 
+![Puertos con etiquetas impresas: archivo beta, para unidades beta y de producción. Puertos sin etiquetas: archivo alpha](img/scimagen-es.png)
+
 > **¿Qué imagen descargo?** Si los puertos tienen etiquetas impresas, usa el archivo **[beta](https://github.com/LimelightVision/systemcore-os-public/releases)**, también en las unidades de producción del kit. Si no tienen etiquetas, es una unidad alpha y necesita el archivo **[alpha](https://github.com/LimelightVision/systemcore-os-public/releases)**.
 
 <!-- menu: Cableado -->
@@ -62,6 +66,8 @@ Sigue la energía desde la batería hasta Systemcore y el radio. Se muestran dos
 ![Diagrama de cableado: la batería pasa por el interruptor principal a la distribución, que alimenta Systemcore y el radio; CAN va de Systemcore por los controladores hasta una resistencia terminal; Ethernet va de Systemcore al puerto RIO del radio, o a AUX2 si es un V1](img/wire-es.png)
 
 No se muestra la energía de los motores ni de sus controladores para que sea más claro. La división de buses es un ejemplo. Elige la tuya por subsistema.
+
+![Rojo a + y negro a − en PWR/BRIDGE con cable 18 AWG, y PWR apagado si van al revés; radio con PoE de 12 V y conector de 12 V de la misma fuente sí, PoE de 18 V con el conector de 12 V nunca; luz de señal al puerto RSL de 10 V; Smart I/O no alimenta un servo, un hub con energía sí](img/sccablea-es.png)
 
 ### Energía de Systemcore
 
@@ -95,19 +101,19 @@ Extremos de los cables, con los hilos hacia arriba. Revisa las letras impresas j
 - **I2C:** Pines 1 a 4: −, 3.3 V, SDA, SCL. Molex SL, 22 AWG. Orden Qwiic.
 - **RSL:** Pines 1 a 2: −, 10 V. Molex SL, 22 AWG.
 
+![El cable de roboRIO va en orden −, 3.3 V, SCL, SDA. Systemcore usa −, 3.3 V, SDA, SCL: intercambia los dos últimos](img/sci2c-es.png)
+
 > **¿Vas a reusar cables I2C de roboRIO?** SDA y SCL están invertidos. Systemcore usa el orden de pines Qwiic, así que primero intercambia esos dos cables.
 
 <!-- menu: CAN -->
 
 ## CAN: una línea, dos extremos, 60 ohms
 
-![Correcto: Systemcore, tres dispositivos en línea y una resistencia terminal de 120 ohms al final](img/good-es.png)
+![Correcto: Systemcore, tres dispositivos en línea y una resistencia terminal de 120 ohms al final. Incorrecto: dispositivos en estrella, con un ID repetido y sin resistencia terminal](img/sccadena-es.png)
 
-**Correcto.** Una sola cadena con una resistencia terminal de 120 Ω después del último dispositivo.
+**Correcto.** Una sola cadena con una resistencia terminal de 120 Ω después del último dispositivo. **Incorrecto.** Una estrella con ramas largas y sin resistencia terminal. Puede funcionar en la mesa y luego fallar en un partido.
 
-![Incorrecto: dispositivos en estrella sin resistencia terminal](img/bad-es.png)
-
-**Incorrecto.** Una estrella con ramas largas y sin resistencia terminal. Puede funcionar en la mesa y luego fallar en un partido.
+![El multímetro marca 60 con las dos resistencias, 120 si falta una o hay un cable roto, y 40 si sobra una; con el cable del brazo cortado en S2, la tracción en S1 sigue; los pines CAN de PWR/BRIDGE y S0 son un solo bus; Kraken y SPARK comparten un puerto clásico, pero un dispositivo clásico en un puerto FD causa errores](img/sccanes-es.png)
 
 ### 60 Ω | Mídelo con multímetro
 
@@ -138,15 +144,7 @@ Cualquiera de las tres primeras conexiones basta para abrir el panel web, subir 
 - **Ethernet directo:** El cable más rápido, sin radio. La dirección se asigna sola y empieza con 169.254, así que usa `robot.local`.
 - **Radio del robot:** Canchas y práctica a distancia completa. `10.TE.AM.2`, asignada por el radio. Para practicar, el fabricante del radio recomienda [un segundo VH-109 como punto de acceso](https://frc-radio.vivid-hosting.net/access-points/setting-vh-109-to-access-point-mode).
 
-### Las direcciones de tu robot
-
-<!-- vista: calculadora -->
-
-| Dispositivo | Equipo 2283 |
-|---|---|
-| Radio | `10.22.83.1` |
-| Systemcore | `10.22.83.2` |
-| Otros dispositivos, fijas | `10.22.83.6 a .19` |
+![USB-C o Ethernet para subir código y Wi-Fi para manejar cerca; Systemcore solo tiene su propia red y no se une a la del taller; robot sobre bloques y una mano en la barra espaciadora; Systemcore al puerto RIO, o a AUX2 con PoE apagado en un V1 con 12 V, y Enable SystemCore Mode encendido](img/scsinradio-es.png)
 
 ### ¿Cuál uso en el taller?
 
@@ -164,6 +162,16 @@ Sube el robot a bloques la primera vez que lo habilites. Que alguien tenga la ma
 
 Conecta Systemcore al puerto marcado RIO. Si tu VH-109 es V1 y usa el conector de 12 V, conéctalo a AUX2 con su PoE apagado. En la [página de configuración del VH-109](https://frc-radio.vivid-hosting.net/overview/programming-your-radio-at-home), activa **Enable SystemCore Mode** para que `robot.local` tenga la dirección correcta.
 
+### Las direcciones de tu robot
+
+<!-- vista: calculadora -->
+
+| Dispositivo | Equipo 2283 |
+|---|---|
+| Radio | `10.22.83.1` |
+| Systemcore | `10.22.83.2` |
+| Otros dispositivos, fijas | `10.22.83.6 a .19` |
+
 <!-- menu: Apps -->
 
 ## Usa tus herramientas desde el robot
@@ -174,18 +182,7 @@ Systemcore puede alojar apps. Abre **robot.local**, haz clic en un ícono y la a
 
 Systemcore aloja las apps y tu navegador las abre. REV Hardware Client 2 llega a los dispositivos por los buses CAN del robot.
 
-### Por qué vale la pena
-
-<!-- vista: si -->
-
-- Cualquier laptop, tableta o Chromebook puede ayudar en los pits.
-- Actualiza y prueba dispositivos REV por CAN, sin conectar USB a cada uno.
-- Revisa datos en vivo y registros sin internet y sin radio.
-
-### Cuándo usar la versión de escritorio
-
-- En partidos. Abre tu dashboard en la laptop de la Driver Station, para que no tenga que cargarse desde el robot.
-- Para analizar registros a fondo. AdvantageScope Lite no incluye algunas pestañas ni formatos.
+![Elastic se abre desde Home; AdvantageScope Lite muestra gráficas, cancha y registros; REV Hardware Client 2 se instala desde Local Devices con Install; Add Package instala un .ipk y detiene tu código](img/scapp4-es.png)
 
 ### [Elastic](https://github.com/wpilibsuite/SystemcoreTesting/blob/main/Elastic.md)
 
@@ -202,6 +199,23 @@ Esta la instalas tú. En el cliente de escritorio, abre Local Devices y haz clic
 ### Cualquier otra
 
 Haz clic en Add Package en la página Home y elige el archivo **.ipk** del proveedor. Esto detiene el código del robot mientras se instala, así que hazlo en los pits.
+
+### Por qué vale la pena
+
+![Cualquier laptop o tableta abre las apps; SPARK actualizados por CAN sin USB; gráficas sin internet](img/scporque-es.png)
+
+<!-- vista: si -->
+
+- Cualquier laptop, tableta o Chromebook puede ayudar en los pits.
+- Actualiza y prueba dispositivos REV por CAN, sin conectar USB a cada uno.
+- Revisa datos en vivo y registros sin internet y sin radio.
+
+### Cuándo usar la versión de escritorio
+
+![Dashboard en la laptop de la Driver Station; AdvantageScope de escritorio con más pestañas que Lite](img/scescritorio-es.png)
+
+- En partidos. Abre tu dashboard en la laptop de la Driver Station, para que no tenga que cargarse desde el robot.
+- Para analizar registros a fondo. AdvantageScope Lite no incluye algunas pestañas ni formatos.
 
 <!-- menu: Luces -->
 
@@ -232,11 +246,15 @@ Haz clic en Add Package en la página Home y elige el archivo **.ipk** del prove
 | 6.75–7.5 V | Las salidas siguen apagadas hasta subir de 7.5 V después de un brownout |
 | > 7.5 V | Normal |
 
+![El voltaje baja de 6.75 V y las salidas se apagan: motores y neumática se detienen hasta que sube de 7.5 V](img/scbrown-es.png)
+
 Debajo de 6.75 V, Systemcore deshabilita motores y neumática para protegerse. Regresan al subir de 7.5 V. Ambos límites se pueden [cambiar en el código](https://docs.wpilib.org/en/latest/docs/software/systemcore-info/systemcore-brownouts.html).
 
 ¿Pasa seguido? Revisa la batería y las conexiones principales, y luego limita la corriente de tus motores.
 
 ### En la pantalla
+
+![Pantalla de Systemcore: voltaje, número de equipo, dirección por Wi-Fi, dirección por Ethernet y fallas de CAN; después de P: la contraseña generada](img/scpantalla-es.png)
 
 La pantalla muestra voltaje, número de equipo, la dirección de cada red y fallas de CAN y de I/O. Hasta que pongas una contraseña de Wi-Fi, muestra la generada después de **P:**.
 
@@ -244,22 +262,28 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 
 ## ¿No conecta? Sigue esta lista
 
-| Síntoma | Qué hacer |
-|---|---|
-| La luz PWR está apagada | No hay energía o los cables están invertidos. USB-C por sí solo no la enciende. |
-| robot.local no carga | Escribe la dirección de tu conexión: `172.26.0.1` USB en Windows, `172.27.0.1` USB en Mac o Linux, `172.30.0.1` Wi-Fi. |
-| La dirección funciona, el nombre no | Otra red está respondiendo a los nombres .local. [Apaga otros adaptadores](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html), VPN y proxies. |
-| No funciona ninguno | Pon el adaptador de la laptop en automático (DHCP). En Ethernet, la pantalla debe mostrar una dirección después de **Eth:**, no puntos. |
-| El panel web carga, la Driver Station no conecta | Usa el mismo número de equipo en ambos lados, revisa que todas las versiones sean 2027.1 y luego revisa el [firewall de Windows](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/windows-firewall-configuration.html). |
-| Conectado, "No Robot Code" | Abre System y luego Robot Program Log en el panel web. Ahí se ve por qué no arrancó el código. |
-| No arranca o falló una actualización | **Recuperación:** quita la energía, conecta LINK a una laptop con [Limelight Hardware Manager](https://docs.limelightvision.io/docs/resources/downloads), mantén presionado CONF, aplica energía, suelta y graba la imagen .zip completa. Las unidades alpha entran en este modo si conectas USB-C antes de la energía. |
-| Sigue sin funcionar | Genera un Support Bundle desde el panel web y súbelo a [Limelight Tools](https://tools.limelightvision.io). Incluye el programa de tu robot, a menos que marques la casilla para dejarlo fuera. |
+Empieza arriba y ve al número que te toque.
+
+![Diagrama: si PWR no está en verde fijo, paso 1; si no arranca, paso 7; si no abre robot.local, paso 2, y de ahí 3 o 4; si no conecta la Driver Station, paso 5; si no corre tu código, paso 6; si sigue sin funcionar, paso 8](img/scflujo-es.png)
+
+![Ocho fallas: PWR apagado aunque haya USB-C; las tres direcciones que puedes escribir; apagar VPN, proxy y otro Wi-Fi; adaptador en automático y la dirección después de Eth; mismo número de equipo, 2027.1 y firewall; Robot Program Log en System; recuperación con CONF en seis pasos; Support Bundle a Limelight Tools](img/scfalla-es.png)
+
+1. **La luz PWR está apagada.** No hay energía o los cables están invertidos. USB-C por sí solo no la enciende.
+2. **robot.local no carga.** Escribe la dirección de tu conexión: `172.26.0.1` USB en Windows, `172.27.0.1` USB en Mac o Linux, `172.30.0.1` Wi-Fi.
+3. **La dirección funciona, el nombre no.** Otra red está respondiendo a los nombres .local. [Apaga otros adaptadores](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/systemcore-network-troubleshooting.html), VPN y proxies.
+4. **No funciona ninguno.** Pon el adaptador de la laptop en automático (DHCP). En Ethernet, la pantalla debe mostrar una dirección después de **Eth:**, no puntos.
+5. **El panel web carga, la Driver Station no conecta.** Usa el mismo número de equipo en ambos lados, revisa que todas las versiones sean 2027.1 y luego revisa el [firewall de Windows](https://docs.wpilib.org/en/latest/docs/networking/networking-introduction/windows-firewall-configuration.html).
+6. **Conectado, "No Robot Code".** Abre System y luego Robot Program Log en el panel web. Ahí se ve por qué no arrancó el código.
+7. **No arranca o falló una actualización.** **Recuperación:** quita la energía, conecta LINK a una laptop con [Limelight Hardware Manager](https://docs.limelightvision.io/docs/resources/downloads), mantén presionado CONF, aplica energía, suelta y graba la imagen .zip completa. Las unidades alpha entran en este modo si conectas USB-C antes de la energía.
+8. **Sigue sin funcionar.** Genera un Support Bundle desde el panel web y súbelo a [Limelight Tools](https://tools.limelightvision.io). Incluye el programa de tu robot, a menos que marques la casilla para dejarlo fuera.
 
 <!-- menu: Buenas prácticas -->
 
 ## Buenas prácticas
 
 ### Sí
+
+![Contraseña propia y sin escribirla; pares CAN trenzados y marcados; 13 mm de cable libre; jala y sujeta; tornillos M4, M3 o #8 con LINK a la mano; todo actualizado junto; versiones congeladas en una USB](img/scsi-es.png)
 
 <!-- vista: si -->
 
@@ -273,6 +297,8 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 
 ### No
 
+![Sin relevadores, SPI ni 5 V; una sola entrada en alpha; pull-down no es pull-up; Systemcore no va en medio; Edit I/O Types no se usa manejando; no cortes la energía al actualizar](img/scno-es.png)
+
 <!-- vista: no -->
 
 - No uses relevadores, sensores SPI ni sensores analógicos de 5 V. [No son compatibles](https://docs.wpilib.org/en/latest/docs/yearly-overview/removed-features.html).
@@ -283,6 +309,8 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 - No cortes la energía durante una actualización.
 
 ### Antes de cada partido
+
+![Batería cargada, PWR verde y STATUS apagado; Ethernet en ambos extremos; dirección 10.22.83.2; CAN e I/O sin fallas; USB-C desconectado](img/scantes-es.png)
 
 <!-- vista: si -->
 
@@ -344,6 +372,19 @@ La pantalla muestra voltaje, número de equipo, la dirección de cada red y fall
 
 ## Revisa esto después del kickoff del 9 de enero de 2027
 
-El [manual del juego 2027](https://www.firstinspires.org/resources/library/frc/season-materials) aún no sale. Al 29 de diciembre de 2026 falta saber: el valor del breaker y el canal para Systemcore, si su Wi-Fi debe estar apagado en los eventos y las reglas finales de cableado del radio. Si el manual dice otra cosa, sigue el manual.
+El [manual del juego 2027](https://www.firstinspires.org/resources/library/frc/season-materials) aún no sale. Si dice otra cosa, sigue el manual. Al 29 de diciembre de 2026 falta saber:
 
-FIRST ya adelantó un [límite de 18 motores](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rule-preview-part-1/523740), que [los relevadores salen de la lista de partes legales](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rules-preview-part-2/525524) y que CANivore sigue siendo legal como bus extra solo en 2027. En los eventos, la laptop de la Driver Station debe usar Windows.
+![Tres dudas: breaker y canal en el PDH, Wi-Fi en eventos y cableado del radio](img/scfalta-es.png)
+
+- El valor del breaker y el canal para Systemcore.
+- Si su Wi-Fi debe estar apagado en los eventos.
+- Las reglas finales de cableado del radio.
+
+FIRST ya adelantó:
+
+![18 motores máximo, sin relevadores, CANivore en 2027 y laptop con Windows](img/scyasabe-es.png)
+
+- Un [límite de 18 motores](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rule-preview-part-1/523740).
+- [Los relevadores salen de la lista de partes legales](https://www.chiefdelphi.com/t/frc-blog-2027-event-robot-rules-preview-part-2/525524).
+- CANivore sigue siendo legal como bus extra solo en 2027.
+- En los eventos, la laptop de la Driver Station debe usar Windows.

@@ -10,7 +10,7 @@
 |---|---|
 | What an article says | `docs/<article>/index.md` (Spanish) and `index.en.md` (English), always both |
 | The menu and page names | `nav` and `nav_translations` in `mkdocs.yml` |
-| The cards on the home page | The list in `docs/index.md` and `docs/index.en.md`. The picture: `FOTO` in `theme/assets/figuras.js` |
+| The cards on the home page | The list in `docs/index.md` and `docs/index.en.md`. The picture: `theme/assets/portada.js`, one entry per folder |
 | An animated drawing | `theme/assets/figuras.js` (drawing and its Spanish text in `ES`) and its name in `FIGS` in `hooks.py`. The PNG in `img/` is what GitHub shows |
 | How Markdown becomes the design | `hooks.py` |
 | Colors and layout | `theme/assets/panteras.css` |
@@ -31,7 +31,7 @@
 
 ### [Your first day in programming](docs/primer-dia/index.en.md)
 
-`docs/primer-dia/index.en.md` · 151 lines, 2 tables, 3 code blocks
+`docs/primer-dia/index.en.md` · 179 lines, 1 tables, 3 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -47,7 +47,7 @@
 
 ### [Useful commands](docs/comandos/index.en.md)
 
-`docs/comandos/index.en.md` · 736 lines, 4 tables, 68 code blocks
+`docs/comandos/index.en.md` · 797 lines, 3 tables, 68 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Maps: where everything is](docs/mapas/index.en.md)
 
-`docs/mapas/index.en.md` · 157 lines, 2 tables, 0 code blocks
+`docs/mapas/index.en.md` · 240 lines, 1 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -597,7 +597,7 @@
 
 ### [Tune a mechanism](docs/ajuste/index.en.md)
 
-`docs/ajuste/index.en.md` · 245 lines, 2 tables, 4 code blocks
+`docs/ajuste/index.en.md` · 286 lines, 2 tables, 4 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -613,7 +613,7 @@
 
 ### [Systemcore setup cheat sheet](docs/systemcore/index.en.md)
 
-`docs/systemcore/index.en.md` · 349 lines, 4 tables, 0 code blocks
+`docs/systemcore/index.en.md` · 390 lines, 3 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -632,7 +632,7 @@
 
 ### [Competition robot code](docs/codigo/index.en.md)
 
-`docs/codigo/index.en.md` · 189 lines, 8 tables, 1 code blocks
+`docs/codigo/index.en.md` · 237 lines, 5 tables, 1 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -646,7 +646,7 @@
 
 ### [How to contribute](docs/contribuir.en.md)
 
-`docs/contribuir.en.md` · 42 lines, 0 tables, 0 code blocks
+`docs/contribuir.en.md` · 54 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -661,7 +661,7 @@
 |---|---|
 | `agua` | electronica/basico |
 | `appmap` | systemcore |
-| `bad` | can, systemcore |
+| `bad` | can |
 | `barrera` | electronica/sensores |
 | `borne` | baterias |
 | `bus` | - |
@@ -673,14 +673,14 @@
 | `carrera` | primer-dia |
 | `cero` | pits |
 | `ciclo` | - |
-| `cualrepo` | mapas |
+| `cualrepo` | - |
 | `decide` | pits |
 | `dev` | systemcore |
 | `elevador` | codigo |
 | `envio` | primer-dia |
 | `equipo` | pits |
 | `flujogit` | comandos |
-| `good` | can, systemcore |
+| `good` | can |
 | `hurakan` | codigo |
 | `kraken` | electronica/conectores, electronica/motores |
 | `levanta` | baterias |

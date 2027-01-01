@@ -8,6 +8,8 @@ Hoy vas a manejar a Hurakán en tu laptop, cambiar su código y mandar tu cambio
 
 ## Antes de empezar
 
+![Descarga WPILib, de 2.4 GB, en casa y llega con él al taller. WPILib 2026 es para Hurakán y el de 2027 para el otro robot, los dos en la misma laptop. En el simulador puedes chocar y al robot real no le pasa nada](img/pdantes-es.png)
+
 ### 2.4 GB | Descárgalo en casa
 
 El instalador de WPILib es pesado. Tenlo listo antes de llegar al taller.
@@ -24,16 +26,20 @@ Todo pasa en un simulador y en tu propia copia del código. Experimenta con conf
 
 ## Instala las herramientas
 
+![Cinco pasos: Sign up en github.com e invitación a Panteras2283; activar Keep my email addresses private y copiar la dirección; instalar Git sin cambiar opciones; escribir tu usuario y tu dirección en PowerShell; montar el archivo .iso y elegir Everything e Install for this User](img/pdinstala-es.png)
+
 1. **Crea tu cuenta de GitHub.** Hazla en [github.com](https://github.com/signup). Pide a quien administre la organización que te invite a [Panteras2283](https://github.com/Panteras2283).
 2. **Oculta tu correo.** En GitHub, abre [Settings, Emails](https://github.com/settings/emails) y activa **Keep my email addresses private**. Ahí aparece una dirección que termina en `noreply.github.com`: cópiala para el paso 4.
 3. **Instala Git.** Descárgalo de [git-scm.com](https://git-scm.com/downloads) y deja las opciones como vienen.
 4. **Dile a Git quién eres.** Abre PowerShell y escribe los dos comandos de abajo con tu usuario y la dirección del paso 2.
-5. **Instala WPILib 2026.** Baja la [versión 2026.2.1](https://github.com/wpilibsuite/allwpilib/releases/tag/v2026.2.1). En Windows, haz clic derecho en el archivo, elige **Mount** (Montar) y abre WPILibInstaller. Escoge **Everything** e **Install for this User**.
+5. **Instala WPILib 2026.** Baja la [versión 2026.2.1](https://github.com/wpilibsuite/allwpilib/releases/tag/v2026.2.1). En Windows, haz clic derecho en el archivo, elige **Mount** (Montar) y abre WPILibInstaller. Escoge **Everything** e **Install for this User**. Cuando pida VS Code, elige **Download for this computer only**.
 
 ```powershell
 git config --global user.name "tu-usuario"
 git config --global user.email "tu-direccion@users.noreply.github.com"
 ```
+
+![El VS Code normal no. Usa siempre 2026 WPILib VS Code](img/pdcual-es.png)
 
 > El instalador agrega su propio VS Code, llamado **2026 WPILib VS Code**. Usa siempre ese para el robot, aunque ya tengas otro. La [guía oficial](https://docs.wpilib.org/en/2026/docs/zero-to-robot/step-2/wpilib-setup.html) cubre Mac y Linux.
 
@@ -47,7 +53,11 @@ Todo el código sigue el mismo camino: algo pasa en el control y termina en un m
 
 Un ejemplo real de Hurakán: el operador presiona abajo en la cruceta y el intake baja y gira.
 
-Para conocer un robot, abre los archivos en este orden:
+Para conocer un robot, abre los archivos en este orden. Toca cada uno para verlo en GitHub.
+
+![Orden para leer el código: 1 RobotContainer, 2 la carpeta subsystems, donde Kicker es el más corto, 3 la carpeta commands y 4 Constants](img/pdorden-es.png)
+
+<!-- vista: detalle -->
 
 | Archivo | Qué te dice |
 |---|---|
@@ -60,6 +70,8 @@ Para conocer un robot, abre los archivos en este orden:
 
 ## Maneja a Hurakán en tu laptop
 
+![Ocho pasos: Fork y Create fork; Code y Git: Clone; abrir la carpeta SwerveWithPathPlanner; Change Desktop Support Enabled Setting con Yes; Simulate Robot Code con Sim GUI; arrastrar Keyboard 0 a Joystick 0; NetworkTables, SmartDashboard, Field; Teleoperated y W A S D](img/pdsimula-es.png)
+
 1. **Haz tu copia.** Abre el [repositorio de 2026](https://github.com/Panteras2283/2283_2026_Rebuilt_Laguna) y haz clic en **Fork**, luego en **Create fork**. Esa copia es tuya y puedes cambiar lo que quieras.
 2. **Bájala a tu laptop.** En tu copia, haz clic en **Code** y copia la dirección. En WPILib VS Code presiona `Ctrl+Shift+P`, elige **Git: Clone** y pégala.
 3. **Abre la carpeta correcta.** Usa **File, Open Folder** y elige `SwerveWithPathPlanner`, que está dentro de la carpeta que bajaste. Si pregunta por un repositorio en la carpeta de arriba, acepta.
@@ -69,13 +81,17 @@ Para conocer un robot, abre los archivos en este orden:
 7. **Abre la cancha.** En el menú **NetworkTables**, elige **SmartDashboard** y luego **Field**.
 8. **Maneja.** Haz clic en **Teleoperated** y mueve el robot con `W` `A` `S` `D`.
 
+![Con el teclado el robot se mueve pero no gira. Con un control de Xbox, el stick izquierdo lo mueve y el derecho lo gira](img/pdgira-es.png)
+
 > El teclado mueve el robot pero no lo gira, porque el código usa el stick derecho para girar. Con un control de Xbox conectado por USB puedes hacer las dos cosas.
 
 <!-- menu: Cambiar -->
 
 ## Haz tu primer cambio
 
-Vas a hacer un modo lento, como el que se usa cuando alguien maneja por primera vez.
+Vas a hacer un modo lento, como el que se usa cuando alguien maneja por primera vez. Es una sola línea.
+
+![En RobotContainer.java, la línea de MaxSpeed pasa de TunerConstants.kSpeedAt12Volts a 1.0, y la velocidad máxima baja de 5.51 a 1.0 metros por segundo](img/pdlinea-es.png)
 
 ### Busca esta línea en RobotContainer.java
 
@@ -89,7 +105,13 @@ private double MaxSpeed = TunerConstants.kSpeedAt12Volts.in(MetersPerSecond);
 private double MaxSpeed = 1.0;
 ```
 
-Ese número es la velocidad máxima en metros por segundo. Antes era 5.51. Cierra el simulador, guarda con `Ctrl+S` y simula otra vez.
+Ese número es la velocidad máxima en metros por segundo. Antes era 5.51.
+
+![Cierra la ventana del simulador, presiona Ctrl+S y elige otra vez WPILib: Simulate Robot Code](img/pdotra-es.png)
+
+1. **Cierra el simulador.** Si sigue abierto, corre el código anterior.
+2. **Guarda.** Presiona `Ctrl+S`.
+3. **Simula otra vez.** Con **WPILib: Simulate Robot Code**, como antes.
 
 ![En dos segundos el robot avanza 10.5 metros con el código original y 1.8 con el cambio](img/carrera-es.png)
 
@@ -103,8 +125,10 @@ Lo que medimos en el simulador con `W` presionada dos segundos, contando lo que 
 
 Nada llega al código del equipo hasta que alguien lo revisa y lo acepta.
 
+![Seis pasos: main abajo a la izquierda y Create new branch; Source Control y el signo más solo en RobotContainer.java; mensaje y Commit; Publish Branch; Compare and pull request y Create draft pull request; alguien lo revisa y lo cierra sin unirlo](img/pdenvia-es.png)
+
 1. **Crea una rama.** Haz clic en `main`, abajo a la izquierda, elige **Create new branch** y ponle `practice-tu-usuario`.
-2. **Elige qué guardar.** Abre **Source Control**, el ícono de ramas a la izquierda. Revisa las líneas en rojo y verde y haz clic en **+** solo en `RobotContainer.java`.
+2. **Elige qué guardar.** Abre **Source Control**, el ícono de ramas a la izquierda. Revisa las líneas en rojo y verde y haz clic en **+** solo en `RobotContainer.java`. Deja `build.gradle` como está: cambió cuando activaste la simulación.
 3. **Guárdalo con un mensaje.** Escribe qué hiciste y por qué, por ejemplo “Slow mode for practice”, y haz clic en **Commit**.
 4. **Súbelo.** Haz clic en **Publish Branch** e inicia sesión en GitHub en el navegador si te lo pide.
 5. **Abre un pull request.** En tu copia en GitHub, haz clic en **Compare & pull request**. Abre el menú junto al botón verde y elige **Create draft pull request**.
@@ -114,23 +138,27 @@ Nada llega al código del equipo hasta que alguien lo revisa y lo acepta.
 
 ## Si algo no funciona
 
-| Qué ves | Qué hacer |
-|---|---|
-| No aparecen los comandos de WPILib | Abriste la carpeta de afuera o el VS Code normal. Usa 2026 WPILib VS Code y abre `SwerveWithPathPlanner`. |
-| El robot no se mueve | Revisa que diga Teleoperated, que Keyboard 0 esté en Joystick[0] y haz clic en la ventana del simulador antes de presionar teclas. |
-| Joystick axis 0 on port 1 not available | Es normal. El código espera un segundo control para el operador. |
-| BUILD FAILED | Busca la primera línea que diga `error:`. Trae el archivo y el número de línea. Casi siempre falta un `;` o un paréntesis. |
-| Git pide nombre y correo | Te faltó el paso 4 de la instalación. |
+![Cinco fallas: arriba de cada dibujo lo que ves y abajo qué hacer](img/pdfallas-es.png)
+
+- **No aparecen los comandos de WPILib.** Abriste la carpeta de afuera o el VS Code normal. Usa 2026 WPILib VS Code y abre `SwerveWithPathPlanner`.
+- **El robot no se mueve.** Revisa que diga Teleoperated, que Keyboard 0 esté en Joystick[0] y haz clic en la ventana del simulador antes de presionar teclas.
+- **Joystick axis 0 on port 1 not available.** Es normal. El código espera un segundo control para el operador.
+- **BUILD FAILED.** Busca la primera línea que diga `error:`. Trae el archivo y el número de línea. Casi siempre falta un `;` o un paréntesis.
+- **Git pide nombre y correo.** Te faltó el [paso 4 de la instalación](#instala-las-herramientas).
 
 <!-- menu: Reglas -->
 
 ## Cuando ya sea un robot de verdad
+
+![Bien: un mentor contigo al subir código, el robot sobre bloques con las llantas en el aire, y avisar en voz alta con alguien listo en Disable](img/pdsi-es.png)
 
 <!-- vista: si -->
 
 - Sube código al robot solo con un mentor o líder de programación presente.
 - Pon el robot sobre bloques, con las llantas en el aire, la primera vez que pruebes algo.
 - Avisa en voz alta antes de habilitar y ten a alguien listo para deshabilitar.
+
+![Mal: contraseñas o correos en el código, cambios directos a main, y subir al robot algo sin probar](img/pdno-es.png)
 
 <!-- vista: no -->
 

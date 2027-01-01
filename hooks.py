@@ -44,6 +44,13 @@ _TEMAS = {
     "diagnostico.js": "humo sintomas arreglado descarta statusluz tirones",
     "brownout.js": "umbrales caminoohm corrientes fabrica ojos",
     "pits.js": "flujofallas regreso encero roto",
+    "primerdia.js": "pdantes pdinstala pdcual pdorden pdsimula pdgira pdlinea pdotra pdenvia pdfallas pdsi pdno",
+    "comandos.js": "cmddia cmdgit cmdcompila cmddeploy cmdsube cmdconecta cmdflujo cmdve cmdlog cmdentra cmdteclas cmdusb cmdreplay cmdmenulib cmdmotor cmdlib cmdmapas cmdanios cmdestop cmdfallas cmdnunca cmdprobado cmdterminal",
+    "mapas.js": "maabre maproyectos macarpeta maequipo marobots maaprender maherramientas maprueba maviejos maids mamecanismo masimula mamapa27 mafalta maindice maprograma mafalla macorriente maarma macompite",
+    "ajuste.js": "ajidea ajsi ajparo ajno ajvuelta ajclase ajboton ajdash ajvel ajpos ajhurakan ajreduccion ajgrafica ajguarda ajunidades",
+    "codigo.js": "cotemporadas coeditor codonde26 copiloto26 cooperador26 comueve copuerta conotas codonde25 copiloto25 cooperador25 coauto2 coocelote cocambio coabrir coextra",
+    "systemcore.js": "scseis scimagen sccablea sci2c sccadena sccanes scsinradio scapp4 scporque scescritorio scbrown scpantalla scflujo scfalla scsi scno scantes scfalta scyasabe",
+    "contribuir.js": "ctbase ctcorrige ctnuevo ctformato ctreglas",
     "tornillos.js": "ficha medir metrico usos barreno llavefloja roscas confunde dedos cabezas largo suma aprietasi aprietano salemal",
     "neumatica.js": "presiones circuito seguro valvulas pide prohibido hub conectaph llenar vaciar fugas manguera teflon lucesph fallasph sceros airemotor inspecciona",
     "radio.js": "radio radiocual radiopuertos radiopuertos1 radiodip radioenergia radiopoe radionunca radioluces radioritmo radiocasa radiomodo radiopractica radioevento radioantes radiofirm radioreinicia radioswitch radioswitchmal radiosi radiono camaras camvolts camlime camorange campoe camsi camno",
@@ -210,5 +217,7 @@ def on_page_content(html, page, config, files):
     dib = {PIEZAS[n] for n in figs if n in PIEZAS}
     if any(f.startswith("onshape") for f in dib): dib.add("onshape.js")     # sus piezas comunes; por orden va antes que las demás
     page.meta["dibujos"] = (["formas.js"] if figs & FORMAS else []) + (["piezas.js", *sorted(dib)] if dib else [])
+    if out.select_one('[data-vista="articulos"]'):   # las tarjetas del inicio
+        page.meta["dibujos"] = ["piezas.js", "portada.js"]
     page.meta["secciones"] = [(s["id"], s["menu"]) for s in sections[1:]]
     return str(out)

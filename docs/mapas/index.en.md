@@ -8,9 +8,11 @@ Which repository to open, which motor each ID is, and which wiki page answers yo
 
 ## Which code do I open?
 
-![With roboRIO: Laguna or 2027 Preseason. With Systemcore: Systemcore_Playground, which is still a draft](img/cualrepo-en.png)
+![Which controller is on the robot? With roboRIO and WPILib 2026: 2026 Rebuilt Laguna, which competed, or 2027 Preseason, for new code. With Systemcore and WPILib 2027: Systemcore_Playground, a draft not tested on a robot](img/maabre-en.png)
 
 Start from the controller on the robot. Projects for one don’t work on the other.
+
+![Laguna: roboRIO, WPILib 2026.2.1, folder SwerveWithPathPlanner. 2027 Preseason: roboRIO, WPILib 2026.2.1, folder AdvantageKit_TalonFXSwerveTemplate, change 6328 to 2283. Systemcore_Playground: Systemcore, WPILib 2027.1 beta, draft](img/maproyectos-en.png)
 
 ### Hurakán at Laguna
 
@@ -28,7 +30,7 @@ Open it to write new code.
 - **Repository:** [2283_2027_Preseason_AdvantageKit](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit)
 - **Folder:** `AdvantageKit_TalonFXSwerveTemplate`
 - **WPILib:** 2026.2.1, for roboRIO
-- **Careful:** it has team number 6328. Change it before you deploy, with `Ctrl+Shift+P`, **WPILib: Set Team Number**.
+- **Careful:** it has team number 6328. [Change it](#change-the-team-number) before you deploy.
 
 ### Systemcore_Playground
 
@@ -38,13 +40,29 @@ Open it to try Systemcore. It’s a draft and nobody has tested it on a robot.
 - **Folder:** `Systemcore_Playground`
 - **WPILib:** 2027.1 beta, for Systemcore
 
+### Open the inner folder
+
+![Wrong: opening the outer folder, 2283_2026_Rebuilt_Laguna. Right: opening the inner one, SwerveWithPathPlanner, which holds build.gradle, gradlew and src](img/macarpeta-en.png)
+
 > Always open the inner folder. If you open the outer one, WPILib doesn’t recognize the project. The [useful commands](../comandos/index.md) run there too.
+
+### Change the team number
+
+Do it in 2027 Preseason before you deploy. It comes with 6328.
+
+![Three steps: press Ctrl, Shift and P; pick WPILib: Set Team Number; change 6328 to 2283](img/maequipo-en.png)
+
+1. **Open the command search.** Press `Ctrl+Shift+P`.
+2. **Find the command.** Pick **WPILib: Set Team Number**.
+3. **Type ours.** It’s 2283.
 
 <!-- menu: Repositories -->
 
 ## Every repository
 
 ### Robots that competed
+
+![2026: Hurakán, with a turret. 2025: elevator, claw and air tank. 2024: shooter. Later in 2024: shooter, climber and lights](img/marobots-en.png)
 
 - [2283_2026_Rebuilt_Laguna](https://github.com/Panteras2283/2283_2026_Rebuilt_Laguna): Hurakán, 2026. Folder `SwerveWithPathPlanner`.
 - [2283-FRC-2025](https://github.com/Panteras2283/2283-FRC-2025): elevator, claw and pneumatics, 2025. Folder `Panteras FRC 2025`.
@@ -53,6 +71,8 @@ Open it to try Systemcore. It’s a draft and nobody has tested it on a robot.
 
 ### To learn and try things
 
+![Hurakán with its data in charts; Hurakán with a QuestNav headset not connected; a swerve with a camera, intake and shooter; an elevator with a claw](img/maaprender-en.png)
+
 - [2283_2027_Preseason_AdvantageKit](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit): Hurakán’s mechanisms with AdvantageKit. Folder `AdvantageKit_TalonFXSwerveTemplate`.
 - [2283_2026_Offseason](https://github.com/Panteras2283/2283_2026_Offseason): Laguna’s code with a QuestNav class, not connected yet. Folder `SwerveWithPathPlanner`.
 - [2283_2026_SwerveWithPathplanner](https://github.com/Panteras2283/2283_2026_SwerveWithPathplanner): a swerve with vision and a test intake and shooter. Folder `SwerveWithPathPlanner`.
@@ -60,16 +80,22 @@ Open it to try Systemcore. It’s a draft and nobody has tested it on a robot.
 
 ### Tools
 
+![Three motors with a slider each; 6 by 6 button box with lights; web page with a chart; this wiki](img/maherramientas-en.png)
+
 - [2283_2026_Prototype_Tester](https://github.com/Panteras2283/2283_2026_Prototype_Tester): runs up to three motors from the dashboard, no programming. Folder `2026_Prototype_Tester`.
 - [2283_USB_ButtonMatrix](https://github.com/Panteras2283/2283_USB_ButtonMatrix): the 6 × 6 USB button box with lights, for Arduino. Folder `2283USB_Launchpad`.
 - [2283_TuningWizard_V1](https://github.com/Panteras2283/2283_TuningWizard_V1): a web page to find gains. Open `index.html`.
 - [2283_Wiki](https://github.com/Panteras2283/2283_Wiki): this wiki.
+
+![You press A and the motors start. You let go of A and they keep turning. You press B or disable and they stop](img/maprueba-en.png)
 
 <!-- vista: peligro -->
 
 > **The Prototype Tester moves motors.** A starts them and, going by its code, letting go of A doesn’t stop them: press B or disable. Clamp the prototype down and keep hands away.
 
 ### Don’t use these anymore
+
+![Robot with two turrets; swerve with IDs 3, 1, 7 and 5; code missing a file; empty folder](img/maviejos-en.png)
 
 - [2283_2026_RobotCode_Beta](https://github.com/Panteras2283/2283_2026_RobotCode_Beta): the first idea, with two turrets and another chassis.
 - [2283_2026_Hurakkan_AdvantageKit](https://github.com/Panteras2283/2283_2026_Hurakkan_AdvantageKit): swerve only, and with another chassis’s IDs, not Hurakán’s.
@@ -83,6 +109,8 @@ Open it to try Systemcore. It’s a draft and nobody has tested it on a robot.
 ![Hurakán from above: swerve IDs in each corner, gyro in the center and the mechanisms on the other bus](../can/img/robot-en.png)
 
 In each corner, the first number is the drive motor, the second is the steer motor and E is the encoder. The positions don’t show where the wire runs.
+
+![Motor 27 is 27 with roboRIO and with Systemcore. A blue ID, like 27, shows up in Phoenix Tuner X. A red one, like 32, in REV Hardware Client 2](img/maids-en.png)
 
 ### The IDs don’t change with Systemcore
 
@@ -98,7 +126,25 @@ The full table is in the [CAN](../can/index.md#hurakans-map) guide.
 
 ## From Laguna to 2027
 
-In 2027 each mechanism has its own folder. Inside, `Real` talks to the motors, `Sim` simulates them and `Constants` holds the IDs and gains. In 2027 Preseason the mechanisms’ `Sim` classes aren’t connected yet: only the swerve simulates. In Systemcore_Playground they all do.
+In 2027 each mechanism has its own folder.
+
+### What’s in a mechanism’s folder
+
+![The turret folder: Turret is told where to aim; TurretIOReal talks to motor 25 on the robot; TurretIOSim simulates it on your laptop; TurretConstants holds the IDs and gains](img/mamecanismo-en.png)
+
+Inside, `Real` talks to the motors, `Sim` simulates them and `Constants` holds the IDs and gains.
+
+### What simulates today
+
+![In 2027 Preseason the swerve simulates, the mechanisms don’t. In Systemcore_Playground both do](img/masimula-en.png)
+
+In 2027 Preseason the mechanisms’ `Sim` classes aren’t connected yet: only the swerve simulates. In Systemcore_Playground they all do.
+
+### Where each file went
+
+![From the Laguna class to the 2027 Preseason folder, row by row; the same data is in the table below](img/mamapa27-en.png)
+
+<!-- vista: detalle -->
 
 | In Laguna | In 2027 Preseason |
 |---|---|
@@ -116,42 +162,79 @@ In 2027 each mechanism has its own folder. Inside, `Real` talks to the motors, `
 | `TunerConstants` | `generated/TunerConstants` |
 | The mechanisms’ CAN port | `CanBuses`, only in Systemcore_Playground |
 
-2027 Preseason doesn’t have Hurakán’s autos, lights or climber. [Open its folders on GitHub](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/tree/main/AdvantageKit_TalonFXSwerveTemplate/src/main/java/frc/robot).
+### What 2027 Preseason doesn’t have
+
+![It doesn’t have Hurakán’s autos, lights or a climber](img/mafalta-en.png)
+
+<!-- vista: no -->
+
+- Hurakán’s autos.
+- Lights.
+- Climber.
+
+[Open its folders on GitHub](https://github.com/Panteras2283/2283_2027_Preseason_AdvantageKit/tree/main/AdvantageKit_TalonFXSwerveTemplate/src/main/java/frc/robot).
 
 <!-- menu: The wiki -->
 
 ## Which page do I need?
 
-| I want to | Page |
-|---|---|
-| Program for the first time | [First day](../primer-dia/index.md) |
-| Copy a command | [Useful commands](../comandos/index.md) |
-| See what each button does | [Code: 2026](../codigo/index.md#2026-hurakan) |
-| Know why a motor doesn’t show up | [CAN: find the fault](../can/index.md#find-the-fault) |
-| Know what a motor’s light means | [CAN: symptoms](../can/index.md#what-you-see-and-what-it-means) |
-| Find kP and kV | [Tuning](../ajuste/index.md) |
-| Turn Systemcore on for the first time | [Systemcore: first boot](../systemcore/index.md#first-boot-from-box-to-enabled) |
-| Connect the laptop to the robot | [Systemcore: connect](../systemcore/index.md#you-can-test-without-a-robot-radio) |
-| Check the robot between matches | [Pit checklist](../pits/index.md#before-every-match) |
-| Know what to do when something breaks | [Pit: something broke](../pits/index.md#something-broke) |
-| Charge or test a battery | [Batteries](../baterias/index.md) |
-| Know why the robot is jerky | [Brownout: jerky robot](../electronica/brownout/index.md#the-robot-is-jerky-check-in-this-order) |
-| See everything on the robot | [The whole robot](../electronica/robot/index.md) |
-| Find an electrical fault | [Diagnosis](../electronica/diagnostico/index.md) |
-| Understand volts, amps and ohms | [The basics](../electronica/basico/index.md) |
-| Wire a motor or see its limit | [Motors](../electronica/motores/index.md) |
-| Use cylinders and compressed air | [Pneumatics](../electronica/neumatica/index.md) |
-| Wire the PDH, a CANcoder, the Pigeon or a Wago | [Components](../electronica/componentes/index.md) |
-| Pick a sensor or add LEDs | [Sensors and LEDs](../electronica/sensores/index.md) |
-| Connect or set up the radio | [Radio](../electronica/radio/index.md) |
-| Find out why the radio won’t connect | [Radio: it won’t connect](../electronica/radio/index.md#it-wont-connect-answer-one-question-at-a-time) |
-| Power a camera | [Cameras](../electronica/camaras/index.md) |
-| Measure voltage or resistance for the first time | [Measure voltage](../electronica/voltaje/index.md) and [Measure resistance](../electronica/resistencia/index.md) |
-| Use the multimeter | [Multimeter](../electronica/multimetro/index.md) |
-| Crimp or solder a wire | [Connectors](../electronica/conectores/index.md) |
-| Pick a wire | [Wiring: wire size](../cables/index.md#which-wire-goes-where) |
-| Fix a cut wire | [Wiring: repair](../cables/index.md#repair-a-damaged-wire) |
-| Pick a drill | [Screws: drills](../tornillos/index.md#which-drill-to-use) |
-| Correct this wiki | [Contribute](../contribuir.md) |
+![Tap what you need: program, something fails on the robot, power and wires, building the robot, competition day](img/maindice-en.png)
+
+### I want to program
+
+![Laptop with code, a command, the controller and its buttons, a tuning chart, Systemcore turned on, a laptop connected to the robot and a sheet with a pencil](img/maprograma-en.png)
+
+- [Program for the first time](../primer-dia/index.md): First day
+- [Copy a command](../comandos/index.md): Useful commands
+- [See what each button does](../codigo/index.md#2026-hurakan): Code: 2026
+- [Find kP and kV](../ajuste/index.md): Tuning
+- [Turn Systemcore on for the first time](../systemcore/index.md#first-boot-from-box-to-enabled): Systemcore: first boot
+- [Connect the laptop to the robot](../systemcore/index.md#you-can-test-without-a-robot-radio): Systemcore: connect
+- [Correct this wiki](../contribuir.md): Contribute
+
+### Something fails on the robot
+
+![A motor missing from the bus, a motor with a green or orange light, a robot whose voltage drops, a cut power wire and a radio with no connection](img/mafalla-en.png)
+
+- [Know why a motor doesn’t show up](../can/index.md#find-the-fault): CAN: find the fault
+- [Know what a motor’s light means](../can/index.md#what-you-see-and-what-it-means): CAN: symptoms
+- [Know why the robot is jerky](../electronica/brownout/index.md#the-robot-is-jerky-check-in-this-order): Brownout: jerky robot
+- [Find an electrical fault](../electronica/diagnostico/index.md): Diagnosis
+- [Find out why the radio won’t connect](../electronica/radio/index.md#it-wont-connect-answer-one-question-at-a-time): Radio: it won’t connect
+
+### Power and wires
+
+![Volts, amps and ohms; three wire sizes; a cut wire; a terminal and a soldering iron; the multimeter on the battery; the multimeter on a wire; a multimeter](img/macorriente-en.png)
+
+- [Understand volts, amps and ohms](../electronica/basico/index.md): The basics
+- [Pick a wire](../cables/index.md#which-wire-goes-where): Wiring: wire size
+- [Fix a cut wire](../cables/index.md#repair-a-damaged-wire): Wiring: repair
+- [Crimp or solder a wire](../electronica/conectores/index.md): Connectors
+- [Measure voltage for the first time](../electronica/voltaje/index.md): Measure voltage
+- [Measure resistance for the first time](../electronica/resistencia/index.md): Measure resistance
+- [Use the multimeter](../electronica/multimetro/index.md): Multimeter
+
+### I’m building the robot
+
+![The robot and its parts; a motor and its wires; PDH, CANcoder, Pigeon and Wago; light sensor and LEDs; tank and cylinder; a camera; the radio; a drill](img/maarma-en.png)
+
+- [See everything on the robot](../electronica/robot/index.md): The whole robot
+- [Wire a motor or see its limit](../electronica/motores/index.md): Motors
+- [Wire the PDH, a CANcoder, the Pigeon or a Wago](../electronica/componentes/index.md): Components
+- [Pick a sensor or add LEDs](../electronica/sensores/index.md): Sensors and LEDs
+- [Use cylinders and compressed air](../electronica/neumatica/index.md): Pneumatics
+- [Power a camera](../electronica/camaras/index.md): Cameras
+- [Connect or set up the radio](../electronica/radio/index.md): Radio
+- [Pick a drill](../tornillos/index.md#which-drill-to-use): Screws: drills
+
+### Competition day
+
+![A checked list next to the robot, a broken bumper with a wrench and a charged battery](img/macompite-en.png)
+
+- [Check the robot between matches](../pits/index.md#before-every-match): Pit checklist
+- [Know what to do when something breaks](../pits/index.md#something-broke): Pit: something broke
+- [Charge or test a battery](../baterias/index.md): Batteries
+
+### Editing it with AI?
 
 Do you use Claude or another AI to edit the wiki? Ask it to read `CLAUDE.md` and `MAP.md` first, in the root of the repository.

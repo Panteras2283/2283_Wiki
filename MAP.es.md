@@ -10,7 +10,7 @@
 |---|---|
 | Lo que dice un artículo | `docs/<artículo>/index.md` (español) e `index.en.md` (inglés), siempre los dos |
 | El menú y los nombres de las páginas | `nav` y `nav_translations` en `mkdocs.yml` |
-| Las tarjetas de la página de inicio | La lista de `docs/index.md` y `docs/index.en.md`. El dibujo: `FOTO` en `theme/assets/figuras.js` |
+| Las tarjetas de la página de inicio | La lista de `docs/index.md` y `docs/index.en.md`. El dibujo: `theme/assets/portada.js`, una entrada por carpeta |
 | Un dibujo animado | `theme/assets/figuras.js` (el dibujo y su texto en español en `ES`) y su nombre en `FIGS` en `hooks.py`. El PNG de `img/` es lo que se ve en GitHub |
 | Cómo el Markdown se vuelve el diseño | `hooks.py` |
 | Colores y acomodo | `theme/assets/panteras.css` |
@@ -31,7 +31,7 @@
 
 ### [Tu primer día en programación](docs/primer-dia/index.md)
 
-`docs/primer-dia/index.md` · 151 líneas, 2 tablas, 3 bloques de código
+`docs/primer-dia/index.md` · 179 líneas, 1 tablas, 3 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -47,7 +47,7 @@
 
 ### [Comandos útiles](docs/comandos/index.md)
 
-`docs/comandos/index.md` · 736 líneas, 4 tablas, 68 bloques de código
+`docs/comandos/index.md` · 797 líneas, 3 tablas, 68 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -67,7 +67,7 @@
 
 ### [Mapas: dónde está cada cosa](docs/mapas/index.md)
 
-`docs/mapas/index.md` · 157 líneas, 2 tablas, 0 bloques de código
+`docs/mapas/index.md` · 240 líneas, 1 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -597,7 +597,7 @@
 
 ### [Ajusta un mecanismo](docs/ajuste/index.md)
 
-`docs/ajuste/index.md` · 245 líneas, 2 tablas, 4 bloques de código
+`docs/ajuste/index.md` · 286 líneas, 2 tablas, 4 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -613,7 +613,7 @@
 
 ### [Guía rápida para configurar Systemcore](docs/systemcore/index.md)
 
-`docs/systemcore/index.md` · 349 líneas, 4 tablas, 0 bloques de código
+`docs/systemcore/index.md` · 390 líneas, 3 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -632,7 +632,7 @@
 
 ### [Código de competencia](docs/codigo/index.md)
 
-`docs/codigo/index.md` · 189 líneas, 8 tablas, 1 bloques de código
+`docs/codigo/index.md` · 237 líneas, 5 tablas, 1 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -646,7 +646,7 @@
 
 ### [Cómo contribuir](docs/contribuir.md)
 
-`docs/contribuir.md` · 42 líneas, 0 tablas, 0 bloques de código
+`docs/contribuir.md` · 54 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -661,7 +661,7 @@
 |---|---|
 | `agua` | electronica/basico |
 | `appmap` | systemcore |
-| `bad` | can, systemcore |
+| `bad` | can |
 | `barrera` | electronica/sensores |
 | `borne` | baterias |
 | `bus` | - |
@@ -673,14 +673,14 @@
 | `carrera` | primer-dia |
 | `cero` | pits |
 | `ciclo` | - |
-| `cualrepo` | mapas |
+| `cualrepo` | - |
 | `decide` | pits |
 | `dev` | systemcore |
 | `elevador` | codigo |
 | `envio` | primer-dia |
 | `equipo` | pits |
 | `flujogit` | comandos |
-| `good` | can, systemcore |
+| `good` | can |
 | `hurakan` | codigo |
 | `kraken` | electronica/conectores, electronica/motores |
 | `levanta` | baterias |

@@ -6,22 +6,32 @@ No necesitas instalar nada. Todo se puede hacer desde GitHub.
 
 ## Corregir un artículo
 
-1. Abre el archivo del artículo en la carpeta `docs`.
-2. Haz clic en el lápiz para editarlo.
-3. Haz clic en **Commit changes**, elige crear una rama nueva y abre un pull request.
-4. Pide a otra persona del equipo que lo revise.
+![Abre el archivo en docs, toca el lápiz, elige Commit changes con una rama nueva y Create pull request, y pide que lo revisen](img/ctcorrige-es.png)
+
+1. **Abre el archivo.** Está en la carpeta `docs`, en la del artículo.
+2. **Edítalo.** Haz clic en el lápiz.
+3. **Manda tu cambio.** Haz clic en **Commit changes**, elige crear una rama nueva y abre un pull request.
+4. **Pide que lo revisen.** Lo revisa otra persona del equipo.
 
 ## Escribir un artículo nuevo
 
-1. Crea una carpeta en `docs` con un archivo `index.md`. Ese es el artículo en español.
-2. Para la versión en inglés, agrega `index.en.md` en la misma carpeta. Si no existe, el sitio muestra la versión en español.
-3. Agrega el artículo a `nav` en `mkdocs.yml` y a la lista de la página de inicio.
-4. Guarda las imágenes en una carpeta `img` junto al artículo.
-5. Si tienes la wiki en tu laptop, corre `python3 tools/wiki_map.py` en su carpeta (en Windows, `py tools/wiki_map.py`). Actualiza el mapa del repositorio y avisa si falta algo.
+![Una carpeta nueva en docs con index.md, su versión index.en.md, el artículo en el menú y en la página de inicio, sus imágenes en img y el mapa actualizado](img/ctnuevo-es.png)
+
+1. **Crea su carpeta.** Va en `docs` y lleva un archivo `index.md`. Ese es el artículo en español.
+2. **Agrega el inglés.** Es `index.en.md`, en la misma carpeta. Si no existe, el sitio muestra la versión en español.
+3. **Ponlo en el menú.** Agrega el artículo a `nav` en `mkdocs.yml` y a la lista de la página de inicio.
+4. **Guarda las imágenes.** Van en una carpeta `img` junto al artículo.
+5. **Actualiza el mapa.** Si tienes la wiki en tu laptop, corre `python3 tools/wiki_map.py` en su carpeta (en Windows, `py tools/wiki_map.py`). Actualiza el mapa del repositorio y avisa si falta algo.
 
 ## Hacer que se vea bien
 
-El sitio acomoda tu artículo solo: cada `##` es una sección, los `###` se ponen en columnas y las citas con `>` se vuelven avisos destacados. Si quieres más:
+![Cada ## es una sección, cada ### una columna y cada cita con > un aviso](img/ctbase-es.png)
+
+El sitio acomoda tu artículo solo: cada `##` es una sección, los `###` se ponen en columnas y las citas con `>` se vuelven avisos destacados.
+
+Si quieres más:
+
+![Lo que escribes y lo que se ve con cada formato: pasos, dato grande, nombre en el menú, lista para palomear, sí y no, aviso rojo, pestañas y dos columnas](img/ctformato-es.png)
 
 - **Pasos con número grande:** en una lista `1.`, empieza cada paso con el título en negritas.
 - **Dato grande:** escribe `### 120 Ω | Resistencia terminal` y lo que va antes de `|` sale en grande.
@@ -35,6 +45,8 @@ El sitio acomoda tu artículo solo: cada `##` es una sección, los `###` se pone
 Los dibujos animados están en `theme/assets/figuras.js`. El [artículo de Systemcore](systemcore/index.md) y los [comandos útiles](comandos/index.md) usan todo esto, así que sirven de ejemplo.
 
 ## Reglas
+
+![Sin contraseñas, sin datos de estudiantes, con enlace y fecha, y diciendo qué se probó](img/ctreglas-es.png)
 
 - **Nunca escribas contraseñas, llaves ni tokens**, ni en texto ni en capturas de pantalla.
 - No publiques datos personales de los estudiantes.
