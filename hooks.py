@@ -55,7 +55,7 @@ _TEMAS = {
     "ajuste.js": "ajidea ajsi ajparo ajno ajvuelta ajclase ajboton ajdash ajvel ajpos ajhurakan ajreduccion ajgrafica ajguarda ajunidades",
     "codigo.js": "cotemporadas coeditor codonde26 copiloto26 cooperador26 comueve copuerta conotas codonde25 copiloto25 cooperador25 coauto2 coocelote cocambio coabrir coextra",
     "systemcore.js": "scseis scimagen sccablea sci2c sccadena sccanes scsinradio scapp4 scporque scescritorio scbrown scpantalla scflujo scfalla scsi scno scantes scfalta scyasabe",
-    "contribuir.js": "",
+    "contribuir.js": "ctbase ctcorrige ctnuevo ctformato ctreglas",
     "sensores.js": "cualsensor olvida volts candi conectalimit letras ledcable cuantosleds tiraled sensorsi sensorno",
 }
 PIEZAS = {n: f for f, ns in _TEMAS.items() for n in ns.split()}
@@ -200,5 +200,7 @@ def on_page_content(html, page, config, files):
     figs = {e["data-fig"] for e in out.select("svg[data-fig]")}
     dib = {PIEZAS[n] for n in figs if n in PIEZAS}
     page.meta["dibujos"] = (["formas.js"] if figs & FORMAS else []) + (["piezas.js", *sorted(dib)] if dib else [])
+    if out.select_one('[data-vista="articulos"]'):   # las tarjetas del inicio
+        page.meta["dibujos"] = ["piezas.js", "portada.js"]
     page.meta["secciones"] = [(s["id"], s["menu"]) for s in sections[1:]]
     return str(out)
