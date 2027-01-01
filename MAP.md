@@ -22,7 +22,7 @@
 
 ### [Panteras 2283 wiki](docs/index.en.md)
 
-`docs/index.en.md` · 28 lines, 0 tables, 0 code blocks
+`docs/index.en.md` · 29 lines, 0 tables, 0 code blocks
 
 | Menu | Section | Link |
 |---|---|---|
@@ -362,6 +362,130 @@
 | Problems | When something goes wrong | `#when-something-goes-wrong` |
 | Next | Keep going | `#keep-going` |
 
+### [Making parts: sizes that work](docs/fabricacion/index.en.md)
+
+`docs/fabricacion/index.en.md` · 143 lines, 5 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Sizes | Find your size | `#find-your-size` |
+| Guides | Open the guide for your process | `#open-the-guide-for-your-process` |
+| Tolerance | What a tolerance is | `#what-a-tolerance-is` |
+| Sources | Where each number comes from | `#where-each-number-comes-from` |
+| Test your machine | Test your machine first | `#test-your-machine-first` |
+| What is missing | What is missing | `#what-is-missing` |
+
+### [Holes: edges, screws, rivets and bearings](docs/fabricacion/barrenos/index.en.md)
+
+`docs/fabricacion/barrenos/index.en.md` · 306 lines, 13 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Edge | Leave 10 mm from the center to the edge | `#leave-10-mm-from-the-center-to-the-edge` |
+| Two measures | There are two measures: use the bigger one | `#there-are-two-measures-use-the-bigger-one` |
+| Spacing | How far apart they go | `#how-far-apart-they-go` |
+| One hole | One hole for the #10 and the rivet | `#one-hole-for-the-10-and-the-rivet` |
+| Rivets | Rivets: hole and grip | `#rivets-hole-and-grip` |
+| Bearings | Bearings: cut small, ream and test | `#bearings-cut-small-ream-and-test` |
+| Test strip | Make a test strip | `#make-a-test-strip` |
+| Threads | Threads in plate | `#threads-in-plate` |
+| H7, g6, p6 | What H7, g6 and p6 mean | `#what-h7-g6-and-p6-mean` |
+| Gears | Gears and belts: center distance | `#gears-and-belts-center-distance` |
+| Sources | How sure each number is | `#how-sure-each-number-is` |
+
+### [Laser cutting metal: what you can ask for](docs/fabricacion/laser/index.en.md)
+
+`docs/fabricacion/laser/index.en.md` · 280 lines, 9 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Measures | The measures that can be cut | `#the-measures-that-can-be-cut` |
+| What fails | What happens if you fall short | `#what-happens-if-you-fall-short` |
+| How exact | How exact it comes out | `#how-exact-it-comes-out` |
+| Kerf | Draw the finished size | `#draw-the-finished-size` |
+| Real thickness | The sheet isn’t the thickness it says | `#the-sheet-isnt-the-thickness-it-says` |
+| Bearings and threads | What the laser doesn’t finish | `#what-the-laser-doesnt-finish` |
+| Aluminum | Which aluminum to order | `#which-aluminum-to-order` |
+| Your DXF | Before you send the DXF | `#before-you-send-the-dxf` |
+| Ask | Ask your shop | `#ask-your-shop` |
+| When it arrives | When the part arrives | `#when-the-part-arrives` |
+| Next | Keep going | `#keep-going` |
+
+### [Bent sheet metal: no cracks, no short flanges](docs/fabricacion/lamina/index.en.md)
+
+`docs/fabricacion/lamina/index.en.md` · 265 lines, 10 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Minimum flange | 10 mm: our minimum flange | `#10-mm-our-minimum-flange` |
+| Which aluminum | Bend 5052, never 6061 | `#bend-5052-never-6061` |
+| Radius | The radius is measured on the inside | `#the-radius-is-measured-on-the-inside` |
+| Holes | Holes: 4 × t to the bend line | `#holes-4-t-to-the-bend-line` |
+| Relief | Relief where the bend ends | `#relief-where-the-bend-ends` |
+| U channel | U channel, hem and Z | `#u-channel-hem-and-z` |
+| Accuracy | How exact a bend comes out | `#how-exact-a-bend-comes-out` |
+| Grain | Grain and springback | `#grain-and-springback` |
+| Flat length | How long the flat sheet is | `#how-long-the-flat-sheet-is` |
+| 5052 table | Everything for 5052, by thickness | `#everything-for-5052-by-thickness` |
+| Keep going | Sources and keep going | `#sources-and-keep-going` |
+
+### [MDF and acrylic on a laser: slots that fit](docs/fabricacion/mdf-acrilico/index.en.md)
+
+`docs/fabricacion/mdf-acrilico/index.en.md` · 310 lines, 8 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Never laser | What never goes in the laser | `#what-never-goes-in-the-laser` |
+| Measure the sheet | "3 mm" doesn't measure 3 mm | `#3-mm-doesnt-measure-3-mm` |
+| Kerf | Kerf: the width the laser burns | `#kerf-the-width-the-laser-burns` |
+| Calculator | Slot and tab that fit | `#slot-and-tab-that-fit` |
+| Distances | How much to leave between cuts | `#how-much-to-leave-between-cuts` |
+| Acrylic | Acrylic only: keep it from cracking | `#acrylic-only-keep-it-from-cracking` |
+| Trapped nut | Join two sheets with a screw and a nut | `#join-two-sheets-with-a-screw-and-a-nut` |
+| Cutting | When you cut: power and order | `#when-you-cut-power-and-order` |
+| MDF | MDF only: for quick tests | `#mdf-only-for-quick-tests` |
+| Which one | Which material for what | `#which-material-for-what` |
+| Next | Keep going | `#keep-going` |
+
+### [3D printing: gaps, holes and strength](docs/fabricacion/impresion-3d/index.en.md)
+
+`docs/fabricacion/impresion-3d/index.en.md` · 309 lines, 9 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Gap | How much space to leave between two parts | `#how-much-space-to-leave-between-two-parts` |
+| Holes | Holes come out smaller | `#holes-come-out-smaller` |
+| Inserts and nuts | Metal threads: inserts and nuts | `#metal-threads-inserts-and-nuts` |
+| Which way to lay it | Lay it so the layers don't peel apart | `#lay-it-so-the-layers-dont-peel-apart` |
+| Walls | Walls first, infill after | `#walls-first-infill-after` |
+| No supports | Draw it so it prints without supports | `#draw-it-so-it-prints-without-supports` |
+| Bearings and hex | Bearings and hex shaft: print a test | `#bearings-and-hex-shaft-print-a-test` |
+| Heat | A car in the sun bends PLA | `#a-car-in-the-sun-bends-pla` |
+| Which plastic | Which plastic for which part | `#which-plastic-for-which-part` |
+| Safety | Before you press print | `#before-you-press-print` |
+| Next | Sources and keep going | `#sources-and-keep-going` |
+
+### [Safety when making parts](docs/fabricacion/seguridad/index.en.md)
+
+`docs/fabricacion/seguridad/index.en.md` · 407 lines, 10 tables, 0 code blocks
+
+| Menu | Section | Link |
+|---|---|---|
+| Never in the laser | Never in the laser | `#never-in-the-laser` |
+| Which plastic is it? | Don’t know which plastic it is? | `#dont-know-which-plastic-it-is` |
+| What can go in | What can go in, with conditions | `#what-can-go-in-with-conditions` |
+| While it cuts | While the laser cuts | `#while-the-laser-cuts` |
+| If it catches fire | If the laser catches fire | `#if-the-laser-catches-fire` |
+| Eyes | The laser and your eyes | `#the-laser-and-your-eyes` |
+| Metal and drill | Metal and the drill | `#metal-and-the-drill` |
+| Bending machine | Sheet bending machine | `#sheet-bending-machine` |
+| MDF dust | MDF and wood dust | `#mdf-and-wood-dust` |
+| 3D printer | 3D printer | `#3d-printer` |
+| On the robot | On the robot | `#on-the-robot` |
+| Before you start | Before you start | `#before-you-start` |
+| Still to confirm | Sources and what is still to confirm | `#sources-and-what-is-still-to-confirm` |
+| Next | Keep going | `#keep-going` |
+
 ### [Tune a mechanism](docs/ajuste/index.en.md)
 
 `docs/ajuste/index.en.md` · 245 lines, 2 tables, 4 code blocks
@@ -440,6 +564,7 @@
 | `carrera` | primer-dia |
 | `cero` | pits |
 | `ciclo` | - |
+| `cortaplaca` | - |
 | `cualrepo` | mapas |
 | `decide` | pits |
 | `dev` | systemcore |

@@ -29,6 +29,13 @@ Wiki del equipo Panteras 2283 (FRC), en español e inglés. Se lee mejor en el s
 | Medir resistencia | [Leer](docs/electronica/resistencia/index.md) | [Read](docs/electronica/resistencia/index.en.md) |
 | Brownout | [Leer](docs/electronica/brownout/index.md) | [Read](docs/electronica/brownout/index.en.md) |
 | Tornillos | [Leer](docs/tornillos/index.md) | [Read](docs/tornillos/index.en.md) |
+| Fabricar piezas | [Leer](docs/fabricacion/index.md) | [Read](docs/fabricacion/index.en.md) |
+| Barrenos | [Leer](docs/fabricacion/barrenos/index.md) | [Read](docs/fabricacion/barrenos/index.en.md) |
+| Láser metal | [Leer](docs/fabricacion/laser/index.md) | [Read](docs/fabricacion/laser/index.en.md) |
+| Lámina doblada | [Leer](docs/fabricacion/lamina/index.md) | [Read](docs/fabricacion/lamina/index.en.md) |
+| MDF y acrílico | [Leer](docs/fabricacion/mdf-acrilico/index.md) | [Read](docs/fabricacion/mdf-acrilico/index.en.md) |
+| Impresión 3D | [Leer](docs/fabricacion/impresion-3d/index.md) | [Read](docs/fabricacion/impresion-3d/index.en.md) |
+| Seguridad | [Leer](docs/fabricacion/seguridad/index.md) | [Read](docs/fabricacion/seguridad/index.en.md) |
 | Ajuste | [Leer](docs/ajuste/index.md) | [Read](docs/ajuste/index.en.md) |
 | Systemcore | [Leer](docs/systemcore/index.md) | [Read](docs/systemcore/index.en.md) |
 | Código | [Leer](docs/codigo/index.md) | [Read](docs/codigo/index.en.md) |

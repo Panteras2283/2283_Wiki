@@ -22,7 +22,7 @@
 
 ### [Wiki de Panteras 2283](docs/index.md)
 
-`docs/index.md` · 28 líneas, 0 tablas, 0 bloques de código
+`docs/index.md` · 29 líneas, 0 tablas, 0 bloques de código
 
 | Menú | Sección | Enlace |
 |---|---|---|
@@ -362,6 +362,130 @@
 | Problemas | Cuando algo sale mal | `#cuando-algo-sale-mal` |
 | Sigue | Para seguir | `#para-seguir` |
 
+### [Fabricar piezas: medidas que sí salen](docs/fabricacion/index.md)
+
+`docs/fabricacion/index.md` · 143 líneas, 5 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Medidas | Busca tu medida | `#busca-tu-medida` |
+| Guías | Abre la guía de tu proceso | `#abre-la-guia-de-tu-proceso` |
+| Tolerancia | Qué es una tolerancia | `#que-es-una-tolerancia` |
+| Fuentes | De dónde sale cada número | `#de-donde-sale-cada-numero` |
+| Prueba tu máquina | Prueba tu máquina primero | `#prueba-tu-maquina-primero` |
+| Qué falta | Qué falta | `#que-falta` |
+
+### [Barrenos: orilla, tornillos, remaches y baleros](docs/fabricacion/barrenos/index.md)
+
+`docs/fabricacion/barrenos/index.md` · 306 líneas, 13 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Orilla | Deja 10 mm del centro a la orilla | `#deja-10-mm-del-centro-a-la-orilla` |
+| Dos medidas | Son dos medidas: usa la más grande | `#son-dos-medidas-usa-la-mas-grande` |
+| Separación | Qué tan separados van | `#que-tan-separados-van` |
+| Un solo barreno | Un barreno para el #10 y el remache | `#un-barreno-para-el-10-y-el-remache` |
+| Remaches | Remaches: barreno y agarre | `#remaches-barreno-y-agarre` |
+| Baleros | Baleros: corta chico, rima y prueba | `#baleros-corta-chico-rima-y-prueba` |
+| Tira de prueba | Haz una tira de prueba | `#haz-una-tira-de-prueba` |
+| Roscas | Roscas en placa | `#roscas-en-placa` |
+| H7, g6, p6 | Qué quieren decir H7, g6 y p6 | `#que-quieren-decir-h7-g6-y-p6` |
+| Engranes | Engranes y bandas: distancia entre centros | `#engranes-y-bandas-distancia-entre-centros` |
+| Fuentes | Qué tan seguro es cada dato | `#que-tan-seguro-es-cada-dato` |
+
+### [Corte láser de metal: qué puedes pedir](docs/fabricacion/laser/index.md)
+
+`docs/fabricacion/laser/index.md` · 280 líneas, 9 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Medidas | Las medidas que sí se pueden cortar | `#las-medidas-que-si-se-pueden-cortar` |
+| Qué falla | Qué pasa si te quedas corto | `#que-pasa-si-te-quedas-corto` |
+| Qué tan exacto | Qué tan exacta llega | `#que-tan-exacta-llega` |
+| Kerf | Dibuja la medida final | `#dibuja-la-medida-final` |
+| Grueso real | La lámina no mide lo que dice | `#la-lamina-no-mide-lo-que-dice` |
+| Baleros y roscas | Lo que el láser no termina | `#lo-que-el-laser-no-termina` |
+| Aluminio | Qué aluminio pedir | `#que-aluminio-pedir` |
+| Tu DXF | Antes de mandar el DXF | `#antes-de-mandar-el-dxf` |
+| Pregunta | Pregúntale a tu taller | `#preguntale-a-tu-taller` |
+| Cuando llega | Cuando llega la pieza | `#cuando-llega-la-pieza` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Lámina doblada: que no se rompa ni quede corta](docs/fabricacion/lamina/index.md)
+
+`docs/fabricacion/lamina/index.md` · 265 líneas, 10 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Ceja mínima | 10 mm: nuestra ceja (flange) mínima | `#10-mm-nuestra-ceja-flange-minima` |
+| Qué aluminio | Dobla 5052, nunca 6061 | `#dobla-5052-nunca-6061` |
+| Radio | El radio se mide por dentro | `#el-radio-se-mide-por-dentro` |
+| Barrenos | Barrenos: 4 × t hasta la línea de doblez | `#barrenos-4-t-hasta-la-linea-de-doblez` |
+| Alivio | Alivio donde termina el doblez | `#alivio-donde-termina-el-doblez` |
+| Canal U | Canal U, dobladillo y Z | `#canal-u-dobladillo-y-z` |
+| Exactitud | Qué tan exacto sale un doblez | `#que-tan-exacto-sale-un-doblez` |
+| Fibra | La fibra y el regreso | `#la-fibra-y-el-regreso` |
+| Largo plano | Cuánto mide la lámina plana | `#cuanto-mide-la-lamina-plana` |
+| Tabla 5052 | Todo para 5052, por grueso | `#todo-para-5052-por-grueso` |
+| Sigue | Fuentes y para seguir | `#fuentes-y-para-seguir` |
+
+### [MDF y acrílico en láser: ranuras que sí entran](docs/fabricacion/mdf-acrilico/index.md)
+
+`docs/fabricacion/mdf-acrilico/index.md` · 310 líneas, 8 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Nunca al láser | Lo que nunca entra al láser | `#lo-que-nunca-entra-al-laser` |
+| Mide la lámina | "3 mm" no mide 3 mm | `#3-mm-no-mide-3-mm` |
+| Kerf | Kerf: el ancho que quema el láser | `#kerf-el-ancho-que-quema-el-laser` |
+| Calculadora | Ranura y pestaña que entran | `#ranura-y-pestana-que-entran` |
+| Distancias | Cuánto dejar entre cortes | `#cuanto-dejar-entre-cortes` |
+| Acrílico | Solo acrílico: que no se agriete | `#solo-acrilico-que-no-se-agriete` |
+| Tuerca atrapada | Une dos láminas con tornillo y tuerca | `#une-dos-laminas-con-tornillo-y-tuerca` |
+| Cortar | Al cortar: potencia y orden | `#al-cortar-potencia-y-orden` |
+| MDF | Solo MDF: para probar rápido | `#solo-mdf-para-probar-rapido` |
+| Cuál uso | Qué material para qué | `#que-material-para-que` |
+| Sigue | Para seguir | `#para-seguir` |
+
+### [Impresión 3D: holguras, barrenos y fuerza](docs/fabricacion/impresion-3d/index.md)
+
+`docs/fabricacion/impresion-3d/index.md` · 309 líneas, 9 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Holgura | Cuánto espacio dejar entre dos piezas | `#cuanto-espacio-dejar-entre-dos-piezas` |
+| Barrenos | Los barrenos salen más chicos | `#los-barrenos-salen-mas-chicos` |
+| Insertos y tuercas | Roscas de metal: insertos y tuercas | `#roscas-de-metal-insertos-y-tuercas` |
+| Cómo acostarla | Acuéstala para que las capas no se despeguen | `#acuestala-para-que-las-capas-no-se-despeguen` |
+| Paredes | Primero paredes, después relleno | `#primero-paredes-despues-relleno` |
+| Sin soportes | Dibújala para que salga sin soportes | `#dibujala-para-que-salga-sin-soportes` |
+| Baleros y hexagonal | Baleros y flecha hexagonal: imprime una prueba | `#baleros-y-flecha-hexagonal-imprime-una-prueba` |
+| Calor | Un coche al sol dobla el PLA | `#un-coche-al-sol-dobla-el-pla` |
+| Qué plástico | Qué plástico para qué pieza | `#que-plastico-para-que-pieza` |
+| Seguridad | Antes de darle imprimir | `#antes-de-darle-imprimir` |
+| Sigue | Fuentes y para seguir | `#fuentes-y-para-seguir` |
+
+### [Seguridad al fabricar](docs/fabricacion/seguridad/index.md)
+
+`docs/fabricacion/seguridad/index.md` · 407 líneas, 10 tablas, 0 bloques de código
+
+| Menú | Sección | Enlace |
+|---|---|---|
+| Nunca en el láser | Nunca en el láser | `#nunca-en-el-laser` |
+| ¿Qué plástico es? | ¿No sabes qué plástico es? | `#no-sabes-que-plastico-es` |
+| Qué sí entra | Qué sí entra, con condiciones | `#que-si-entra-con-condiciones` |
+| Mientras corta | Mientras el láser corta | `#mientras-el-laser-corta` |
+| Si se prende | Si se prende el láser | `#si-se-prende-el-laser` |
+| Ojos | El láser y tus ojos | `#el-laser-y-tus-ojos` |
+| Metal y taladro | Metal y taladro | `#metal-y-taladro` |
+| Dobladora | Dobladora de lámina | `#dobladora-de-lamina` |
+| Polvo de MDF | Polvo de MDF y de madera | `#polvo-de-mdf-y-de-madera` |
+| Impresora 3D | Impresora 3D | `#impresora-3d` |
+| En el robot | En el robot | `#en-el-robot` |
+| Antes de empezar | Antes de empezar | `#antes-de-empezar` |
+| Falta confirmar | Fuentes y lo que falta confirmar | `#fuentes-y-lo-que-falta-confirmar` |
+| Sigue | Para seguir | `#para-seguir` |
+
 ### [Ajusta un mecanismo](docs/ajuste/index.md)
 
 `docs/ajuste/index.md` · 245 líneas, 2 tablas, 4 bloques de código
@@ -440,6 +564,7 @@
 | `carrera` | primer-dia |
 | `cero` | pits |
 | `ciclo` | - |
+| `cortaplaca` | - |
 | `cualrepo` | mapas |
 | `decide` | pits |
 | `dev` | systemcore |
