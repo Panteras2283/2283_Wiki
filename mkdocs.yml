@@ -39,6 +39,14 @@ nav:
     - Sensores y LEDs: electronica/sensores/index.md
     - Radio: electronica/radio/index.md
     - Cámaras: electronica/camaras/index.md
+  - Onshape:
+    - Ruta: onshape/index.md
+    - Cuenta y pantalla: onshape/cuenta/index.md
+    - Primera pieza: onshape/pieza/index.md
+    - Ensamble: onshape/ensamble/index.md
+    - En equipo: onshape/equipo/index.md
+    - Complementos: onshape/complementos/index.md
+    - Al taller: onshape/taller/index.md
   - Tornillos: tornillos/index.md
   - Fabricación:
     - Elige: fabricacion/index.md
@@ -62,7 +70,7 @@ plugins:
         - locale: en
           name: English
           build: true
-          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, El robot: The robot, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Neumática: Pneumatics, Sensores y LEDs: Sensors and LEDs, Cámaras: Cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Componentes: Components, Primer día: First day, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute, Fabricación: Making parts, Elige: Choose, Barrenos: Holes, Láser metal: Laser metal, Lámina doblada: Sheet metal, MDF y acrílico: MDF and acrylic, Impresión 3D: 3D printing, Seguridad: Safety}
+          nav_translations: {Inicio: Home, Electrónica: Electronics, Mapa: Map, El robot: The robot, Diagnóstico: Diagnosis, Multímetro: Multimeter, Lo básico: The basics, Motores: Motors, Neumática: Pneumatics, Sensores y LEDs: Sensors and LEDs, Cámaras: Cameras, Medir voltaje: Measure voltage, Medir resistencia: Measure resistance, Conectores: Connectors, Componentes: Components, Primer día: First day, Ruta: Route, Cuenta y pantalla: Account and screen, Primera pieza: First part, Ensamble: Assembly, En equipo: As a team, Complementos: Add-ons, Al taller: To the shop, Comandos: Commands, Mapas: Maps, Ajuste: Tuning, Cables: Wiring, Baterías: Batteries, Pits: Pit, Tornillos: Screws, Código: Code, Contribuir: Contribute, Fabricación: Making parts, Elige: Choose, Barrenos: Holes, Láser metal: Laser metal, Lámina doblada: Sheet metal, MDF y acrílico: MDF and acrylic, Impresión 3D: 3D printing, Seguridad: Safety}
 
 markdown_extensions:
   - tables

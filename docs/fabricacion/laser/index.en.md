@@ -275,6 +275,7 @@ We read the sources on Dec 31, 2026. No shop in Mexico has its numbers here, and
 - [Holes](../barrenos/index.md): edge for screws that carry load, rivets and bearings.
 - [Bent sheet](../lamina/index.md): flanges, radii and holes near a bend.
 - [MDF and acrylic](../mdf-acrilico/index.md): there you compensate for kerf yourself.
+- [To the shop, from Onshape](../../onshape/taller/index.md): how to export the DXF.
 - [Safety](../seguridad/index.md): before you cut, file or ream.
 - [Fabworks guide](https://www.fabworks.com/resources/guidelines/laser-cutting/general): laser cutting rules.
 - [SendCutSend guide](https://sendcutsend.com/blog/basic-tolerances-and-cut-feature-relationships/): tolerances and distances.

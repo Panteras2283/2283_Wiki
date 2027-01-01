@@ -275,6 +275,7 @@ Leímos las fuentes el 31 de diciembre de 2026. Ningún taller de México tiene 
 - [Barrenos](../barrenos/index.md): orilla para tornillos que cargan, remaches y baleros.
 - [Lámina doblada](../lamina/index.md): cejas, radios y barrenos cerca de un doblez.
 - [MDF y acrílico](../mdf-acrilico/index.md): ahí el kerf lo compensas tú.
+- [Al taller, desde Onshape](../../onshape/taller/index.md): cómo sacar el DXF.
 - [Seguridad](../seguridad/index.md): antes de cortar, limar o rimar.
 - [Guía de Fabworks](https://www.fabworks.com/resources/guidelines/laser-cutting/general): reglas de corte láser. En inglés.
 - [Guía de SendCutSend](https://sendcutsend.com/blog/basic-tolerances-and-cut-feature-relationships/): tolerancias y distancias. En inglés.

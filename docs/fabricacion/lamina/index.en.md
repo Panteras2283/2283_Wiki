@@ -262,4 +262,5 @@ We read the sources on December 31, 2026. They are shop guides, maker tables and
 - [Sheet metal in Onshape](https://cad.onshape.com/help/Content/PartStudio/sheet_metal_model.htm): what each field does.
 - [Holes and fits](../barrenos/index.md): distance to the edge, rivets and bearings.
 - [Laser cutting metal](../laser/index.md): what to check before you send your file.
+- [To the shop, from Onshape](../../onshape/taller/index.md): how to export the DXF, the drawing and the sheet.
 - [Safety when making parts](../seguridad/index.md): before you touch any machine.

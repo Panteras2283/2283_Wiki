@@ -262,4 +262,5 @@ Leímos las fuentes el 31 de diciembre de 2026. Son guías de talleres, tablas d
 - [Lámina en Onshape](https://cad.onshape.com/help/Content/PartStudio/sheet_metal_model.htm): qué hace cada campo. En inglés.
 - [Barrenos y ajustes](../barrenos/index.md): distancia a la orilla, remaches y baleros.
 - [Corte láser en metal](../laser/index.md): qué revisar antes de mandar tu archivo.
+- [Al taller, desde Onshape](../../onshape/taller/index.md): cómo sacar el DXF, el plano y la lámina.
 - [Seguridad al fabricar](../seguridad/index.md): antes de tocar cualquier máquina.
